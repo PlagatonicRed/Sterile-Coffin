@@ -5,6 +5,7 @@ using System;
 /// <summary>
 /// This class handles the setup of a gun
 /// </summary>
+/*
 public class Gun : MonoBehaviour
 {
 
@@ -346,3 +347,4 @@ public class Gun : MonoBehaviour
     }
 }
 
+*/
