@@ -5,13 +5,21 @@ using UnityEngine.AI;
 
 public class BasicEnemy : MonoBehaviour
 {
+    private enum State
+    {
+        Idle,
+        Attacking
+    }
+    
     private NavMeshAgent agent;
     
     private Transform target;
 
     public float detectionRange;
-
-    private bool attacking = false;
+    
+    [SerializeField]
+    private State currentState = State.Idle;
+    
     
     private void Start()
     {
@@ -20,14 +28,14 @@ public class BasicEnemy : MonoBehaviour
 
     private void Update()
     {
-        if (attacking)
+        switch (currentState)
         {
-            agent.SetDestination(target.position);
+            case State.Idle:
+                return;
+            
+            case State.Attacking:
+                agent.SetDestination(target.position);
+                break;
         }
-        else
-        {
-            return;
-        }
-        
     }
 }
