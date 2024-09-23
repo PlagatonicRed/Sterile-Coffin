@@ -49,6 +49,9 @@ public class PlayerController : MonoBehaviour
     [Header("Player References")]
 
         [SerializeField]
+        private GameObject grenadePrefab;
+
+        [SerializeField]
         private CharacterController charController;
 
         [SerializeField]
@@ -75,6 +78,7 @@ public class PlayerController : MonoBehaviour
     {
         HandleMovement();
         ApplyForces();
+        TestThrowGrenade();
         Debug.Log(velocity);
     }
 
@@ -89,11 +93,25 @@ public class PlayerController : MonoBehaviour
     }
     void WASDMovement()
     {
+        
         moveVector = new Vector3(moveAction.ReadValue<Vector2>().x, 0, moveAction.ReadValue<Vector2>().y);
 
         moveVector = transform.TransformDirection(moveVector);
 
-        charController.Move(moveVector.normalized*Time.deltaTime*moveSpeed);
+        if(moveVector.magnitude == 0)
+        {
+            return;
+        }
+        if(Mathf.Abs(velocity.x) < moveSpeed)
+        {
+            velocity.x = moveVector.x*moveSpeed;
+        }
+        if(Mathf.Abs(velocity.z) < moveSpeed)
+        {
+            velocity.z = moveVector.z*moveSpeed;
+        }
+
+        //charController.Move(moveVector.normalized*Time.deltaTime*moveSpeed);
     }
 
     void Jump()
@@ -178,27 +196,15 @@ public class PlayerController : MonoBehaviour
         // Handle how player inputs slow down the player when being acted upon by a force
         else if(horizontalV.magnitude > 1f)
         {
-            Vector2 playerPlane = (new Vector2(moveVector.x, moveVector.z));
-            Vector2 velocityPlane = (new Vector2 (velocity.x, velocity.z));
+            Vector2 playerPlane = new Vector2(moveVector.x, moveVector.z);
+            Vector2 velocityPlane = new Vector2 (velocity.x, velocity.z);
             
             float allignment = Vector2.Dot(playerPlane, velocityPlane);
-            Vector2 vDif = (Vector2.Dot(playerPlane, -velocityPlane) / Vector2.Dot(-velocityPlane, -velocityPlane)) * -velocityPlane;
+            Vector2 vDif = Vector2.Dot(playerPlane, -velocityPlane) / Vector2.Dot(-velocityPlane, -velocityPlane) * -velocityPlane;
 
             if(allignment < 0)
             {
                 velocity += new Vector3 (vDif.x, 0, vDif.y) *Time.deltaTime * moveSpeed;
-            }
-        }
-        // reset the velocity of x and z to zero if they are less than the movespeed
-        else
-        {
-            if(velocity.z < moveSpeed*1.2)
-            {
-                velocity.z = 0;
-            }
-            if(velocity.x < moveSpeed*1.2)
-            {
-                velocity.x = 0;
             }
         }
 
@@ -211,5 +217,18 @@ public class PlayerController : MonoBehaviour
     bool IsGrounded()
     {
         return Physics.Raycast(groundCheck.position, Vector3.down, 0.1f);
+    }
+
+    private void TestThrowGrenade()
+    {
+        if(Input.GetMouseButtonDown(1))
+        {
+            RaycastHit hit; 
+            if(Physics.Raycast(GetComponentInChildren<Camera>().gameObject.transform.position, GetComponentInChildren<Camera>().gameObject.transform.forward, out hit, 5f))
+            {
+                Debug.DrawLine(GetComponentInChildren<Camera>().gameObject.transform.position, hit.point, Color.yellow, 2f);
+                Instantiate(grenadePrefab, hit.point, Quaternion.identity);
+            }          
+        }
     }
 }
