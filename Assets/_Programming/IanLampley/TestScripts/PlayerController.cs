@@ -59,6 +59,7 @@ public class PlayerController : MonoBehaviour
 
     private void Awake()
     {
+        Cursor.lockState = CursorLockMode.Locked;
         playerInput = GetComponent<PlayerInput>();
         jumpAction = playerInput.actions["Jump"];
         moveAction = playerInput.actions["Movement"];
@@ -102,11 +103,11 @@ public class PlayerController : MonoBehaviour
         {
             return;
         }
-        if(Mathf.Abs(velocity.x) < moveSpeed)
+        else if(Mathf.Abs(transform.TransformDirection(velocity).x) < moveSpeed && Mathf.Abs(moveVector.x) > 0)
         {
             velocity.x = moveVector.x*moveSpeed;
         }
-        if(Mathf.Abs(velocity.z) < moveSpeed)
+        if(Mathf.Abs(transform.TransformDirection(velocity).z) < moveSpeed && Mathf.Abs(moveVector.z) > 0)
         {
             velocity.z = moveVector.z*moveSpeed;
         }
@@ -224,7 +225,7 @@ public class PlayerController : MonoBehaviour
         if(Input.GetMouseButtonDown(1))
         {
             RaycastHit hit; 
-            if(Physics.Raycast(GetComponentInChildren<Camera>().gameObject.transform.position, GetComponentInChildren<Camera>().gameObject.transform.forward, out hit, 5f))
+            if(Physics.Raycast(GetComponentInChildren<Camera>().gameObject.transform.position, GetComponentInChildren<Camera>().gameObject.transform.forward, out hit, 100f))
             {
                 Debug.DrawLine(GetComponentInChildren<Camera>().gameObject.transform.position, hit.point, Color.yellow, 2f);
                 Instantiate(grenadePrefab, hit.point, Quaternion.identity);
