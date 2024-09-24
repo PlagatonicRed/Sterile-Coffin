@@ -1,5 +1,5 @@
 using System;
-
+using System.Collections;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -24,6 +24,7 @@ public class BasicEnemy : MonoBehaviour
     private void Start()
     {
         agent = GetComponent<NavMeshAgent>();
+        StartCoroutine(Die());
     }
 
     private void Update()
@@ -37,5 +38,12 @@ public class BasicEnemy : MonoBehaviour
                 agent.SetDestination(target.position);
                 break;
         }
+    }
+
+    IEnumerator Die()
+    {
+        yield return new WaitForSeconds(5f);
+        
+        Destroy(gameObject);
     }
 }

@@ -119,8 +119,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   playerController: {fileID: 0}
-  radius: 100
-  force: 100
+  radius: 20
+  force: 20
 --- !u!1 &8919535472722253965
 GameObject:
   m_ObjectHideFlags: 0

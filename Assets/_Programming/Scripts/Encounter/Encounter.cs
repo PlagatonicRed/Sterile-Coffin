@@ -89,12 +89,13 @@ public class Encounter : MonoBehaviour
 
         if (enemiesLeft == 0)
         {
-            return;
+            currentWave++;
         }
     }
 
     IEnumerator NextWave()
     {
         yield return new WaitForSeconds(timeBetweenWaves);
+        StartCoroutine(SpawnWave(currentWave));
     }
 }
