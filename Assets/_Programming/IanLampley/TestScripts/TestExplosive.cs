@@ -17,6 +17,10 @@ public class TestExplosive : MonoBehaviour
 
     private void Start()
     {
+        if(!playerController )
+        {
+            playerController = FindAnyObjectByType<PlayerController>();
+        }
         Detonate();
     }
 

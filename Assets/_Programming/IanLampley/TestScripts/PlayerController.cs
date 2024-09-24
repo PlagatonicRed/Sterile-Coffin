@@ -23,6 +23,9 @@ public class PlayerController : MonoBehaviour
 
         [SerializeField]
         private float frictionConst = 0.8f;
+
+        [SerializeField]
+        private float dragCoefficient;
     
         //contains the velocity from forces on the player
         private Vector3 velocity;
@@ -78,9 +81,13 @@ public class PlayerController : MonoBehaviour
     void Update()
     {
         HandleMovement();
-        ApplyForces();
         TestThrowGrenade();
-        Debug.Log(velocity);
+        ApplyForces();
+
+    }
+    void FixedUpdate()
+    {
+
     }
 
 
@@ -99,20 +106,24 @@ public class PlayerController : MonoBehaviour
 
         moveVector = transform.TransformDirection(moveVector);
 
+        moveVector = moveVector.normalized;
+        
+        Vector3 xMoveVector = new Vector3 (moveVector.x,0,0);
+        Vector3 zMoveVector = new Vector3 (0, 0, moveVector.z);
         if(moveVector.magnitude == 0)
         {
             return;
         }
-        else if(Mathf.Abs(transform.TransformDirection(velocity).x) < moveSpeed && Mathf.Abs(moveVector.x) > 0)
+        if(velocity.z <= moveSpeed)
         {
-            velocity.x = moveVector.x*moveSpeed;
+            charController.Move(zMoveVector*Time.deltaTime*moveSpeed);
+
         }
-        if(Mathf.Abs(transform.TransformDirection(velocity).z) < moveSpeed && Mathf.Abs(moveVector.z) > 0)
+        if(velocity.x <= moveSpeed)
         {
-            velocity.z = moveVector.z*moveSpeed;
+            charController.Move(xMoveVector*Time.deltaTime*moveSpeed);
         }
 
-        //charController.Move(moveVector.normalized*Time.deltaTime*moveSpeed);
     }
 
     void Jump()
@@ -132,7 +143,7 @@ public class PlayerController : MonoBehaviour
 
             dashVector = transform.TransformDirection(dashVector);
         
-            ApplyExternalForce(dashVector.normalized*dashPower);
+            velocity = dashVector.normalized*dashPower;
             dashTimer = dashCooldown;
         }
         else if (dashTimer > 0)
@@ -169,10 +180,39 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    Vector3 CalculateDrag()
+    {
+        if(velocity.magnitude < 1)
+        {
+            return Vector3.zero;
+        }
+        if(velocity.y > Mathf.Sqrt(jumpHeight* -2f * gravity)+1)
+        {
+            float fDrag = 0.5f * 1.225f * dragCoefficient * Mathf.Pow(velocity.magnitude,2);
+            return -velocity.normalized * fDrag;
+        }
+        else
+        {
+            Vector3 horizontalV = new Vector3 (velocity.x, 0, velocity.z);
+
+            float fDrag = 0.5f * 1.225f * dragCoefficient * Mathf.Pow(horizontalV.magnitude,2);
+            return -horizontalV.normalized * fDrag;            
+        }
+        
+
+    }
+
+    void Drag()
+    {
+        Debug.Log(CalculateDrag());
+        ApplyExternalForce(CalculateDrag()*Time.deltaTime);
+    }
+
     void ApplyForces()
     {
         Gravity();
         Friction();
+        Drag();
         MoveChangeForce();
         charController.Move(velocity*Time.deltaTime);
     }
