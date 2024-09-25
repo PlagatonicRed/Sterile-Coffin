@@ -22,29 +22,34 @@ public class Encounter : MonoBehaviour
     [Header("Wave 3 Spawn Points")]
     public List<EncounterEnemySpawnPoint> spawnPoints3;
     
-    private List<EncounterEnemySpawnPoint> spawnPoints;
+    private List<EncounterEnemySpawnPoint> _spawnPoints;
     
     [Space] [Space] [Space]
     public float enemySpawnDelay = .02f;
     public float timeBetweenWaves = 2f;
     
-    [Space] [Space] [Space]
-    public bool hasMiniBoss = false;
-    public GameObject miniBossPrefab;
-    public Transform miniBossSpawnPoint;
-    
     [Header("Debug (don't touch)")]
     [SerializeField]
     private int currentWave = 1;
+    
     [SerializeField]
     private int enemiesLeft;
-    
-    
+
+    [SerializeField] 
+    private Transform player;
+
+    private void Start()
+    {
+        ToggleBlockers(false);
+    }
+
     private void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Player"))
         {
+            ToggleBlockers(true);
             StartCoroutine(SpawnWave(currentWave));
+            player = other.transform;
         }
     }
 
@@ -53,26 +58,26 @@ public class Encounter : MonoBehaviour
         switch (waveNumber)
         {
             case 1:
-                spawnPoints = spawnPoints1;
+                _spawnPoints = spawnPoints1;
                 enemiesLeft = 0;
                 break;
             
             case 2:
-                spawnPoints = spawnPoints2;
+                _spawnPoints = spawnPoints2;
                 enemiesLeft = 0;
                 break;
             
             case 3:
-                spawnPoints = spawnPoints3;
+                _spawnPoints = spawnPoints3;
                 enemiesLeft = 0;
                 break;
         }
         
-        for (int i = 0; i < spawnPoints.Count; i++)
+        for (int i = 0; i < _spawnPoints.Count; i++)
         {
-            EncounterEnemySpawnPoint eesp = spawnPoints[i];
+            EncounterEnemySpawnPoint eesp = _spawnPoints[i];
             eesp.SpawnEnemy(waveNumber);
-            if (waveNumber == 1) eesp.SetEncounter(this);
+            eesp.SetEncounter(this);
             yield return new WaitForSeconds(enemySpawnDelay);
 
         }
@@ -89,13 +94,34 @@ public class Encounter : MonoBehaviour
 
         if (enemiesLeft == 0)
         {
-            currentWave++;
+            StartCoroutine(NextWave());
         }
     }
 
-    IEnumerator NextWave()
+    private IEnumerator NextWave()
     {
+        currentWave++;
+        if (currentWave > totalWaves)
+        {
+            AllDone();
+            yield break;
+        }
+        
         yield return new WaitForSeconds(timeBetweenWaves);
+        
         StartCoroutine(SpawnWave(currentWave));
+    }
+
+    private void ToggleBlockers(bool state)
+    {
+        for (int i = 0; i < exitBlockers.Count; i++)
+        {
+            exitBlockers[i].SetActive(state);
+        }
+    }
+    
+    private void AllDone()
+    {
+        ToggleBlockers(false);
     }
 }

@@ -8,6 +8,7 @@ public class EncounterEnemySpawnPoint : MonoBehaviour
     public GameObject wave1Enemy;
     public GameObject wave2Enemy;
     public GameObject wave3Enemy;
+    
 
     [Header("Debug")] 
     [SerializeField] 
@@ -23,21 +24,32 @@ public class EncounterEnemySpawnPoint : MonoBehaviour
         switch (number)
         {
             case 1:
-                Instantiate(wave1Enemy);
+                SpawnEnemy(wave1Enemy);
                 break;
             
             case 2:
-                Instantiate(wave2Enemy);
+                SpawnEnemy(wave2Enemy);
                 break;
             
             case 3:
-                Instantiate(wave3Enemy);
+                SpawnEnemy(wave3Enemy);
                 break;
         }
     }
 
+    private void SpawnEnemy(GameObject enemy)
+    {
+        GameObject go = Instantiate(enemy, transform.position, Quaternion.identity);
+        IncreaseEnemyCount();
+    }
+    
     private void IncreaseEnemyCount()
     {
-        
+        encounter.IncreaseEnemyCount();
+    }
+
+    public void DecreaseEnemyCount()
+    {
+        encounter.DecreaseEnemyCount();
     }
 }

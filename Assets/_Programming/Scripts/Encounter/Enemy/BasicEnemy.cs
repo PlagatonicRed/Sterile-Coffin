@@ -11,10 +11,12 @@ public class BasicEnemy : MonoBehaviour
         Attacking
     }
     
+    public Transform target;
+    
     private NavMeshAgent agent;
     
-    private Transform target;
-
+    private EncounterEnemySpawnPoint _spawnPoint;
+    
     public float detectionRange;
     
     [SerializeField]
@@ -24,6 +26,7 @@ public class BasicEnemy : MonoBehaviour
     private void Start()
     {
         agent = GetComponent<NavMeshAgent>();
+        target = GameObject.FindGameObjectWithTag("Player").transform;
         StartCoroutine(Die());
     }
 
@@ -32,18 +35,22 @@ public class BasicEnemy : MonoBehaviour
         switch (currentState)
         {
             case State.Idle:
-                return;
+                break;
             
             case State.Attacking:
                 agent.SetDestination(target.position);
                 break;
         }
     }
-
-    IEnumerator Die()
+    
+    private IEnumerator Die()
     {
         yield return new WaitForSeconds(5f);
         
+        _spawnPoint.DecreaseEnemyCount();
+        
         Destroy(gameObject);
     }
+    
+    
 }
