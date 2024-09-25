@@ -10,36 +10,31 @@ public class EncounterEnemySpawnPoint : MonoBehaviour
     public GameObject wave3Enemy;
     
 
-    [Header("Debug")] 
-    [SerializeField] 
-    private Encounter encounter;
-
-    public void SetEncounter(Encounter enc)
-    {
-        encounter = enc;
-    }
+    [Header("Encounter")] 
+    public Encounter encounter;
     
     public void SpawnEnemy(int number)
     {
         switch (number)
         {
             case 1:
-                SpawnEnemy(wave1Enemy);
+                Spawn(wave1Enemy);
                 break;
             
             case 2:
-                SpawnEnemy(wave2Enemy);
+                Spawn(wave2Enemy);
                 break;
             
             case 3:
-                SpawnEnemy(wave3Enemy);
+                Spawn(wave3Enemy);
                 break;
         }
     }
 
-    private void SpawnEnemy(GameObject enemy)
+    private void Spawn(GameObject enemy)
     {
         GameObject go = Instantiate(enemy, transform.position, Quaternion.identity);
+        go.GetComponent<BasicEnemy>()._spawnPoint = this;
         IncreaseEnemyCount();
     }
     

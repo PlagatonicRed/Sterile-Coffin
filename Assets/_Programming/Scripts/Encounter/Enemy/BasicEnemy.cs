@@ -15,7 +15,8 @@ public class BasicEnemy : MonoBehaviour
     
     private NavMeshAgent agent;
     
-    private EncounterEnemySpawnPoint _spawnPoint;
+    
+    public EncounterEnemySpawnPoint _spawnPoint;
     
     public float detectionRange;
     

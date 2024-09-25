@@ -36,7 +36,9 @@ public class Encounter : MonoBehaviour
     private int enemiesLeft;
 
     [SerializeField] 
-    private Transform player;
+    private bool alreadyStarted = false;
+    
+    
 
     private void Start()
     {
@@ -45,15 +47,15 @@ public class Encounter : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player"))
+        if (other.CompareTag("Player") && !alreadyStarted)
         {
+            alreadyStarted = true;
             ToggleBlockers(true);
-            StartCoroutine(SpawnWave(currentWave));
-            player = other.transform;
+            SpawnWave(currentWave);
         }
     }
 
-    IEnumerator SpawnWave(int waveNumber)
+    private void SpawnWave(int waveNumber)
     {
         switch (waveNumber)
         {
@@ -77,9 +79,6 @@ public class Encounter : MonoBehaviour
         {
             EncounterEnemySpawnPoint eesp = _spawnPoints[i];
             eesp.SpawnEnemy(waveNumber);
-            eesp.SetEncounter(this);
-            yield return new WaitForSeconds(enemySpawnDelay);
-
         }
     }
 
@@ -109,7 +108,7 @@ public class Encounter : MonoBehaviour
         
         yield return new WaitForSeconds(timeBetweenWaves);
         
-        StartCoroutine(SpawnWave(currentWave));
+        SpawnWave(currentWave);
     }
 
     private void ToggleBlockers(bool state)
@@ -123,5 +122,6 @@ public class Encounter : MonoBehaviour
     private void AllDone()
     {
         ToggleBlockers(false);
+        Destroy(gameObject);
     }
 }
