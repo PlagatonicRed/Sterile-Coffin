@@ -58,8 +58,7 @@ public class LaserPistol : MonoBehaviour
         {
             if (Input.GetMouseButtonDown(0))
             {
-                Instantiate(laser, firePlace.transform.position, firePlace.transform.rotation * rotateLaser);
-                laser.transform.parent = transform.root;
+                Shoot();
 
                 chargeAmount -= 1;
                 delayTime = 0.0f;
@@ -92,6 +91,18 @@ public class LaserPistol : MonoBehaviour
             {
                 chargeAmount += Time.deltaTime * rechargeRate;
             }
+        }
+    }
+
+    void Shoot()
+    {
+        RaycastHit Hit;
+        Quaternion fireR = Quaternion.LookRotation(transform.forward);
+
+        if (Physics.Raycast(transform.position, fireR * Vector3.forward, out Hit, Mathf.Infinity))
+        {
+            GameObject tempLaser = Instantiate(laser, transform.position, fireR * Quaternion.Euler(90f,0f,0f));
+            tempLaser.GetComponent<LaserBlast>().hitPoint = Hit.point;
         }
     }
 }
