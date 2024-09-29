@@ -4843,4 +4843,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90ba73ae1cbb2c1469aee497155dc347, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  timeAlive: 3
+  timeAlive: 0.5

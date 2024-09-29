@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 1688994929582790390}
   - component: {fileID: 7789320891016967758}
   - component: {fileID: 4459706498646277698}
-  - component: {fileID: 3144448369585779716}
+  - component: {fileID: -6855920133057748716}
   m_Layer: 0
   m_Name: Laser
   m_TagString: Untagged
@@ -121,12 +121,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b5d975478feb0fd438cfe5c05544950d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  laserSpeed: 10000
+  laserSpeed: 2500
   maxTimeAlive: 10
   laserDamage: 5
   enemyHitEffect: {fileID: 4856708835310712116, guid: 102c72a09d9e3ce479ad802a1f152577, type: 3}
   hitPoint: {x: 0, y: 0, z: 0}
---- !u!54 &3144448369585779716
+--- !u!54 &-6855920133057748716
 Rigidbody:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -134,7 +134,7 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2442442043592408683}
   serializedVersion: 4
-  m_Mass: 1
+  m_Mass: 0.25
   m_Drag: 0
   m_AngularDrag: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
@@ -148,7 +148,7 @@ Rigidbody:
     m_Bits: 0
   m_ImplicitCom: 1
   m_ImplicitTensor: 1
-  m_UseGravity: 1
+  m_UseGravity: 0
   m_IsKinematic: 0
   m_Interpolate: 0
   m_Constraints: 0

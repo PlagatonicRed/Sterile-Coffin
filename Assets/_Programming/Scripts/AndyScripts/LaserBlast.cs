@@ -14,7 +14,7 @@ public class LaserBlast : MonoBehaviour
     public float maxTimeAlive = 10.0f;
 
     [Tooltip("The damage the laser deals")]
-    public float laserDamage = 5.0f;
+    public float laserDamage = 2.0f;
 
     [Tooltip("The effect to play when an enemy is hit")]
     public GameObject enemyHitEffect;
