@@ -13,6 +13,12 @@ public class LaserBlast : MonoBehaviour
     [Tooltip("The maximum time the laser will stay alive")]
     public float maxTimeAlive = 10.0f;
 
+    [Tooltip("The damage the laser deals")]
+    public float laserDamage = 5.0f;
+
+    [Tooltip("The effect to play when an enemy is hit")]
+    public GameObject enemyHitEffect;
+
     private float timeAlive = 0.0f;
 
     public Vector3 hitPoint;
@@ -33,5 +39,19 @@ public class LaserBlast : MonoBehaviour
             Destroy(this.gameObject);
         }
         timeAlive += Time.deltaTime;
+    }
+
+    void OnCollisionEnter(Collision collision)
+    {
+        if (collision.gameObject.tag == "Enemy")
+        {
+            collision.gameObject.GetComponent<Health>().curHealth -= laserDamage;
+            GameObject enemyHitEffect_ = Instantiate(enemyHitEffect, transform.position, transform.rotation * Quaternion.Euler(0f,-180f,0f));
+            Destroy(this.gameObject);
+        }
+        else
+        {
+            Destroy(this.gameObject);
+        }
     }
 }

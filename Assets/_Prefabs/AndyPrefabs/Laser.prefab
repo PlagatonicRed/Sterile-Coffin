@@ -123,6 +123,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   laserSpeed: 10000
   maxTimeAlive: 10
+  laserDamage: 5
+  enemyHitEffect: {fileID: 4856708835310712116, guid: 102c72a09d9e3ce479ad802a1f152577, type: 3}
   hitPoint: {x: 0, y: 0, z: 0}
 --- !u!54 &3144448369585779716
 Rigidbody:
