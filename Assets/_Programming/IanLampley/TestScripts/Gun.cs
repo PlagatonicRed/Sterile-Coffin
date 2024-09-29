@@ -47,7 +47,7 @@ public class Gun : MonoBehaviour
         public FireType fireType = FireType.semiAutomatic;
     
         // enum for setting the fire type
-        public enum FireType { semiAutomatic, automatic, burst };
+        public enum FireType { semiAutomatic };
         
 
         // The time when this gun will be able to fire again
@@ -57,8 +57,6 @@ public class Gun : MonoBehaviour
         [Tooltip("The number of projectiles to fire when firing")]
         public int projectileCount = 1;
 
-        [SerializeField, Tooltip("The number of shots fired in burst mode")]
-        private int burstShotCount = 2;
 
         [Tooltip("The maximum degree (eular angle) of spread shots can be fired in"), Range(0, 45)]
         public float maximumSpreadDegree = 0;
@@ -82,26 +80,23 @@ public class Gun : MonoBehaviour
         [Tooltip("The animation state anme when the gun is idle (used to handle when we are able to fire again)")]
         public string idleAnimationName = "Idle";
 
-    [Header("Ammo Settings")]
+    [Header("Recharge Settings")]
 
-        [Tooltip("Whether this gun requires ammunition.")]
-        public bool useAmmo = false;
-        
-        [Tooltip("The ID of ammo that can be used with this gun.")]
-        public int ammunitionID = 0;
+        [Tooltip("The capacity of the gun")]
+        public float gunCapacity = 10.0f;
 
-        [Tooltip("Whether this gun must be reloaded.")]
-        public bool mustReload = false;
-
-        [Tooltip("The number of shots that can be fired without reloading. \n" +
-            "A magazine size of 1 means the player must reload after every shot.")]
-        public int magazineSize = 1;
-
-        [Tooltip("The number of shots currently loaded into this gun")]
-        public int roundsLoaded = 0;
-
-        [Tooltip("The time it takes to reload")]
+        [Tooltip("The time it takes to start recharging")]
         public float reloadTime = 1.0f;
+
+        [Tooltip("The charge needed to shoot again once the gun is overused")]
+        public float refractoryPeriod = 4.0f;
+
+        [Tooltip("The amount of charge each shot consumes")]
+        public float chargeCost = 2.0f;
+
+        private bool overused = false;
+        private float timeRecharging = 0.0f;
+        private float timeWaitingForRecharge = 0.0f;
 
     [Header("UI Display Settings")]
 
@@ -123,45 +118,38 @@ public class Gun : MonoBehaviour
         {
             return;
         }
-        if(Input.GetKeyDown(KeyCode.V))
-        {
-            switch(fireType)
-            {
-                case FireType.automatic:
-                    fireType = FireType.burst;
-                    break;
-                case FireType.burst:
-                    fireType = FireType.semiAutomatic;
-                    break;
-                case FireType.semiAutomatic:
-                    fireType = FireType.automatic;
-                    break;
-            }
-        }
+
         //fire weapon based on firerate
         if(fireTimer <= 0)
         {
-            if(Input.GetMouseButtonDown(0))
+            if ((overused && timeRecharging >= refractoryPeriod) || (!overused && timeRecharging >= 0)
             {
-                if (fireType == FireType.semiAutomatic)
+                overused = false;
+                if(Input.GetMouseButtonDown(0))
                 {
                     fireTimer = fireDelay;
                     Fire();
-                }
-                if (fireType == FireType.burst)
-                {
-                    fireTimer = fireDelay + burstFireDelay * burstShotCount;
-                    StartCoroutine(BurstShot(burstShotCount));
+                    timeRecharging -= chargeCost;
                 }
             }
-            
-            if (fireType == FireType.automatic)
+            else
             {
-                fireTimer = fireDelay;
-                if (Input.GetMouseButton(0))
+                if (timeRecharging < 0)
                 {
-                    Fire();
-                }            
+                    overused = true;
+                    if (timeWaitingForRecharge < reloadTime)
+                    {
+                        timeWaitingForRecharge += Time.deltatime;
+                    }
+                    else
+                    {
+                        timeRecharging += Time.deltatime;
+                    }
+                }
+                if (timeRecharging < gunCapacity)
+                {
+                    timeRecharging += Time.deltatime;
+                }
             }
         }
         else
