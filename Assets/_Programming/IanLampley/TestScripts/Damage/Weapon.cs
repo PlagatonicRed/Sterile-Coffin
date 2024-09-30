@@ -9,4 +9,19 @@ using UnityEngine;
 public abstract class Weapon : MonoBehaviour
 {
 
+    public void Equip()
+    {
+        //! Temp logic for equipping weapon
+        gameObject.SetActive(true);
+
+        gameObject.SetActive(false);
+        //Logic for equip goes here
+    }
+
+    public void Unequip()
+    {
+        //! Temp logic for unequipping weapon
+        gameObject.SetActive(false);
+        //Logic for unequip goes here
+    }
 }

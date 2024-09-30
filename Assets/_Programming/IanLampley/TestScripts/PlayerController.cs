@@ -12,9 +12,14 @@ public class PlayerController : MonoBehaviour
     private InputAction jumpAction;
     private InputAction moveAction;
     private InputAction dashAction;
+    private InputAction SwapWeaponAction;
+    private InputAction CycleWeaponAction;
 
     [SerializeField]
     private PlayerMovement playerMovement;
+
+    [SerializeField]
+    private WeaponSwap weaponSwap;
 
     private void Awake()
     {
@@ -22,11 +27,31 @@ public class PlayerController : MonoBehaviour
         {
             playerMovement = FindAnyObjectByType<PlayerMovement>();
         }
+
+        if(!weaponSwap)
+        {
+            weaponSwap = FindAnyObjectByType<WeaponSwap>();
+        }
+
         Cursor.lockState = CursorLockMode.Locked;
         playerInput = GetComponent<PlayerInput>();
         jumpAction = playerInput.actions["Jump"];
         moveAction = playerInput.actions["Movement"];
         dashAction = playerInput.actions["Dash"];
+        SwapWeaponAction = playerInput.actions["SwapWeapons"];
+        CycleWeaponAction = playerInput.actions["CycleWeapons"];
+    }
+
+    private void OnEnable()
+    {
+        CycleWeaponAction.performed += OnCycleWeapons;
+        SwapWeaponAction.performed += OnSwapWeapon;
+    }
+
+    private void OnDisable()
+    {
+        CycleWeaponAction.performed -= OnCycleWeapons;
+        SwapWeaponAction.performed -= OnSwapWeapon;
     }
 
     private void Update()
@@ -75,6 +100,40 @@ public class PlayerController : MonoBehaviour
 
 #region Weapon Inputs
 
+    private void OnCycleWeapons(InputAction.CallbackContext context)
+    {
+        if (context.control.name == "e")
+        {
+            weaponSwap.CycleWeaponRight();
+        }   
+        else if (context.control.name == "q")
+        {
+            weaponSwap.CycleWeaponLeft();
+        }        
+    }
+
+    private void OnSwapWeapon(InputAction.CallbackContext context)
+    {
+        switch (context.control.name)
+        {
+            case "1":
+                // Logic for weapon 1
+                weaponSwap.SwapWeapon(0);
+                break;
+            case "2":
+                // Logic for weapon 2
+                weaponSwap.SwapWeapon(1);
+                break;
+            case "3":
+                // Logic for weapon 3
+                weaponSwap.SwapWeapon(2);
+                break;   
+            case "4":
+                // logic for weapon 4
+                weaponSwap.SwapWeapon(3);
+                break;
+        }
+    }
 #endregion
 
 }

@@ -185,7 +185,6 @@ public class PlayerMovement : MonoBehaviour
 
     void Drag()
     {
-        Debug.Log(CalculateDrag());
         ApplyExternalForce(CalculateDrag()*Time.deltaTime);
     }
 
