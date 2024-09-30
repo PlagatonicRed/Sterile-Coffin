@@ -29,7 +29,7 @@ Transform:
   m_GameObject: {fileID: 2839305202490140634}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.10599995, y: 0.6029999, z: 0.43799996}
+  m_LocalPosition: {x: -0.10599995, y: 0.6029999, z: 0.536}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -205,6 +205,7 @@ GameObject:
   - component: {fileID: 112605979240983585}
   - component: {fileID: 2067869913658237621}
   - component: {fileID: 8985956465407206168}
+  - component: {fileID: 6223380901371847753}
   m_Layer: 0
   m_Name: Player Body
   m_TagString: Untagged
@@ -221,7 +222,7 @@ Transform:
   m_GameObject: {fileID: 3989361537295469976}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.14, z: 0}
+  m_LocalPosition: {x: 0, y: 1.14, z: -0.71}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -340,13 +341,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a65e3323e8174a047b0c40704ab2edcc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  gravityMult: 1
-  mass: 1
-  frictionConst: 1
-  moveSpeed: 10
-  jumpHeight: 1
-  charController: {fileID: 0}
-  groundCheck: {fileID: 4566403991578643633}
+  playerMovement: {fileID: 0}
 --- !u!114 &2067869913658237621
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -424,6 +419,29 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 80
   m_CollisionDetection: 0
+--- !u!114 &6223380901371847753
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3989361537295469976}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dabf016c4e14a0a4ebdc65f865db9b88, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  gravityMult: 1
+  mass: 1
+  frictionConst: 0.8
+  dragCoefficient: 0.3
+  moveSpeed: 20
+  jumpHeight: 5
+  dashPower: 30
+  dashCooldown: 1
+  grenadePrefab: {fileID: 8919535472722253965, guid: 892f55013ee8c534abe940a5cff04bb8, type: 3}
+  charController: {fileID: 618828064641453990}
+  groundCheck: {fileID: 4566403991578643633}
 --- !u!1 &8465116409990736774
 GameObject:
   m_ObjectHideFlags: 0

@@ -5,7 +5,7 @@ using UnityEngine;
 public class TestExplosive : MonoBehaviour
 {
     [SerializeField]
-    private PlayerController playerController;
+    private PlayerMovement playerMovement;
 
     
     [SerializeField]
@@ -17,21 +17,21 @@ public class TestExplosive : MonoBehaviour
 
     private void Start()
     {
-        if(!playerController )
+        if(!playerMovement )
         {
-            playerController = FindAnyObjectByType<PlayerController>();
+            playerMovement = FindAnyObjectByType<PlayerMovement>();
         }
         Detonate();
     }
 
     private void Detonate()
     {
-        Vector3 direction = playerController.transform.position-transform.position;
+        Vector3 direction = playerMovement.transform.position-transform.position;
         float distance = direction.magnitude;
         direction = direction.normalized;
         if(distance < radius)
         {
-            playerController.ApplyExternalForce(direction*force);
+            playerMovement.ApplyExternalForce(direction*force);
         }
         else
         {

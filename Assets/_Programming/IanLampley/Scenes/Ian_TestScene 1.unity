@@ -982,38 +982,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 112605979240983585, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: dashPower
-      value: 25
-      objectReference: {fileID: 0}
-    - target: {fileID: 112605979240983585, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: moveSpeed
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 112605979240983585, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: gravityMult
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 112605979240983585, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: frictionConst
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 112605979240983585, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: grenadePrefab
-      value: 
-      objectReference: {fileID: 8919535472722253965, guid: 892f55013ee8c534abe940a5cff04bb8, type: 3}
-    - target: {fileID: 112605979240983585, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: dragCoefficient
-      value: 0.1
-      objectReference: {fileID: 0}
-    - target: {fileID: 830255132427909807, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0.536
-      objectReference: {fileID: 0}
-    - target: {fileID: 1018987835653686580, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -0.71
-      objectReference: {fileID: 0}
     - target: {fileID: 6666938589854003656, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.4995656
