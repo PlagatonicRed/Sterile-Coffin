@@ -99,7 +99,7 @@ public class LaserPistol : MonoBehaviour
         RaycastHit Hit;
         Quaternion fireR = Quaternion.LookRotation(transform.forward);
 
-        if (Physics.Raycast(transform.position, fireR * Vector3.forward, out Hit, Mathf.Infinity))
+        if (Physics.Raycast(transform.position, fireR * -Vector3.forward, out Hit, Mathf.Infinity))
         {
             GameObject tempLaser = Instantiate(laser, transform.position, fireR * Quaternion.Euler(90f,0f,0f));
             tempLaser.GetComponent<LaserBlast>().hitPoint = Hit.point;
