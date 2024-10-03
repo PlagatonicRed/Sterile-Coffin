@@ -7,17 +7,20 @@ public class Health : MonoBehaviour
 
     [Header("Health options (max health, health regen)")]
 
-    [Tooltip("The max health of the object")]
-    public float maxHealth = 10.0f;
+        [SerializeField,Tooltip("The max health of the object")]
+        private float maxHealth = 10.0f;
 
-    [Tooltip("Regeneration rate")]
-    public float regenRate = 0f;
+        [SerializeField,Tooltip("Regeneration rate")]
+        private float regenRate = 0f;
 
-    [Tooltip("Time to wait without taking damage before health starts regenerating")]
-    public float regenWaitMax = 3f;
+        [SerializeField,Tooltip("Time to wait without taking damage before health starts regenerating")]
+        private float regenWait = 3f;
 
-    public float curHealth;
-    private float regenTimeWaiting = 0f;
+
+        private float curHealth;
+        private float regenTimer = 0f;
+        [HideInInspector]
+        public Entity entityRef;
 
     // Start is called before the first frame update
     void Start()
@@ -28,21 +31,52 @@ public class Health : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (curHealth <= 0)
-        {
-            Destroy(this.gameObject);
-        }
+        RegenHealth();
+    }
 
-        if (curHealth < maxHealth)
+
+#region Health management
+    public void TakeDamage(float damage)
+    {
+        curHealth -= damage;
+        regenTimer = regenWait;
+        DeathCheck();
+
+    }
+
+    public void GainHealth(float health)
+    {
+        curHealth += health;
+        curHealth = curHealth%maxHealth;
+    }
+
+    public void Die()
+    {
+        entityRef.OnDeath();
+        Destroy(entityRef.gameObject);
+
+    }
+
+    private void DeathCheck()
+    {
+        if(curHealth < 0)
         {
-            if (regenTimeWaiting < regenWaitMax)
-            {
-                regenTimeWaiting += Time.deltaTime;
-            }
-            else
-            {
-                curHealth += Time.deltaTime * regenRate;
-            }
+            Die();
         }
     }
+
+    private void RegenHealth()
+    {
+        if(regenTimer <= 0)
+        {
+            GainHealth(regenRate);
+        }
+        else
+        {
+            regenTimer-= Time.deltaTime;
+        }
+    }
+
+#endregion
+
 }

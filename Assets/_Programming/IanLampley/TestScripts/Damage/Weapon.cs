@@ -9,6 +9,10 @@ using UnityEngine;
 public abstract class Weapon : MonoBehaviour
 {
 
+    [SerializeField]
+    public float damage = 0;
+
+
     public void Equip()
     {
         //! Temp logic for equipping weapon
