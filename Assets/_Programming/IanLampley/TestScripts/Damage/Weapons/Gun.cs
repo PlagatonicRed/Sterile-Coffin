@@ -22,7 +22,7 @@ public abstract class Gun : Weapon
     protected Vector3 GetFireDirection()
     {
         // Fire A raycast from towards the camera forward vector
-        if(Physics.Raycast(GetComponentInParent<Camera>().transform.position, GetComponentInParent<Camera>().transform.forward, out RaycastHit destHit))
+        if(Physics.Raycast(Camera.main.transform.position, Camera.main.transform.forward, out RaycastHit destHit))
         {
             Vector3 direction = (destHit.point - fireLocationTransform.position).normalized;
             
@@ -31,6 +31,11 @@ public abstract class Gun : Weapon
         }
         //if nothing is hit return a zero vector
         return Vector3.zero;
+    }
+
+    public override void Use()
+    {
+        Fire();
     }
 
 

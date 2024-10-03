@@ -24,4 +24,9 @@ public class Melee : Weapon
     {
         
     }
+
+    public override void Use()
+    {
+        Attack();
+    }
 }

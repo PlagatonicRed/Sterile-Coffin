@@ -7,8 +7,20 @@ public class WeaponSwap : MonoBehaviour
     [SerializeField]
     private List<Weapon> weapons;
 
-    private Weapon equippedWeapon;
+    public Weapon equippedWeapon;
     private int equippedWeaponIndex;
+
+    private void Awake()
+    {
+        if(weapons.Count == 0)
+        {
+            GameObject gameObject = new GameObject();
+            ProjectileGun instance = gameObject.AddComponent<ProjectileGun>();
+
+            Debug.LogWarning("Zero weapons attached to weapon swap script, default projectile gun instantiated in place", this);
+            weapons.Add(instance);
+        }
+    }
 
     private void Start()
     {
@@ -75,5 +87,10 @@ public class WeaponSwap : MonoBehaviour
     {
         weapon.gameObject.SetActive(false);
         //weapon.Unequip();
+    }
+
+    public Weapon GetEquippedWeapon()
+    {
+        return equippedWeapon; 
     }
 }

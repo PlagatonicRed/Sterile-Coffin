@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -14,6 +15,7 @@ public class PlayerController : MonoBehaviour
     private InputAction dashAction;
     private InputAction SwapWeaponAction;
     private InputAction CycleWeaponAction;
+    private InputAction FireAction;
 
     [SerializeField]
     private PlayerMovement playerMovement;
@@ -40,12 +42,14 @@ public class PlayerController : MonoBehaviour
         dashAction = playerInput.actions["Dash"];
         SwapWeaponAction = playerInput.actions["SwapWeapons"];
         CycleWeaponAction = playerInput.actions["CycleWeapons"];
+        FireAction = playerInput.actions["Fire"];
     }
 
     private void OnEnable()
     {
         CycleWeaponAction.performed += OnCycleWeapons;
         SwapWeaponAction.performed += OnSwapWeapon;
+        FireAction.performed += OnFireWeapon;
     }
 
     private void OnDisable()
@@ -133,6 +137,11 @@ public class PlayerController : MonoBehaviour
                 weaponSwap.SwapWeapon(3);
                 break;
         }
+    }
+
+    private void OnFireWeapon(InputAction.CallbackContext context)
+    {
+        weaponSwap.GetEquippedWeapon().Use();
     }
 #endregion
 
