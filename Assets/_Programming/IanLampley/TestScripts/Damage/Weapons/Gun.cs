@@ -1,0 +1,37 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+/*
+* This class the base behavior for gun weapons
+*
+*/
+public abstract class Gun : Weapon
+{
+
+    [SerializeField]
+    protected Transform fireLocationTransform;
+
+    [SerializeField]
+    protected float range;
+
+    [SerializeField]
+    protected float fireRate;
+
+    protected abstract void Fire();
+    
+    protected Vector3 GetFireDirection()
+    {
+        // Fire A raycast from towards the camera forward vector
+        if(Physics.Raycast(GetComponentInParent<Camera>().transform.position, GetComponentInParent<Camera>().transform.forward, out RaycastHit destHit))
+        {
+            Vector3 direction = (destHit.point - fireLocationTransform.position).normalized;
+            
+            Debug.DrawRay(fireLocationTransform.position, destHit.point - fireLocationTransform.position, Color.red, 0.1f);
+            return direction;
+        }
+        //if nothing is hit return a zero vector
+        return Vector3.zero;
+    }
+
+
+}

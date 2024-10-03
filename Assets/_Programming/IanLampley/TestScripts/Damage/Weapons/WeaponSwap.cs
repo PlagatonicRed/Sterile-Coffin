@@ -1,0 +1,79 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class WeaponSwap : MonoBehaviour
+{
+    [SerializeField]
+    private List<Weapon> weapons;
+
+    private Weapon equippedWeapon;
+    private int equippedWeaponIndex;
+
+    private void Start()
+    {
+        if (equippedWeapon == null)
+        {
+            equippedWeapon = weapons[0];
+        }
+    }
+    
+
+    public void SwapWeapon(int index)
+    {
+
+        if(index < weapons.Count)
+        {
+            UnequipWeapon(equippedWeapon);
+
+            equippedWeapon = weapons[index];
+
+            equippedWeaponIndex = index;
+
+            EquipWeapon(equippedWeapon);
+
+        }
+
+
+    }
+
+    public void CycleWeaponRight()
+    {
+        UnequipWeapon(equippedWeapon);
+
+        equippedWeaponIndex++;
+        if(equippedWeaponIndex == weapons.Count)
+        {
+            equippedWeaponIndex = 0;
+        }
+        equippedWeapon = weapons[equippedWeaponIndex];
+
+        EquipWeapon(equippedWeapon);
+    }
+
+    public void CycleWeaponLeft()
+    {
+        UnequipWeapon(equippedWeapon);
+
+        equippedWeaponIndex--;
+        if(equippedWeaponIndex < 0)
+        {
+            equippedWeaponIndex = weapons.Count-1;
+        }
+        equippedWeapon = weapons[equippedWeaponIndex];
+
+        EquipWeapon(equippedWeapon);
+    }
+
+    private void EquipWeapon(Weapon weapon)
+    {
+        weapon.gameObject.SetActive(true);
+        //weapon.Equip();
+    }
+
+    private void UnequipWeapon(Weapon weapon)
+    {
+        weapon.gameObject.SetActive(false);
+        //weapon.Unequip();
+    }
+}
