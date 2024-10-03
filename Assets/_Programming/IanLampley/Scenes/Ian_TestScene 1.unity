@@ -744,7 +744,6 @@ GameObject:
   m_Component:
   - component: {fileID: 514594417}
   - component: {fileID: 514594416}
-  - component: {fileID: 514594418}
   m_Layer: 0
   m_Name: Test Enemy
   m_TagString: Untagged
@@ -764,7 +763,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 24432045fd1210e4d9f1320e41c1a885, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  health: {fileID: 514594418}
+  health: {fileID: 0}
 --- !u!4 &514594417
 Transform:
   m_ObjectHideFlags: 0
@@ -781,22 +780,6 @@ Transform:
   - {fileID: 1853792632}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &514594418
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 514594415}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f876494473e6dad4594d259d0f77f4ff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  maxHealth: 1
-  regenRate: 0
-  regenWait: 0
-  entityRef: {fileID: 0}
 --- !u!1 &834976231
 GameObject:
   m_ObjectHideFlags: 0
@@ -1557,11 +1540,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5822c554ffcbb741bf568064e296ce7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  weapons:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  weapons: []
   equippedWeapon: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
