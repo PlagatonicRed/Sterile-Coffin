@@ -88,4 +88,9 @@ public class WeaponSwap : MonoBehaviour
         weapon.gameObject.SetActive(false);
         //weapon.Unequip();
     }
+
+    public Weapon GetEquippedWeapon()
+    {
+        return equippedWeapon; 
+    }
 }

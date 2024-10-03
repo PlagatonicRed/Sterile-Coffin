@@ -28,4 +28,6 @@ public abstract class Weapon : MonoBehaviour
         gameObject.SetActive(false);
         //Logic for unequip goes here
     }
+
+    abstract public void Use();
 }
