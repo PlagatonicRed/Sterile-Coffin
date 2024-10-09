@@ -16,8 +16,7 @@ public abstract class Entity : MonoBehaviour
     {
         if(health == null)
         {
-            GameObject gameObject = new GameObject();
-            Health instance = gameObject.AddComponent<Health>();
+            Health instance = this.gameObject.AddComponent<Health>();
             Debug.LogWarning("No health script passed to entity, default health instantiated", this);
             health = instance;
         }

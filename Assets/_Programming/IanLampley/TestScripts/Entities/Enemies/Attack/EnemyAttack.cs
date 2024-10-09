@@ -15,7 +15,7 @@ public abstract class EnemyAttack : MonoBehaviour
     public float duration = 1;
 
     [SerializeField]
-    protected float attackDelay;
+    protected float attackDelay = 0;
 
     abstract public void Attack();
 }
