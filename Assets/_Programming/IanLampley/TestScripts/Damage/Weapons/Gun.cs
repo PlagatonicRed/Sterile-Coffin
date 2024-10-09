@@ -22,7 +22,7 @@ public abstract class Gun : Weapon
     protected Vector3 GetFireDirection()
     {
         // Fire A raycast from towards the camera forward vector
-        if(Physics.Raycast(Camera.main.transform.position, Camera.main.transform.forward, out RaycastHit destHit))
+        if(Physics.Raycast(Camera.main.transform.position, Camera.main.transform.forward, out RaycastHit destHit, Mathf.Infinity, ~(1 <<LayerMask.NameToLayer("Player"))))
         {
             Vector3 direction = (destHit.point - fireLocationTransform.position).normalized;
             
