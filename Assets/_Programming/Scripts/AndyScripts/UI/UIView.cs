@@ -7,12 +7,16 @@ public class UIView : MonoBehaviour
     [Tooltip("Main menu to pull up")]
     public GameObject mainMenu;
 
-    private bool inMenu = false;
+    [Tooltip("In game UI")]
+    public GameObject inGameUI;
+
+    public bool inMenu = false;
 
     // Start is called before the first frame update
     void Start()
     {
         mainMenu.SetActive(false);
+        inGameUI.SetActive(true);
     }
 
     // Update is called once per frame
@@ -24,12 +28,14 @@ public class UIView : MonoBehaviour
             {
                 Time.timeScale = 0;
                 mainMenu.SetActive(true);
+                inGameUI.SetActive(false);
                 inMenu = true;
             }
             else
             {
                 Time.timeScale = 1;
                 mainMenu.SetActive(false);
+                inGameUI.SetActive(true);
                 inMenu = false;
             }
         }

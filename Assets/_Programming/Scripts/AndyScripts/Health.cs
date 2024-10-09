@@ -26,11 +26,6 @@ public class Health : MonoBehaviour
         [HideInInspector]
         public Entity entityRef;
 
-<<<<<<< Updated upstream:Assets/_Programming/Scripts/AndyScripts/Health.cs
-        
-=======
->>>>>>> Stashed changes:Assets/_Programming/Scripts/AndyScripts/Health/Health.cs
-
     // Start is called before the first frame update
     void Start()
     {
