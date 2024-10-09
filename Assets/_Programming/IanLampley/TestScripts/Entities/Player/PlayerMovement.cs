@@ -245,7 +245,7 @@ public class PlayerMovement : MonoBehaviour
         if(Input.GetMouseButtonDown(1))
         {
             RaycastHit hit; 
-            if(Physics.Raycast(GetComponentInChildren<Camera>().gameObject.transform.position, GetComponentInChildren<Camera>().gameObject.transform.forward, out hit, 100f))
+            if(Physics.Raycast(GetComponentInChildren<Camera>().gameObject.transform.position, GetComponentInChildren<Camera>().gameObject.transform.forward, out hit, 100f, ~(1 <<LayerMask.NameToLayer("Player"))))
             {
                 Debug.DrawLine(GetComponentInChildren<Camera>().gameObject.transform.position, hit.point, Color.yellow, 2f);
                 Instantiate(grenadePrefab, hit.point, Quaternion.identity);
