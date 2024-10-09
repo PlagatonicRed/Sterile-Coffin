@@ -45,7 +45,7 @@ public class LaserBlast : MonoBehaviour
     {
         if (collision.gameObject.tag == "Enemy")
         {
-            collision.gameObject.GetComponent<Health>().curHealth -= laserDamage;
+            collision.gameObject.GetComponent<Health>().TakeDamage(laserDamage);
             GameObject enemyHitEffect_ = Instantiate(enemyHitEffect, transform.position, transform.rotation * Quaternion.Euler(0f,-180f,0f));
             Destroy(this.gameObject);
         }
