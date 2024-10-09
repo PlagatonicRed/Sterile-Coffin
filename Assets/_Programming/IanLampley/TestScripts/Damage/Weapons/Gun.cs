@@ -30,7 +30,7 @@ public abstract class Gun : Weapon
             return direction;
         }
         //if nothing is hit return a zero vector
-        return Vector3.zero;
+        return Camera.main.transform.forward;
     }
 
     public override void Use()
