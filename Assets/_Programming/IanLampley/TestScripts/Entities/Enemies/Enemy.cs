@@ -9,6 +9,10 @@ using UnityEngine;
 public class Enemy : Entity
 {
 
+    [SerializeField]
+    private float moveSpeed;
+
+    [SerializeField]
     public override void OnDeath()
     {
 
