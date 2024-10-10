@@ -29,6 +29,7 @@ public class EnemyController : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
+        
         if(Attacks.Length == 0)
         {
             Attacks = GetComponents<EnemyAttack>();
