@@ -15,6 +15,6 @@ public class Enemy : Entity
     [SerializeField]
     public override void OnDeath()
     {
-
+        FindObjectOfType<EncounterSystem>().currentEncounter.DecrementEnemy();
     }
 }
