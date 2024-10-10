@@ -6,13 +6,13 @@ public class EncounterSystem : MonoBehaviour
 {
     
     [SerializeField]
-    private Encounter2[] encounters;
+    private Encounter[] encounters;
 
 
     private int totalEncounters = 0;
 
     [HideInInspector]
-    public Encounter2 currentEncounter;
+    public Encounter currentEncounter;
 
     private int currentWave = 0;
 

@@ -5,11 +5,14 @@ using UnityEngine;
 /// <summary>
 ///* The name is temp until structure is fully implemented
 /// </summary>
-public class Encounter2 : MonoBehaviour
+public class Encounter : MonoBehaviour
 {
     
     [SerializeField]
     private Wave[] waves;
+
+    [SerializeField]
+    private GameObject[] barriers;
 
     [SerializeField]
     private Collider encounterTrigger;
@@ -43,6 +46,12 @@ public class Encounter2 : MonoBehaviour
         {
             //Debug.LogError("This encounter has no trigger set", this);
         }
+
+        if(encounterTrigger == null)
+        {
+            encounterTrigger = gameObject.AddComponent<Collider>();
+            encounterTrigger.isTrigger = true;
+        }
     }
 
     public void StartEncounter()
@@ -60,6 +69,12 @@ public class Encounter2 : MonoBehaviour
             {
                 temp++;
             }
+        }
+
+        // Activate each barrier that is associated with this encounter
+        foreach(GameObject barrier in barriers)
+        {
+            barrier.SetActive(true);
         }
 
         currentEncounterEnemies = temp;
@@ -113,5 +128,14 @@ public class Encounter2 : MonoBehaviour
     public int GetTotalWaves()
     {
         return totalWaves;
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if(other.gameObject.CompareTag("Player"))
+        {
+            StartEncounter();
+            Destroy(encounterTrigger);
+        }
     }
 }

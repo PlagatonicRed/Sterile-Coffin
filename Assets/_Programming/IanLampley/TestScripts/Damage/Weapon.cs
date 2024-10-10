@@ -9,10 +9,12 @@ using UnityEngine;
 public abstract class Weapon : MonoBehaviour
 {
 
+
     [SerializeField]
     public float damage = 0;
 
-
+    [SerializeField]
+    public Sprite UISprite;
     public void Equip()
     {
         //! Temp logic for equipping weapon
