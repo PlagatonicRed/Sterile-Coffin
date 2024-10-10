@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
 
-[CustomEditor(typeof(Encounter2))]
+[CustomEditor(typeof(Encounter))]
 public class EncounterEditor : Editor
 {
     public override void OnInspectorGUI()
@@ -20,7 +20,7 @@ public class EncounterEditor : Editor
 
     GameObject CreateChild(Transform parent)
     {
-        Encounter2 encounter = (Encounter2)target;
+        Encounter encounter = (Encounter)target;
 
         // Create a new GameObject
         GameObject childObject = new GameObject($"wave {encounter.GetTotalWaves()}");
@@ -40,7 +40,7 @@ public class EncounterEditor : Editor
 
     void AddWave()
     {
-        Encounter2 encounter = (Encounter2)target;
+        Encounter encounter = (Encounter)target;
 
         
         GameObject child = CreateChild(encounter.transform);
@@ -67,7 +67,7 @@ public class EncounterEditor : Editor
 
     void RemoveWave()
     {
-        Encounter2 encounter = (Encounter2)target;
+        Encounter encounter = (Encounter)target;
 
         SerializedObject serializedEncounter = new SerializedObject(encounter);
 

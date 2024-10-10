@@ -21,7 +21,7 @@ public class Wave : MonoBehaviour
     private float initialSpawnDelay = 1;
 
     [HideInInspector]
-    public Encounter2 encounterRef;
+    public Encounter encounterRef;
 
 
 

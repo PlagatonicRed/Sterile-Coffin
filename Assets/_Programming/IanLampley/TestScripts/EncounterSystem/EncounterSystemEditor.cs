@@ -46,7 +46,7 @@ public class EncounterSystemEditor : Editor
         
         GameObject child = CreateChild(encounterSystem.transform);
 
-        Encounter2 encounter = child.AddComponent<Encounter2>();
+        Encounter encounter = child.AddComponent<Encounter>();
 
         encounter.encounterSysRef = encounterSystem;
 

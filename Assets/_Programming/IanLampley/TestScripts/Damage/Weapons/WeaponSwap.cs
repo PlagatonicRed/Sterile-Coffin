@@ -7,6 +7,7 @@ public class WeaponSwap : MonoBehaviour
     [SerializeField]
     private List<Weapon> weapons;
 
+    [HideInInspector]
     public Weapon equippedWeapon;
     private int equippedWeaponIndex;
 

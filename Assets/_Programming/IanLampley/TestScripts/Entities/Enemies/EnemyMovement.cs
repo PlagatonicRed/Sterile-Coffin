@@ -7,7 +7,6 @@ using UnityEngine.AI;
 public class EnemyMovement : MonoBehaviour
 {
 
-    public EncounterEnemySpawnPoint _spawnPoint;
     
     private NavMeshAgent agent;
     
