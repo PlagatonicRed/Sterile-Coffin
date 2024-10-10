@@ -14,6 +14,13 @@ public class EnemyMovement : MonoBehaviour
     private void Start()
     {
         agent = GetComponent<NavMeshAgent>();
+        agent.enabled = false;
+        Invoke("EnableNavMeshAgent", .025f);
+    }
+
+    private void EnableNavMeshAgent()
+    {
+        agent.enabled = true;
     }
 
     public void MoveTowards(Transform destination)

@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 4504933660934299530}
   - component: {fileID: 5234850662739776490}
   - component: {fileID: 2857287528032852143}
+  - component: {fileID: 1289493974544199652}
   m_Layer: 0
   m_Name: Test_Enemy_Ian
   m_TagString: Enemy
@@ -159,8 +160,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 48bccc74bb568c6428fdb3ec9e129c68, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Attacks: []
+  Attacks:
+  - {fileID: 1289493974544199652}
   movement: {fileID: 0}
+  attackRange: 2
+  attackCooldown: 1
 --- !u!114 &2857287528032852143
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -175,6 +179,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   health: {fileID: 0}
   moveSpeed: 0
+--- !u!114 &1289493974544199652
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1479855798469314772}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 205bd06c50022084faa1a0b101d98e32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  damage: 1
+  range: 3
+  duration: 1
+  attackDelay: 0
+  bodyLength: 1.5
+  width: 3
+  height: 2
 --- !u!1001 &5158216475362689429
 PrefabInstance:
   m_ObjectHideFlags: 0

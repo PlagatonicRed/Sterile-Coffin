@@ -8,7 +8,7 @@ public class Health : MonoBehaviour
     [Header("Health options (max health, health regen)")]
 
         [SerializeField,Tooltip("The max health of the object")]
-        private float maxHealth = 10.0f;
+        private float maxHealth = 0.5f;
 
         [SerializeField,Tooltip("Regeneration rate")]
         private float regenRate = 0f;
