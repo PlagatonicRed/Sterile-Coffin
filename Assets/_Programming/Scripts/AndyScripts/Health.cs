@@ -16,6 +16,8 @@ public class Health : MonoBehaviour
         [SerializeField,Tooltip("Time to wait without taking damage before health starts regenerating")]
         private float regenWait = 3f;
 
+        [SerializeField, Tooltip("The player's health bar")]
+        public HealthBar healthBar;
 
         private float curHealth;
 
@@ -24,18 +26,24 @@ public class Health : MonoBehaviour
         [HideInInspector]
         public Entity entityRef;
 
-        
-
     // Start is called before the first frame update
     void Start()
     {
         curHealth = maxHealth;
+        if (this.gameObject.tag == "Player")
+        {
+            healthBar.setMaxHealth(maxHealth);
+        }
     }
 
     // Update is called once per frame
     void Update()
     {
         RegenHealth();
+        if (this.gameObject.tag == "Player")
+        {
+            healthBar.setHealth(curHealth);
+        }
     }
 
 
@@ -43,7 +51,7 @@ public class Health : MonoBehaviour
     public void TakeDamage(float damage)
     {
         curHealth -= damage;
-        regenTimer = regenWait;
+        regenTimer = 0f;
         DeathCheck();
 
     }
@@ -51,7 +59,6 @@ public class Health : MonoBehaviour
     public void GainHealth(float health)
     {
         curHealth += health;
-        curHealth = curHealth%maxHealth;
     }
 
     public void Die()
@@ -71,13 +78,16 @@ public class Health : MonoBehaviour
 
     private void RegenHealth()
     {
-        if(regenTimer <= 0)
+        if (curHealth < maxHealth)
         {
-            GainHealth(regenRate);
-        }
-        else
-        {
-            regenTimer-= Time.deltaTime;
+            if (regenTimer <= regenWait)
+            {
+                GainHealth(regenRate * Time.deltaTime);
+            }
+            else
+            {
+                regenTimer += Time.deltaTime;
+            }
         }
     }
 
