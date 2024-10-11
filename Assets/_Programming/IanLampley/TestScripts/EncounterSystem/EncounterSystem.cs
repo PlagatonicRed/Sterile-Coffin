@@ -8,7 +8,7 @@ public class EncounterSystem : MonoBehaviour
     [SerializeField]
     private Encounter[] encounters;
 
-
+    [SerializeField, HideInInspector]
     private int totalEncounters = 0;
 
     [HideInInspector]

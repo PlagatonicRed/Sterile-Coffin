@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEditor;
 using UnityEngine;
 
@@ -47,6 +48,9 @@ public class EncounterSystemEditor : Editor
         GameObject child = CreateChild(encounterSystem.transform);
 
         Encounter encounter = child.AddComponent<Encounter>();
+        encounter.encounterTrigger = encounter.AddComponent<BoxCollider>();
+        encounter.encounterTrigger.isTrigger = true;
+        
 
         encounter.encounterSysRef = encounterSystem;
 

@@ -15,7 +15,7 @@ public class Encounter : MonoBehaviour
     private GameObject[] barriers;
 
     [SerializeField]
-    private Collider encounterTrigger;
+    public Collider encounterTrigger;
 
     [HideInInspector]
     static Transform EnemyHolder;
@@ -30,7 +30,7 @@ public class Encounter : MonoBehaviour
 
     public EncounterSystem encounterSysRef;
 
-    [SerializeField]
+    [SerializeField, HideInInspector]
     private int totalWaves = 0;
 
 
