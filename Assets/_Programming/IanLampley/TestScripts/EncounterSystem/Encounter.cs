@@ -85,6 +85,11 @@ public class Encounter : MonoBehaviour
     public void EndEncounter()
     {
         encounterSysRef.currentEncounter = null;
+        // Deactivate each barrier that is associated with this encounter
+        foreach(GameObject barrier in barriers)
+        {
+            barrier.SetActive(false);
+        }        
     }
 
     public void DecrementEnemy()
