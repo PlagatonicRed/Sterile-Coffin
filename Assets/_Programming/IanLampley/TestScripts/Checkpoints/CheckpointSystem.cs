@@ -2,19 +2,18 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class CheckpointSystem : MonoBehaviour
+public static class CheckpointSystem
 {
 
-    private HashSet<Checkpoint> checkpoints = new();
-    // Start is called before the first frame update
-    void Start()
+    [HideInInspector]
+    public static Checkpoint currentCheckpoint;
+
+
+    public static void UpdateCheckpoint(Checkpoint checkpoint)
     {
-        
+        currentCheckpoint = checkpoint;
+        GameManager.SavePlayer();
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    
 }

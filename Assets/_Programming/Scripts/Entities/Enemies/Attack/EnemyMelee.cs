@@ -52,7 +52,6 @@ public class EnemyMelee : EnemyAttack
                 if (entity != null)
                 {
                     entity.health.TakeDamage(damage);
-                    Debug.Log(entity.name);
                 }
             }
         }

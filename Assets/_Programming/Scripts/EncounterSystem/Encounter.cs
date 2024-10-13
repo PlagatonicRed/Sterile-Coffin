@@ -140,7 +140,7 @@ public class Encounter : MonoBehaviour
         if(other.gameObject.CompareTag("Player"))
         {
             StartEncounter();
-            Destroy(encounterTrigger);
+            encounterTrigger.enabled = false;
         }
     }
 }

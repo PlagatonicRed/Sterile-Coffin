@@ -16,5 +16,7 @@ public class Enemy : Entity
     public override void OnDeath()
     {
         FindObjectOfType<EncounterSystem>().currentEncounter.DecrementEnemy();
+        Destroy(gameObject);
+
     }
 }

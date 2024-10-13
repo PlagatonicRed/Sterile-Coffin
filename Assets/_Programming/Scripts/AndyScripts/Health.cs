@@ -32,7 +32,7 @@ public class Health : MonoBehaviour
         curHealth = maxHealth;
         if (this.gameObject.tag == "Player")
         {
-            healthBar.setMaxHealth(maxHealth);
+            //healthBar.setMaxHealth(maxHealth);
         }
     }
 
@@ -42,7 +42,7 @@ public class Health : MonoBehaviour
         RegenHealth();
         if (this.gameObject.tag == "Player")
         {
-            healthBar.setHealth(curHealth);
+            //healthBar.setHealth(curHealth);
         }
     }
 
@@ -64,8 +64,6 @@ public class Health : MonoBehaviour
     public void Die()
     {
         entityRef.OnDeath();
-        Destroy(entityRef.gameObject);
-
     }
 
     private void DeathCheck()
@@ -89,6 +87,11 @@ public class Health : MonoBehaviour
                 regenTimer += Time.deltaTime;
             }
         }
+    }
+
+    public void RefillHealth()
+    {
+        curHealth = maxHealth;
     }
 
 #endregion

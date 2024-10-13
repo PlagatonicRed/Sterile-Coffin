@@ -57,6 +57,10 @@ public class EnemyController : MonoBehaviour
 
     void HandleBehavior()
     {
+        if(player == null)
+        {
+            return;
+        }
         switch(currentState)
         {
             case State.Chasing:
@@ -64,7 +68,7 @@ public class EnemyController : MonoBehaviour
                 {
                     SwitchState(State.Attacking);
                 }
-                movement.MovePerpendicular(player);
+                movement.MoveTowards(player);
                 break;
 
             case State.Attacking:

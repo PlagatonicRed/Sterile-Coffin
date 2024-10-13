@@ -23,6 +23,18 @@ public class Player : Entity
 
     public override void OnDeath()
     {
-        //Handle the respawn here
+        foreach(Enemy enemy in FindObjectsOfType<Enemy>())
+        {
+            Destroy(enemy.gameObject);
+        }
+        if(FindObjectOfType<EncounterSystem>().currentEncounter != null)
+        {
+            FindObjectOfType<EncounterSystem>().currentEncounter.encounterTrigger.enabled = true;
+            FindObjectOfType<EncounterSystem>().currentEncounter = null;
+        }
+
+
+        GameManager.LoadPlayer(this);
+
     }
 }
