@@ -20,5 +20,8 @@ public static class GameManager
 
         player.health.RefillHealth();
         player.GetComponent<CharacterController>().enabled = true;
+        
+        // revert enemies killed
+        LevelStats.enemiesKilled = data.enemiesKilled;
     }
 }

@@ -8,11 +8,15 @@ public class PlayerData
     public float[] respawnLocation;
     public float[] respawnRotation;
 
-    public float playerHealth;
+    public int enemiesKilled;
+
+
 
     public PlayerData()
     {
         Checkpoint checkpoint = CheckpointSystem.currentCheckpoint;
+
+        enemiesKilled = LevelStats.enemiesKilled;
 
         respawnLocation = new float[3];
         respawnRotation = new float[4];

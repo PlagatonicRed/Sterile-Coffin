@@ -14,10 +14,6 @@ public class EncounterSystem : MonoBehaviour
     [HideInInspector]
     public Encounter currentEncounter;
 
-    private int currentWave = 0;
-
-    private int currentWaveEnemies = 0;
-
     private void Update()
     {
         if(Input.GetKeyDown(KeyCode.L))
@@ -30,21 +26,8 @@ public class EncounterSystem : MonoBehaviour
         }
     }
 
-
-
-
-
-
-
-
     [HideInInspector]
     public List<GameObject> children = new();
-
-
-
-
-
-
 
     public void IncrementTotalEncounters()
     {

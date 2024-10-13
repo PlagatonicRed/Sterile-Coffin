@@ -37,6 +37,5 @@ public class Projectile : MonoBehaviour
     {
         EntityCheck(other);
         Destroy(transform.root.gameObject);
-        Debug.Log(other.gameObject.name, other.gameObject);
     }
 }

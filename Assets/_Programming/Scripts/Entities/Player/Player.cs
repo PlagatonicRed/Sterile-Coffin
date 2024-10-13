@@ -18,7 +18,6 @@ public class Player : Entity
     // Update is called once per frame
     void Update()
     {
-        
     }
 
     public override void OnDeath()

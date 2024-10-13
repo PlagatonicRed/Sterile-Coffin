@@ -29,6 +29,7 @@ public class Wave : MonoBehaviour
 
     public void SpawnWave(Transform parent)
     {
+        currentWaveEnemies = 0;
         foreach (EnemySpawn spawner in spawns)
         {
             GameObject enemy = Instantiate(spawner.enemyPrefab, parent);
@@ -40,7 +41,7 @@ public class Wave : MonoBehaviour
         }
     }
 
-    public void DecrementEnemy()
+    public void EnemyKilled()
     {
         currentWaveEnemies--;
         if(currentWaveEnemies == 0)

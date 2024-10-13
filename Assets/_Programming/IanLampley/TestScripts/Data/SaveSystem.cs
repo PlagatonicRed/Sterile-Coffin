@@ -7,7 +7,7 @@ public static class SaveSystem
     public static void SavePlayer()
     {
         BinaryFormatter formatter = new BinaryFormatter();
-        string path = Application.persistentDataPath + "/checkpoint.ebic";
+        string path = Application.persistentDataPath + "/player.ebic";
         FileStream stream = new FileStream(path, FileMode.Create);
 
         PlayerData data = new PlayerData();

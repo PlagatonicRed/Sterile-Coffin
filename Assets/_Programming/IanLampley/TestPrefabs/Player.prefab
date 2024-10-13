@@ -219,6 +219,7 @@ GameObject:
   - component: {fileID: 8985956465407206168}
   - component: {fileID: 6223380901371847753}
   - component: {fileID: 439760895468100739}
+  - component: {fileID: 1889740886200459440}
   m_Layer: 7
   m_Name: Player Body
   m_TagString: Player
@@ -480,6 +481,19 @@ MonoBehaviour:
   - {fileID: 7484839479417476316}
   - {fileID: 7194969453882200688}
   equippedWeapon: {fileID: 7194969453882200688}
+--- !u!114 &1889740886200459440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3989361537295469976}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72a18327d9fec834f9438075527acdcd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  health: {fileID: 0}
 --- !u!1 &8465116409990736774
 GameObject:
   m_ObjectHideFlags: 0
@@ -740,6 +754,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   damage: 5
+  UISprite: {fileID: 0}
+  UIRef: {fileID: 0}
   fireLocationTransform: {fileID: 2956391455868188651}
   range: 1000
   fireRate: 10
@@ -859,6 +875,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   damage: 5
+  UISprite: {fileID: 0}
+  UIRef: {fileID: 0}
   fireLocationTransform: {fileID: 2956391455868188651}
   range: 1000
   fireRate: 10
@@ -987,6 +1005,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   damage: 5
+  UISprite: {fileID: 0}
+  UIRef: {fileID: 0}
   fireLocationTransform: {fileID: 2956391455868188651}
   range: 1000
   fireRate: 10

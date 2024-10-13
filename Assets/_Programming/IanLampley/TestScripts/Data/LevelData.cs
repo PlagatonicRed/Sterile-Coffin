@@ -5,7 +5,12 @@ using UnityEngine;
 [System.Serializable]
 public class LevelData
 {
-    public int remainingEnemies;
+    public int enemiesKilled;
     public string levelName;
+    
+    public LevelData()
+    {
+        enemiesKilled = LevelStats.enemiesKilled;
+    }
     
 }

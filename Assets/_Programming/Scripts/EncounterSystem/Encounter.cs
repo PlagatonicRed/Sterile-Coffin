@@ -20,9 +20,9 @@ public class Encounter : MonoBehaviour
     [HideInInspector]
     static Transform EnemyHolder;
 
-    static int currentWave = 0;
+    public static int currentWave = 0;
 
-    static int currentEncounterEnemies = 0;
+    public static int currentEncounterEnemies = 0;
 
 
     [HideInInspector]
@@ -61,6 +61,7 @@ public class Encounter : MonoBehaviour
             Debug.LogWarning("Ecounter overlap");
             return;
         }
+        currentWave = 0;
         encounterSysRef.currentEncounter = this;
         int temp = 0;
         foreach(Wave wave in waves)
@@ -92,10 +93,11 @@ public class Encounter : MonoBehaviour
         }        
     }
 
-    public void DecrementEnemy()
+    public void EnemyKilled()
     {
         currentEncounterEnemies--;
-        waves[currentWave].DecrementEnemy();
+        LevelStats.enemiesKilled++;
+        waves[currentWave].EnemyKilled();
         if(currentEncounterEnemies == 0)
         {
             EndEncounter();
