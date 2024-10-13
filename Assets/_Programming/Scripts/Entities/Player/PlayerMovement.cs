@@ -234,6 +234,18 @@ public class PlayerMovement : MonoBehaviour
     }
 #endregion
 
+    public Vector3 GetMoveDirection()
+    {
+        if(moveVector != Vector3.zero)
+        {
+            return moveVector.normalized;
+        }
+        if(velocity != Vector3.zero)
+        {
+            return velocity.normalized;
+        }
+        return Vector3.forward;
+    }
 
     public bool IsGrounded()
     {

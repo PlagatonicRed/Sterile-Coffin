@@ -23,6 +23,6 @@ public class Player : Entity
 
     public override void OnDeath()
     {
-
+        //Handle the respawn here
     }
 }

@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -30,16 +31,26 @@ public class EnemyMovement : MonoBehaviour
     public void MoveTowards(Vector3 destination)
     {
         agent.SetDestination(destination);
-    }
-
-    public void MoveParallel(Vector3 direction)
-    {
 
     }
 
-    public void MovePerpendicular(Vector3 direction)
+    public void MoveParallel(Transform destination)
     {
+        Vector3 targetMoveDirection = destination.gameObject.GetComponent<PlayerMovement>().GetMoveDirection();
+        agent.SetDestination(transform.position+targetMoveDirection);
+        
+    }
 
+    public void MovePerpendicular(Transform destination)
+    {
+        int x = Random.Range(0,2);
+        if(x == 0)
+        {
+            x = -1;
+        }
+        Vector3 seperationVector = destination.position-transform.position;
+        seperationVector.y = 0;
+        agent.SetDestination(transform.position + Vector3.Cross(x*Vector3.up, seperationVector));
     }
     
 }
