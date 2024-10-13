@@ -5,10 +5,13 @@ using UnityEngine.UI;
 
 public class HealthBar : MonoBehaviour
 {
-    public Slider slider;
+    public GameObject healthBar;
+
+    private Slider slider;
 
     public void setMaxHealth(float maxHealth)
     {
+        slider = healthBar.GetComponent<Slider>();
         slider.maxValue = maxHealth;
         slider.value = maxHealth;
     }
