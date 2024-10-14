@@ -4,15 +4,16 @@ using UnityEngine;
 
 public class Beam : MonoBehaviour
 {
-    // Start is called before the first frame update
-    void Start()
-    {
-        
-    }
+    protected LineRenderer lineRenderer;
 
-    // Update is called once per frame
-    void Update()
+    protected virtual void Start()
     {
-        
+        lineRenderer = GetComponent<LineRenderer>();
+        if(lineRenderer == null)
+        {
+            lineRenderer = gameObject.AddComponent<LineRenderer>();
+        }
+
+        lineRenderer.positionCount = 2;
     }
 }

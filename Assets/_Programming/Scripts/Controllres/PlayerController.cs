@@ -50,6 +50,7 @@ public class PlayerController : MonoBehaviour
         CycleWeaponAction.performed += OnCycleWeapons;
         SwapWeaponAction.performed += OnSwapWeapon;
         FireAction.performed += OnFireWeapon;
+        FireAction.canceled += OnStopFireWeapon;
     }
 
     private void OnDisable()
@@ -142,6 +143,11 @@ public class PlayerController : MonoBehaviour
     private void OnFireWeapon(InputAction.CallbackContext context)
     {
         weaponSwap.GetEquippedWeapon().Use();
+    }
+
+    private void OnStopFireWeapon(InputAction.CallbackContext context)
+    {
+        weaponSwap.GetEquippedWeapon().StopUse();
     }
 #endregion
 

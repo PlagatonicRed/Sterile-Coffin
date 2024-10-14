@@ -21,7 +21,7 @@ public abstract class Weapon : MonoBehaviour
     private Image UIRef;
     private void Awake()
     {
-        UIRef = GameObject.Find("GunImage").GetComponent<Image>();
+        //UIRef = GameObject.Find("GunImage").GetComponent<Image>();
     }
     public void Equip()
     {
@@ -41,4 +41,6 @@ public abstract class Weapon : MonoBehaviour
     }
 
     abstract public void Use();
+
+    abstract public void StopUse();
 }

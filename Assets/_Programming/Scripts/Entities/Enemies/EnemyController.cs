@@ -68,7 +68,7 @@ public class EnemyController : MonoBehaviour
                 {
                     SwitchState(State.Attacking);
                 }
-                movement.MoveTowards(player);
+                movement.MovePerpendicular(player);
                 break;
 
             case State.Attacking:

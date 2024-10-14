@@ -29,4 +29,9 @@ public class Melee : Weapon
     {
         Attack();
     }
+    
+    public override void StopUse()
+    {
+        //Maybe use for charge attack
+    }
 }

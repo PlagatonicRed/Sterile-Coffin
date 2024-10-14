@@ -38,5 +38,10 @@ public abstract class Gun : Weapon
         Fire();
     }
 
+    public override void StopUse()
+    {
+
+    }
+
 
 }

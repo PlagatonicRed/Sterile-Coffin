@@ -20,10 +20,6 @@ public class EncounterSystem : MonoBehaviour
         {
             encounters[0].StartEncounter();
         }
-        if(currentEncounter)
-        {
-            Debug.Log("in Encounter");
-        }
     }
 
     [HideInInspector]
