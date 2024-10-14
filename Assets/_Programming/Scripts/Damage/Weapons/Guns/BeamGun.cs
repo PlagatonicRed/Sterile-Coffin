@@ -1,5 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
+using System.Security.Cryptography;
 using UnityEngine;
 using UnityEngine.InputSystem;
 /*
@@ -10,8 +12,7 @@ public class BeamGun : Gun
 {
 
     [SerializeField]
-    private Beam beam;
-
+    private float beamRadius = 0;
     protected LineRenderer lineRenderer;
 
     private bool isFiring = false;
@@ -41,24 +42,33 @@ public class BeamGun : Gun
         isFiring = true;
         lineRenderer.enabled = true;
     }
+    public void FireBeam(Vector3 start, Vector3 end)
+    {
+        lineRenderer.SetPosition(0, start);
+        lineRenderer.SetPosition(1, end);
+
+        RaycastHit[] hits = Physics.SphereCastAll(start, beamRadius, end-start, Vector3.Distance(start, end));
+        
+        foreach(RaycastHit hit in hits)
+        {
+            if(hit.collider.TryGetComponent(out Enemy enemy))
+            {
+                enemy.health.TakeDamage(damage*Time.deltaTime);
+            }
+        }
+    }
 
     private void ContinuousFire()
     {
-        
         Vector3 direction = GetFireDirection();
 
-        if(Physics.Raycast(fireLocationTransform.position, direction, out RaycastHit destHit))
+        Vector3 hit = direction*range;
+
+        if(Physics.Raycast(fireLocationTransform.position, direction, out RaycastHit destHit,  Mathf.Infinity, ~(1 <<LayerMask.NameToLayer("Player"))))
         {
-            lineRenderer.SetPosition(0, fireLocationTransform.position);
-            lineRenderer.SetPosition(1, destHit.point);
-
+            hit = destHit.point;
         }
-        else
-        {            
-            lineRenderer.SetPosition(0, fireLocationTransform.position);
-            lineRenderer.SetPosition(1, direction*range);
-
-        }
+        FireBeam(fireLocationTransform.position, hit);
 
     }
 
