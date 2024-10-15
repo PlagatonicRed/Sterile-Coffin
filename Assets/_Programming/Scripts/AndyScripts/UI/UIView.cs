@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class UIView : MonoBehaviour
 {
@@ -10,19 +11,28 @@ public class UIView : MonoBehaviour
     [Tooltip("In game UI")]
     public GameObject inGameUI;
 
+    [Tooltip("Back button")]
+    public Button backButton;
+
     public bool inMenu = false;
+
+    public GameObject settingsPage;
+
+    public GameObject pausePage;
+
 
     // Start is called before the first frame update
     void Start()
     {
         mainMenu.SetActive(false);
         inGameUI.SetActive(true);
+        Cursor.lockState = CursorLockMode.Locked;
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape))
+        if (Input.GetKeyDown(KeyCode.P))
         {
             if (!inMenu)
             {
@@ -30,14 +40,32 @@ public class UIView : MonoBehaviour
                 mainMenu.SetActive(true);
                 inGameUI.SetActive(false);
                 inMenu = true;
+                Cursor.lockState = CursorLockMode.Confined;
             }
             else
             {
-                Time.timeScale = 1;
-                mainMenu.SetActive(false);
-                inGameUI.SetActive(true);
-                inMenu = false;
+                Resume();
             }
         }
+
+        backButton.onClick.AddListener(() => Resume());
+    }
+
+    void setDefault()
+    {
+        settingsPage.SetActive(false);
+        pausePage.SetActive(true);
+
+        mainMenu.SetActive(false);
+        inGameUI.SetActive(true);
+        inMenu = false;
+
+        Cursor.lockState = CursorLockMode.Locked;
+    }
+    void Resume()
+    {
+        Time.timeScale = 1;
+
+        setDefault();
     }
 }

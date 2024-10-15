@@ -5,8 +5,12 @@ using UnityEngine.UI;
 
 public class MenuButtons : MonoBehaviour
 {
+
+    [Tooltip("The screen this button is on")]
+    public GameObject currentScreen;
+
     [Tooltip("The button that clicking does an action")]
-    public Button button;
+    private Button button;
 
     [Tooltip("The screen to open")]
     public GameObject openScreen;
@@ -14,12 +18,13 @@ public class MenuButtons : MonoBehaviour
     void openNewScreen()
     {
         openScreen.SetActive(true);
-        this.gameObject.SetActive(false);
+        currentScreen.SetActive(false);
     }
 
     // Start is called before the first frame update
     void Start()
     {
+        button = GetComponent<Button>();
         openScreen.SetActive(false);
     }
 
