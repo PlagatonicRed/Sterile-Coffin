@@ -26,33 +26,14 @@ public class BeamGun : Gun
             lineRenderer = gameObject.AddComponent<LineRenderer>();
         }
         lineRenderer.positionCount = 2;
-
     }
 
     private void Update()
     {
         if(isFiring)
         {
-            GenerateMeshCollider();
-
             ContinuousFire();
         }
-    }
-
-    private void GenerateMeshCollider()
-    {
-        MeshCollider collider = new MeshCollider();
-
-        if(collider == null)
-        {
-            collider = gameObject.AddComponent<MeshCollider>();
-        }
-
-        Mesh mesh = new Mesh();
-
-        lineRenderer.BakeMesh(mesh);
-        collider.sharedMesh = mesh;
-        collider.convex = true;
     }
 
     //! Temp implememntation until beam class is finished
@@ -97,10 +78,5 @@ public class BeamGun : Gun
         isFiring = false;
         lineRenderer.enabled = false;
 
-    }
-
-    private void OnCollisionEnter(Collision other)
-    {
-        Debug.Log(other);
     }
 }
