@@ -63,11 +63,11 @@ public class EnemyController : MonoBehaviour
     {
         if(movementCooldownTimer > 0)
         {
-            cooldownTimer -= Time.deltaTime;
+            movementCooldownTimer -= Time.deltaTime;
         }
         else
         {
-            cooldownTimer = updateTime;
+            movementCooldownTimer = updateTime;
             moveType = Random.Range(-passiveness, agressiveness+1);
         }
         if(cooldownTimer > 0)
