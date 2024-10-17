@@ -67,6 +67,7 @@ public class BeamGun : Gun
         if(Physics.Raycast(fireLocationTransform.position, direction, out RaycastHit destHit,  Mathf.Infinity, ~(1 <<LayerMask.NameToLayer("Player"))))
         {
             hit = destHit.point;
+            Debug.Log(destHit.collider.gameObject);
         }
         FireBeam(fireLocationTransform.position, hit);
 

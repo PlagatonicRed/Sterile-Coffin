@@ -35,14 +35,17 @@ public class CameraController : MonoBehaviour
         float mouseX = Input.GetAxis("Mouse X") * Time.deltaTime *sensitivity;
         float mouseY = Input.GetAxis("Mouse Y") * Time.deltaTime *sensitivity;
 
+        Debug.Log(mouseY);
+        Debug.Log(mouseX);
         yRot += mouseX;
         xRot -= mouseY;
-
+    
         xRot = Mathf.Clamp(xRot, -90f, 90f);
 
         playerTransform.rotation = Quaternion.Euler(0, yRot, 0);
 
         transform.rotation = Quaternion.Euler(xRot,yRot,0);
+
     }
 
 
