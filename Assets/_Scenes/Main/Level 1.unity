@@ -2058,7 +2058,7 @@ Light:
   m_Type: 0
   m_Shape: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 2
+  m_Intensity: 1
   m_Range: 94.649
   m_SpotAngle: 68.62423
   m_InnerSpotAngle: 21.80208
@@ -247848,7 +247848,7 @@ Light:
   m_Type: 2
   m_Shape: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 0.8
+  m_Intensity: 0.6
   m_Range: 34.666687
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
