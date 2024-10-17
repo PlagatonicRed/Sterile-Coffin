@@ -1044,7 +1044,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 5.7e-44, z: 6.98e-42, w: 917.71875}
+  m_BoundingSphereOverride: {x: 7.88e-43, y: -3.66849e-40, z: 7.9e-43, w: 1.44423e-40}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -1491,7 +1491,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 1.8e-44, z: 5.172e-42, w: 0}
+  m_BoundingSphereOverride: {x: 1.02e-43, y: 2.27e-43, z: 1.7106e-41, w: 5.381e-42}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -2280,7 +2280,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 1e-45, z: 3.939e-42, w: 3.0434482e+17}
+  m_BoundingSphereOverride: {x: 1.02e-43, y: 4.5e-44, z: 1.428e-42, w: 1.794e-42}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -5011,7 +5011,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 1e-45, z: 3.894e-42, w: 1.4648221e-36}
+  m_BoundingSphereOverride: {x: 1.02e-43, y: 5.2e-44, z: 2.131e-42, w: 3.774898e-37}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -11156,7 +11156,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 7.89e-43, y: 8.692265e+36, z: 7.88e-43, w: 2.524355e-29}
+  m_BoundingSphereOverride: {x: 1.02e-43, y: 1.81e-43, z: 1.2117e-41, w: 1.399e-41}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -13592,7 +13592,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 7.89e-43, y: 3.5365534e-36, z: 7.89e-43, w: 2.524355e-29}
+  m_BoundingSphereOverride: {x: 1.02e-43, y: 3.21e-43, z: 1.365e-41, w: 0}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -19455,7 +19455,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 1e-45, z: 3.855e-42, w: 1.412935e-36}
+  m_BoundingSphereOverride: {x: 1.02e-43, y: 3.52e-43, z: 5.632e-42, w: 3.7736124e-36}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -24217,7 +24217,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 7.89e-43, y: 8.692265e+36, z: 7.88e-43, w: 2.524355e-29}
+  m_BoundingSphereOverride: {x: 1.02e-43, y: 7.6e-44, z: 4.827e-42, w: 0}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -27625,7 +27625,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 6e-44, y: 4.2e-44, z: 1.33e-41, w: 2.524355e-29}
+  m_BoundingSphereOverride: {x: 0, y: 3.9758e-41, z: 0, w: 0}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -28314,7 +28314,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 4.7e-43, z: 7.14e-42, w: 3.946e-42}
+  m_BoundingSphereOverride: {x: 1.02e-43, y: 7.7e-44, z: 5.245e-42, w: 0}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -79251,7 +79251,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 4.9e-44, z: 1.5763e-41, w: NaN}
+  m_BoundingSphereOverride: {x: 1.02e-43, y: 2.94e-43, z: 7.711e-42, w: 773.125}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -82372,7 +82372,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 2.19e-43, z: 4.348e-42, w: NaN}
+  m_BoundingSphereOverride: {x: 1.02e-43, y: 1.18e-43, z: 2.21e-42, w: 1.2914e-41}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -82466,7 +82466,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 5.7e-44, z: 6.98e-42, w: 917.71875}
+  m_BoundingSphereOverride: {x: 1.02e-43, y: 4.2e-44, z: 1.369e-42, w: 1.794e-42}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -83243,7 +83243,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 3.6e-44, z: 1.6901e-41, w: 1.5784e-41}
+  m_BoundingSphereOverride: {x: 1.02e-43, y: 2e-44, z: 1.557e-42, w: 8.111289e-12}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -84043,7 +84043,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 7.89e-43, y: 8.692265e+36, z: 7.88e-43, w: 3.6310894e-37}
+  m_BoundingSphereOverride: {x: 1.02e-43, y: 2.14e-43, z: 1.7106e-41, w: 1.6114618e-38}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -93341,7 +93341,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 5.7e-44, z: 6.98e-42, w: 917.71875}
+  m_BoundingSphereOverride: {x: 4.5904e-41, y: 1.8648819e+16, z: 6e-44, w: 8e-44}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -93789,7 +93789,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 3.2e-43, z: 6.01e-42, w: 0}
+  m_BoundingSphereOverride: {x: 1.02e-43, y: 8.1e-44, z: 1.2039e-41, w: 1.794e-42}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -95554,7 +95554,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 5e-44, z: 1.4505e-41, w: 6.132172e-39}
+  m_BoundingSphereOverride: {x: 1.02e-43, y: 3.5e-43, z: 5.632e-42, w: 4.9878613e-36}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -99069,7 +99069,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 4.9e-44, z: 1.5421e-41, w: 2.8480483e-36}
+  m_BoundingSphereOverride: {x: -1, y: 10, z: 11, w: -11}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -102141,7 +102141,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 7.6e-44, z: 5.11e-42, w: 1.0403e-41}
+  m_BoundingSphereOverride: {x: 0, y: 1e-45, z: 0, w: 0}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -117199,7 +117199,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 1.15e-43, z: 8.042e-42, w: 4.723502e+17}
+  m_BoundingSphereOverride: {x: 0, y: NaN, z: 1.02e-43, w: 2.27e-43}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -118802,7 +118802,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 1e-45, z: 3.9e-42, w: 0}
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 3.2739354e-36}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -119095,7 +119095,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 1.7e-44, z: 6.823e-42, w: 3.967018e-36}
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 1.7709543e-38}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -128854,7 +128854,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 4.2e-44, z: 1.7061e-41, w: -12}
+  m_BoundingSphereOverride: {x: 8e-44, y: -0.1109047, z: 1.02e-43, w: 5.2e-44}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -131249,7 +131249,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 9.1835e-41, y: -3.6190414e-16, z: 7.88e-43, w: 8e-44}
+  m_BoundingSphereOverride: {x: 7.88e-43, y: 1e-45, z: 0, w: 1.6196668e+25}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -139393,7 +139393,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 7e-45, z: 4.25e-42, w: 4.1006386e-36}
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 1.6343045e-36}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -142973,7 +142973,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 2.4e-44, z: 1.214e-41, w: 0}
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 1.3596704e-36}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -143397,7 +143397,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 9.5e-44, z: 1.6282e-41, w: 3.9023657e-36}
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 5.2618066e-36}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -157008,7 +157008,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 4.6e-44, z: 1.3787e-41, w: 5.374305e-36}
+  m_BoundingSphereOverride: {x: 1.02e-43, y: 1e-45, z: 1.02e-43, w: 2.94e-43}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -157267,7 +157267,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 2.2e-44, z: 1.2285e-41, w: 0}
+  m_BoundingSphereOverride: {x: 0.013333325, y: 1e-45, z: 0, w: 1e-45}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -157595,7 +157595,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 1.5e-44, z: 5.012e-42, w: 0}
+  m_BoundingSphereOverride: {x: 7.89e-43, y: 7.1e-44, z: 0, w: 1.49989965e-36}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -157689,7 +157689,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 3.2e-44, z: 7.695e-42, w: 0}
+  m_BoundingSphereOverride: {x: 0.6568782, y: 0.6502547, z: 0.5405944, w: 0.6959992}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -159302,7 +159302,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 4e-44, z: 1.5884e-41, w: 4.607295e-36}
+  m_BoundingSphereOverride: {x: 7.89e-43, y: 1.16e-43, z: 0, w: 2.2605092e-36}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -161155,8 +161155,16 @@ PrefabInstance:
       value: 30.02
       objectReference: {fileID: 0}
     - target: {fileID: 1716236888615330649, guid: 424010ffed261e346aaeb5332745e161, type: 3}
+      propertyPath: ShapeModule.radiusThickness
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1716236888615330649, guid: 424010ffed261e346aaeb5332745e161, type: 3}
       propertyPath: EmissionModule.rateOverTime.scalar
       value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376732179207144163, guid: 424010ffed261e346aaeb5332745e161, type: 3}
+      propertyPath: m_LightProbeUsage
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4376732179207144163, guid: 424010ffed261e346aaeb5332745e161, type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -161305,7 +161313,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 9.8e-44, z: 1.1327e-41, w: 3.935702e-36}
+  m_BoundingSphereOverride: {x: 0, y: 3.3718407e-36, z: 7.89e-43, w: 1.7973212e-38}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -161564,7 +161572,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 1.7e-44, z: 5.074e-42, w: 3.0450814e-36}
+  m_BoundingSphereOverride: {x: 7.4992238e+28, y: 7.2064716e+31, z: 840439.2, w: 0.0000006713108}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -204656,7 +204664,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 4.8e-44, z: 1.5346e-41, w: 0}
+  m_BoundingSphereOverride: {x: 7.4992238e+28, y: 7.2064716e+31, z: 840439.2, w: 0.0000006713108}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -205268,7 +205276,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 3.4e-44, z: 6.147e-42, w: 0}
+  m_BoundingSphereOverride: {x: 0, y: 4e-45, z: 0, w: 1.6114932e-38}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -206914,7 +206922,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 5.9e-44, z: 1.1604e-41, w: 0}
+  m_BoundingSphereOverride: {x: 0.6628778, y: 0.6336039, z: 0.5622152, w: 0.6015631}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -219815,7 +219823,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 5.5e-44, z: 4.259e-42, w: 0}
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -222923,7 +222931,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 1.8e-44, z: 6.882e-42, w: 4.644764e-36}
+  m_BoundingSphereOverride: {x: 7.4992238e+28, y: 7.2064716e+31, z: 840439.2, w: 0.0000006713108}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -223017,7 +223025,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_BoundingSphereOverride: {x: 7.89e-43, y: 0, z: 0, w: 1e-45}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -224388,7 +224396,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 1e-45, z: 4.188e-42, w: 2.9739089e-36}
+  m_BoundingSphereOverride: {x: 0, y: 3.2940015e-36, z: 7.89e-43, w: 1.49970235e-36}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -224482,7 +224490,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 4.6e-44, z: 1.5472e-41, w: 2.45373e-40}
+  m_BoundingSphereOverride: {x: 0, y: -5.5392942, z: 600, w: 1.466194}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -225315,7 +225323,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 1.7e-44, z: 6.913e-42, w: 3.0434482e+17}
+  m_BoundingSphereOverride: {x: 7.4992238e+28, y: 7.2064716e+31, z: 840439.2, w: 0.0000006713108}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -225574,7 +225582,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 4.3e-44, z: 1.2708e-41, w: 0}
+  m_BoundingSphereOverride: {x: 4.5904e-41, y: 0, z: 0, w: 6e-44}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -225668,7 +225676,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 3e-44, z: 1.2907e-41, w: 1.0690226e-38}
+  m_BoundingSphereOverride: {x: 0, y: 2.9575062e-36, z: 7.89e-43, w: 3.07e-43}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -228118,7 +228126,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 3.9e-44, z: 1.4404e-41, w: 0}
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -228212,7 +228220,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 3.9e-44, z: 1.6273e-41, w: -1.8642648e+24}
+  m_BoundingSphereOverride: {x: 4.5904e-41, y: 0, z: 0, w: 6e-44}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -231119,7 +231127,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 1.02e-43, y: 3.4e-44, z: 1.2274e-41, w: 0}
+  m_BoundingSphereOverride: {x: 3.4591816e-30, y: 2.945166e+17, z: 2.4100267e-21, w: NaN}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -235156,220 +235164,328 @@ LightProbeGroup:
   m_GameObject: {fileID: 2074675318}
   m_Enabled: 1
   m_SourcePositions:
-  - {x: -11.757629, y: 3.9579792, z: -70.31143}
-  - {x: -11.511581, y: 4.3104115, z: -65.88403}
+  - {x: -11.757629, y: 11.208498, z: -70.31143}
+  - {x: -11.511581, y: 11.56093, z: -65.88403}
   - {x: -11.729324, y: -1, z: -70.31143}
   - {x: -11.511581, y: -1, z: -65.88403}
-  - {x: 33.020447, y: 4.214548, z: -65.86362}
-  - {x: 33.387253, y: 3.8472347, z: -71.203064}
+  - {x: 33.020447, y: 11.465067, z: -65.86362}
+  - {x: 33.387253, y: 11.097754, z: -71.203064}
   - {x: 33.020447, y: -1.5671768, z: -65.86362}
   - {x: 32.961304, y: -1.5671768, z: -71.203064}
-  - {x: 15.220215, y: 3.9579792, z: -70.31143}
-  - {x: 15.466263, y: 4.3104115, z: -65.88403}
+  - {x: 15.220215, y: 11.208498, z: -70.31143}
+  - {x: 15.466263, y: 11.56093, z: -65.88403}
   - {x: 15.24852, y: -1, z: -70.31143}
   - {x: 15.466263, y: -1, z: -65.88403}
-  - {x: 6.5125275, y: 3.9579792, z: -70.31143}
-  - {x: 6.7585754, y: 4.3104115, z: -65.88403}
+  - {x: 6.5125275, y: 11.208498, z: -70.31143}
+  - {x: 6.7585754, y: 11.56093, z: -65.88403}
   - {x: 6.5408325, y: -1, z: -70.31143}
   - {x: 6.7585754, y: -1, z: -65.88403}
-  - {x: -2.6034088, y: 3.9579792, z: -70.31143}
-  - {x: -2.3573608, y: 4.3104115, z: -65.88403}
+  - {x: -2.6034088, y: 11.208498, z: -70.31143}
+  - {x: -2.3573608, y: 11.56093, z: -65.88403}
   - {x: -2.5751038, y: -1, z: -70.31143}
   - {x: -2.3573608, y: -1, z: -65.88403}
-  - {x: -11.757629, y: 3.9579792, z: -0.10836792}
-  - {x: -11.511581, y: 4.3104115, z: 4.319031}
+  - {x: -11.757629, y: 11.208498, z: -0.10836792}
+  - {x: -11.511581, y: 11.56093, z: 4.319031}
   - {x: -11.729324, y: -1, z: -0.10836792}
   - {x: -11.511581, y: -1, z: 4.319031}
-  - {x: 33.020447, y: 4.214548, z: 4.339447}
-  - {x: 33.387253, y: 3.8472347, z: -1}
+  - {x: 33.020447, y: 11.465067, z: 4.339447}
+  - {x: 33.387253, y: 11.097754, z: -1}
   - {x: 33.020447, y: -1.5671768, z: 4.339447}
   - {x: 32.961304, y: -1.5671768, z: -1}
-  - {x: 15.220215, y: 3.9579792, z: -0.10836792}
-  - {x: 15.466263, y: 4.3104115, z: 4.319031}
+  - {x: 15.220215, y: 11.208498, z: -0.10836792}
+  - {x: 15.466263, y: 11.56093, z: 4.319031}
   - {x: 15.24852, y: -1, z: -0.10836792}
   - {x: 15.466263, y: -1, z: 4.319031}
-  - {x: 6.5125275, y: 3.9579792, z: -0.10836792}
-  - {x: 6.7585754, y: 4.3104115, z: 4.319031}
+  - {x: 6.5125275, y: 11.208498, z: -0.10836792}
+  - {x: 6.7585754, y: 11.56093, z: 4.319031}
   - {x: 6.5408325, y: -1, z: -0.10836792}
   - {x: 6.7585754, y: -1, z: 4.319031}
-  - {x: -2.6034088, y: 3.9579792, z: -0.10836792}
-  - {x: -2.3573608, y: 4.3104115, z: 4.319031}
+  - {x: -2.6034088, y: 11.208498, z: -0.10836792}
+  - {x: -2.3573608, y: 11.56093, z: 4.319031}
   - {x: -2.5751038, y: -1, z: -0.10836792}
   - {x: -2.3573608, y: -1, z: 4.319031}
-  - {x: -11.757629, y: 3.9579792, z: -14.320709}
-  - {x: -11.511581, y: 4.3104115, z: -9.893311}
+  - {x: -11.757629, y: 11.208498, z: -14.320709}
+  - {x: -11.511581, y: 11.56093, z: -9.893311}
   - {x: -11.729324, y: -1, z: -14.320709}
   - {x: -11.511581, y: -1, z: -9.893311}
-  - {x: 33.020447, y: 4.214548, z: -9.872894}
-  - {x: 33.387253, y: 3.8472347, z: -15.212341}
+  - {x: 33.020447, y: 11.465067, z: -9.872894}
+  - {x: 33.387253, y: 11.097754, z: -15.212341}
   - {x: 33.020447, y: -1.5671768, z: -9.872894}
   - {x: 32.961304, y: -1.5671768, z: -15.212341}
-  - {x: 15.220215, y: 3.9579792, z: -14.320709}
-  - {x: 15.466263, y: 4.3104115, z: -9.893311}
+  - {x: 15.220215, y: 11.208498, z: -14.320709}
+  - {x: 15.466263, y: 11.56093, z: -9.893311}
   - {x: 15.24852, y: -1, z: -14.320709}
   - {x: 15.466263, y: -1, z: -9.893311}
-  - {x: 6.5125275, y: 3.9579792, z: -14.320709}
-  - {x: 6.7585754, y: 4.3104115, z: -9.893311}
+  - {x: 6.5125275, y: 11.208498, z: -14.320709}
+  - {x: 6.7585754, y: 11.56093, z: -9.893311}
   - {x: 6.5408325, y: -1, z: -14.320709}
   - {x: 6.7585754, y: -1, z: -9.893311}
-  - {x: -2.6034088, y: 3.9579792, z: -14.320709}
-  - {x: -2.3573608, y: 4.3104115, z: -9.893311}
+  - {x: -2.6034088, y: 11.208498, z: -14.320709}
+  - {x: -2.3573608, y: 11.56093, z: -9.893311}
   - {x: -2.5751038, y: -1, z: -14.320709}
   - {x: -2.3573608, y: -1, z: -9.893311}
-  - {x: -11.757629, y: 3.9579792, z: -29.314148}
-  - {x: -11.511581, y: 4.3104115, z: -24.88675}
+  - {x: -11.757629, y: 11.208498, z: -29.314148}
+  - {x: -11.511581, y: 11.56093, z: -24.88675}
   - {x: -11.729324, y: -1, z: -29.314148}
   - {x: -11.511581, y: -1, z: -24.88675}
-  - {x: 33.020447, y: 4.214548, z: -24.866333}
-  - {x: 33.387253, y: 3.8472347, z: -30.20578}
+  - {x: 33.020447, y: 11.465067, z: -24.866333}
+  - {x: 33.387253, y: 11.097754, z: -30.20578}
   - {x: 33.020447, y: -1.5671768, z: -24.866333}
   - {x: 32.961304, y: -1.5671768, z: -30.20578}
-  - {x: 15.220215, y: 3.9579792, z: -29.314148}
-  - {x: 15.466263, y: 4.3104115, z: -24.88675}
+  - {x: 15.220215, y: 11.208498, z: -29.314148}
+  - {x: 15.466263, y: 11.56093, z: -24.88675}
   - {x: 15.24852, y: -1, z: -29.314148}
   - {x: 15.466263, y: -1, z: -24.88675}
-  - {x: 6.5125275, y: 3.9579792, z: -29.314148}
-  - {x: 6.7585754, y: 4.3104115, z: -24.88675}
+  - {x: 6.5125275, y: 11.208498, z: -29.314148}
+  - {x: 6.7585754, y: 11.56093, z: -24.88675}
   - {x: 6.5408325, y: -1, z: -29.314148}
   - {x: 6.7585754, y: -1, z: -24.88675}
-  - {x: -2.6034088, y: 3.9579792, z: -29.314148}
-  - {x: -2.3573608, y: 4.3104115, z: -24.88675}
+  - {x: -2.6034088, y: 11.208498, z: -29.314148}
+  - {x: -2.3573608, y: 11.56093, z: -24.88675}
   - {x: -2.5751038, y: -1, z: -29.314148}
   - {x: -2.3573608, y: -1, z: -24.88675}
-  - {x: -11.757629, y: 3.9579792, z: -45.0119}
-  - {x: -11.511581, y: 4.3104115, z: -40.584503}
+  - {x: -11.757629, y: 11.208498, z: -45.0119}
+  - {x: -11.511581, y: 11.56093, z: -40.584503}
   - {x: -11.729324, y: -1, z: -45.0119}
   - {x: -11.511581, y: -1, z: -40.584503}
-  - {x: 33.020447, y: 4.214548, z: -40.564087}
-  - {x: 33.387253, y: 3.8472347, z: -45.903534}
+  - {x: 33.020447, y: 11.465067, z: -40.564087}
+  - {x: 33.387253, y: 11.097754, z: -45.903534}
   - {x: 33.020447, y: -1.5671768, z: -40.564087}
   - {x: 32.961304, y: -1.5671768, z: -45.903534}
-  - {x: 15.220215, y: 3.9579792, z: -45.0119}
-  - {x: 15.466263, y: 4.3104115, z: -40.584503}
+  - {x: 15.220215, y: 11.208498, z: -45.0119}
+  - {x: 15.466263, y: 11.56093, z: -40.584503}
   - {x: 15.24852, y: -1, z: -45.0119}
   - {x: 15.466263, y: -1, z: -40.584503}
-  - {x: 6.5125275, y: 3.9579792, z: -45.0119}
-  - {x: 6.7585754, y: 4.3104115, z: -40.584503}
+  - {x: 6.5125275, y: 11.208498, z: -45.0119}
+  - {x: 6.7585754, y: 11.56093, z: -40.584503}
   - {x: 6.5408325, y: -1, z: -45.0119}
   - {x: 6.7585754, y: -1, z: -40.584503}
-  - {x: -2.6034088, y: 3.9579792, z: -45.0119}
-  - {x: -2.3573608, y: 4.3104115, z: -40.584503}
+  - {x: -2.6034088, y: 11.208498, z: -45.0119}
+  - {x: -2.3573608, y: 11.56093, z: -40.584503}
   - {x: -2.5751038, y: -1, z: -45.0119}
   - {x: -2.3573608, y: -1, z: -40.584503}
-  - {x: -11.757629, y: 3.9579792, z: -60.083923}
-  - {x: -11.511581, y: 4.3104115, z: -55.656525}
+  - {x: -11.757629, y: 11.208498, z: -60.083923}
+  - {x: -11.511581, y: 11.56093, z: -55.656525}
   - {x: -11.729324, y: -1, z: -60.083923}
   - {x: -11.511581, y: -1, z: -55.656525}
-  - {x: 33.020447, y: 4.214548, z: -55.63611}
-  - {x: 33.387253, y: 3.8472347, z: -60.975555}
+  - {x: 33.020447, y: 11.465067, z: -55.63611}
+  - {x: 33.387253, y: 11.097754, z: -60.975555}
   - {x: 33.020447, y: -1.5671768, z: -55.63611}
   - {x: 32.961304, y: -1.5671768, z: -60.975555}
-  - {x: 15.220215, y: 3.9579792, z: -60.083923}
-  - {x: 15.466263, y: 4.3104115, z: -55.656525}
+  - {x: 15.220215, y: 11.208498, z: -60.083923}
+  - {x: 15.466263, y: 11.56093, z: -55.656525}
   - {x: 15.24852, y: -1, z: -60.083923}
   - {x: 15.466263, y: -1, z: -55.656525}
-  - {x: 6.5125275, y: 3.9579792, z: -60.083923}
-  - {x: 6.7585754, y: 4.3104115, z: -55.656525}
+  - {x: 6.5125275, y: 11.208498, z: -60.083923}
+  - {x: 6.7585754, y: 11.56093, z: -55.656525}
   - {x: 6.5408325, y: -1, z: -60.083923}
   - {x: 6.7585754, y: -1, z: -55.656525}
-  - {x: -2.6034088, y: 3.9579792, z: -60.083923}
-  - {x: -2.3573608, y: 4.3104115, z: -55.656525}
+  - {x: -2.6034088, y: 11.208498, z: -60.083923}
+  - {x: -2.3573608, y: 11.56093, z: -55.656525}
   - {x: -2.5751038, y: -1, z: -60.083923}
   - {x: -2.3573608, y: -1, z: -55.656525}
-  - {x: -20.826874, y: 4.214548, z: -65.86362}
-  - {x: -20.460068, y: 3.8472347, z: -71.203064}
+  - {x: -20.826874, y: 11.465067, z: -65.86362}
+  - {x: -20.460068, y: 11.097754, z: -71.203064}
   - {x: -20.826874, y: -1.5671768, z: -65.86362}
   - {x: -20.886017, y: -1.5671768, z: -71.203064}
   - {x: -20.886017, y: -1.5671768, z: -30.20578}
-  - {x: -20.460068, y: 3.8472347, z: -45.903534}
+  - {x: -20.460068, y: 11.097754, z: -45.903534}
   - {x: -20.826874, y: -1.5671768, z: -40.564087}
   - {x: -20.886017, y: -1.5671768, z: -45.903534}
-  - {x: -20.826874, y: 4.214548, z: -55.63611}
-  - {x: -20.460068, y: 3.8472347, z: -60.975555}
+  - {x: -20.826874, y: 11.465067, z: -55.63611}
+  - {x: -20.460068, y: 11.097754, z: -60.975555}
   - {x: -20.826874, y: -1.5671768, z: -55.63611}
   - {x: -20.886017, y: -1.5671768, z: -60.975555}
   - {x: -20.886017, y: -1.5671768, z: -1}
   - {x: -20.826874, y: -1.5671768, z: -9.872894}
   - {x: -20.886017, y: -1.5671768, z: -15.212341}
-  - {x: -20.826874, y: 4.214548, z: -24.866333}
-  - {x: -20.460068, y: 3.8472347, z: -30.20578}
+  - {x: -20.826874, y: 11.465067, z: -24.866333}
+  - {x: -20.460068, y: 11.097754, z: -30.20578}
   - {x: -20.826874, y: -1.5671768, z: -24.866333}
-  - {x: -20.826874, y: 4.214548, z: -40.564087}
-  - {x: -20.826874, y: 4.214548, z: 4.339447}
-  - {x: -20.460068, y: 3.8472347, z: -1}
+  - {x: -20.826874, y: 11.465067, z: -40.564087}
+  - {x: -20.826874, y: 11.465067, z: 4.339447}
+  - {x: -20.460068, y: 11.097754, z: -1}
   - {x: -20.826874, y: -1.5671768, z: 4.339447}
-  - {x: -20.826874, y: 4.214548, z: -9.872894}
-  - {x: -20.460068, y: 3.8472347, z: -15.212341}
-  - {x: -28.860535, y: 4.214548, z: -65.86362}
-  - {x: -28.493729, y: 3.8472347, z: -71.203064}
+  - {x: -20.826874, y: 11.465067, z: -9.872894}
+  - {x: -20.460068, y: 11.097754, z: -15.212341}
+  - {x: -28.860535, y: 11.465067, z: -65.86362}
+  - {x: -28.493729, y: 11.097754, z: -71.203064}
   - {x: -28.860535, y: -1.5671768, z: -65.86362}
   - {x: -28.919678, y: -1.5671768, z: -71.203064}
   - {x: -28.919678, y: -1.5671768, z: -30.20578}
-  - {x: -28.493729, y: 3.8472347, z: -45.903534}
+  - {x: -28.493729, y: 11.097754, z: -45.903534}
   - {x: -28.860535, y: -1.5671768, z: -40.564087}
   - {x: -28.919678, y: -1.5671768, z: -45.903534}
-  - {x: -28.860535, y: 4.214548, z: -55.63611}
-  - {x: -28.493729, y: 3.8472347, z: -60.975555}
+  - {x: -28.860535, y: 11.465067, z: -55.63611}
+  - {x: -28.493729, y: 11.097754, z: -60.975555}
   - {x: -28.860535, y: -1.5671768, z: -55.63611}
   - {x: -28.919678, y: -1.5671768, z: -60.975555}
   - {x: -28.919678, y: -1.5671768, z: -1}
   - {x: -28.860535, y: -1.5671768, z: -9.872894}
   - {x: -28.919678, y: -1.5671768, z: -15.212341}
-  - {x: -28.860535, y: 4.214548, z: -24.866333}
-  - {x: -28.493729, y: 3.8472347, z: -30.20578}
+  - {x: -28.860535, y: 11.465067, z: -24.866333}
+  - {x: -28.493729, y: 11.097754, z: -30.20578}
   - {x: -28.860535, y: -1.5671768, z: -24.866333}
-  - {x: -28.860535, y: 4.214548, z: -40.564087}
-  - {x: -28.860535, y: 4.214548, z: 4.339447}
-  - {x: -28.493729, y: 3.8472347, z: -1}
+  - {x: -28.860535, y: 11.465067, z: -40.564087}
+  - {x: -28.860535, y: 11.465067, z: 4.339447}
+  - {x: -28.493729, y: 11.097754, z: -1}
   - {x: -28.860535, y: -1.5671768, z: 4.339447}
-  - {x: -28.860535, y: 4.214548, z: -9.872894}
-  - {x: -28.493729, y: 3.8472347, z: -15.212341}
-  - {x: -37.72058, y: 4.214548, z: -65.86362}
-  - {x: -37.353775, y: 3.8472347, z: -71.203064}
+  - {x: -28.860535, y: 11.465067, z: -9.872894}
+  - {x: -28.493729, y: 11.097754, z: -15.212341}
+  - {x: -37.72058, y: 11.465067, z: -65.86362}
+  - {x: -37.353775, y: 11.097754, z: -71.203064}
   - {x: -37.72058, y: -1.5671768, z: -65.86362}
   - {x: -37.779724, y: -1.5671768, z: -71.203064}
   - {x: -37.779724, y: -1.5671768, z: -30.20578}
-  - {x: -37.353775, y: 3.8472347, z: -45.903534}
+  - {x: -37.353775, y: 11.097754, z: -45.903534}
   - {x: -37.72058, y: -1.5671768, z: -40.564087}
   - {x: -37.779724, y: -1.5671768, z: -45.903534}
-  - {x: -37.72058, y: 4.214548, z: -55.63611}
-  - {x: -37.353775, y: 3.8472347, z: -60.975555}
+  - {x: -37.72058, y: 11.465067, z: -55.63611}
+  - {x: -37.353775, y: 11.097754, z: -60.975555}
   - {x: -37.72058, y: -1.5671768, z: -55.63611}
   - {x: -37.779724, y: -1.5671768, z: -60.975555}
   - {x: -37.779724, y: -1.5671768, z: -1}
   - {x: -37.72058, y: -1.5671768, z: -9.872894}
   - {x: -37.779724, y: -1.5671768, z: -15.212341}
-  - {x: -37.72058, y: 4.214548, z: -24.866333}
-  - {x: -37.353775, y: 3.8472347, z: -30.20578}
+  - {x: -37.72058, y: 11.465067, z: -24.866333}
+  - {x: -37.353775, y: 11.097754, z: -30.20578}
   - {x: -37.72058, y: -1.5671768, z: -24.866333}
-  - {x: -37.72058, y: 4.214548, z: -40.564087}
-  - {x: -37.72058, y: 4.214548, z: 4.339447}
-  - {x: -37.353775, y: 3.8472347, z: -1}
+  - {x: -37.72058, y: 11.465067, z: -40.564087}
+  - {x: -37.72058, y: 11.465067, z: 4.339447}
+  - {x: -37.353775, y: 11.097754, z: -1}
   - {x: -37.72058, y: -1.5671768, z: 4.339447}
-  - {x: -37.72058, y: 4.214548, z: -9.872894}
-  - {x: -37.353775, y: 3.8472347, z: -15.212341}
-  - {x: 23.76001, y: 4.214548, z: -65.86362}
-  - {x: 24.126816, y: 3.8472347, z: -71.203064}
+  - {x: -37.72058, y: 11.465067, z: -9.872894}
+  - {x: -37.353775, y: 11.097754, z: -15.212341}
+  - {x: 23.76001, y: 11.465067, z: -65.86362}
+  - {x: 24.126816, y: 11.097754, z: -71.203064}
   - {x: 23.76001, y: -1.5671768, z: -65.86362}
   - {x: 23.700867, y: -1.5671768, z: -71.203064}
   - {x: 23.700867, y: -1.5671768, z: -30.20578}
-  - {x: 24.126816, y: 3.8472347, z: -45.903534}
+  - {x: 24.126816, y: 11.097754, z: -45.903534}
   - {x: 23.76001, y: -1.5671768, z: -40.564087}
   - {x: 23.700867, y: -1.5671768, z: -45.903534}
-  - {x: 23.76001, y: 4.214548, z: -55.63611}
-  - {x: 24.126816, y: 3.8472347, z: -60.975555}
+  - {x: 23.76001, y: 11.465067, z: -55.63611}
+  - {x: 24.126816, y: 11.097754, z: -60.975555}
   - {x: 23.76001, y: -1.5671768, z: -55.63611}
   - {x: 23.700867, y: -1.5671768, z: -60.975555}
   - {x: 23.700867, y: -1.5671768, z: -1}
   - {x: 23.76001, y: -1.5671768, z: -9.872894}
   - {x: 23.700867, y: -1.5671768, z: -15.212341}
+  - {x: 23.76001, y: 11.465067, z: -24.866333}
+  - {x: 24.126816, y: 11.097754, z: -30.20578}
+  - {x: 23.76001, y: -1.5671768, z: -24.866333}
+  - {x: 23.76001, y: 11.465067, z: -40.564087}
+  - {x: 23.76001, y: 11.465067, z: 4.339447}
+  - {x: 24.126816, y: 11.097754, z: -1}
+  - {x: 23.76001, y: -1.5671768, z: 4.339447}
+  - {x: 23.76001, y: 11.465067, z: -9.872894}
+  - {x: 24.126816, y: 11.097754, z: -15.212341}
+  - {x: -11.757629, y: 3.9579792, z: -70.31143}
+  - {x: -11.511581, y: 4.3104115, z: -65.88403}
+  - {x: 33.020447, y: 4.214548, z: -65.86362}
+  - {x: 33.387253, y: 3.8472347, z: -71.203064}
+  - {x: 15.220215, y: 3.9579792, z: -70.31143}
+  - {x: 15.466263, y: 4.3104115, z: -65.88403}
+  - {x: 6.5125275, y: 3.9579792, z: -70.31143}
+  - {x: 6.7585754, y: 4.3104115, z: -65.88403}
+  - {x: -2.6034088, y: 3.9579792, z: -70.31143}
+  - {x: -2.3573608, y: 4.3104115, z: -65.88403}
+  - {x: -11.757629, y: 3.9579792, z: -0.10836792}
+  - {x: -11.511581, y: 4.3104115, z: 4.319031}
+  - {x: 33.020447, y: 4.214548, z: 4.339447}
+  - {x: 33.387253, y: 3.8472347, z: -1}
+  - {x: 15.220215, y: 3.9579792, z: -0.10836792}
+  - {x: 15.466263, y: 4.3104115, z: 4.319031}
+  - {x: 6.5125275, y: 3.9579792, z: -0.10836792}
+  - {x: 6.7585754, y: 4.3104115, z: 4.319031}
+  - {x: -2.6034088, y: 3.9579792, z: -0.10836792}
+  - {x: -2.3573608, y: 4.3104115, z: 4.319031}
+  - {x: -11.757629, y: 3.9579792, z: -14.320709}
+  - {x: -11.511581, y: 4.3104115, z: -9.893311}
+  - {x: 33.020447, y: 4.214548, z: -9.872894}
+  - {x: 33.387253, y: 3.8472347, z: -15.212341}
+  - {x: 15.220215, y: 3.9579792, z: -14.320709}
+  - {x: 15.466263, y: 4.3104115, z: -9.893311}
+  - {x: 6.5125275, y: 3.9579792, z: -14.320709}
+  - {x: 6.7585754, y: 4.3104115, z: -9.893311}
+  - {x: -2.6034088, y: 3.9579792, z: -14.320709}
+  - {x: -2.3573608, y: 4.3104115, z: -9.893311}
+  - {x: -11.757629, y: 3.9579792, z: -29.314148}
+  - {x: -11.511581, y: 4.3104115, z: -24.88675}
+  - {x: 33.020447, y: 4.214548, z: -24.866333}
+  - {x: 33.387253, y: 3.8472347, z: -30.20578}
+  - {x: 15.220215, y: 3.9579792, z: -29.314148}
+  - {x: 15.466263, y: 4.3104115, z: -24.88675}
+  - {x: 6.5125275, y: 3.9579792, z: -29.314148}
+  - {x: 6.7585754, y: 4.3104115, z: -24.88675}
+  - {x: -2.6034088, y: 3.9579792, z: -29.314148}
+  - {x: -2.3573608, y: 4.3104115, z: -24.88675}
+  - {x: -11.757629, y: 3.9579792, z: -45.0119}
+  - {x: -11.511581, y: 4.3104115, z: -40.584503}
+  - {x: 33.020447, y: 4.214548, z: -40.564087}
+  - {x: 33.387253, y: 3.8472347, z: -45.903534}
+  - {x: 15.220215, y: 3.9579792, z: -45.0119}
+  - {x: 15.466263, y: 4.3104115, z: -40.584503}
+  - {x: 6.5125275, y: 3.9579792, z: -45.0119}
+  - {x: 6.7585754, y: 4.3104115, z: -40.584503}
+  - {x: -2.6034088, y: 3.9579792, z: -45.0119}
+  - {x: -2.3573608, y: 4.3104115, z: -40.584503}
+  - {x: -11.757629, y: 3.9579792, z: -60.083923}
+  - {x: -11.511581, y: 4.3104115, z: -55.656525}
+  - {x: 33.020447, y: 4.214548, z: -55.63611}
+  - {x: 33.387253, y: 3.8472347, z: -60.975555}
+  - {x: 15.220215, y: 3.9579792, z: -60.083923}
+  - {x: 15.466263, y: 4.3104115, z: -55.656525}
+  - {x: 6.5125275, y: 3.9579792, z: -60.083923}
+  - {x: 6.7585754, y: 4.3104115, z: -55.656525}
+  - {x: -2.6034088, y: 3.9579792, z: -60.083923}
+  - {x: -2.3573608, y: 4.3104115, z: -55.656525}
+  - {x: -20.826874, y: 4.214548, z: -65.86362}
+  - {x: -20.460068, y: 3.8472347, z: -71.203064}
+  - {x: -20.460068, y: 3.8472347, z: -45.903534}
+  - {x: -20.826874, y: 4.214548, z: -55.63611}
+  - {x: -20.460068, y: 3.8472347, z: -60.975555}
+  - {x: -20.826874, y: 4.214548, z: -24.866333}
+  - {x: -20.460068, y: 3.8472347, z: -30.20578}
+  - {x: -20.826874, y: 4.214548, z: -40.564087}
+  - {x: -20.826874, y: 4.214548, z: 4.339447}
+  - {x: -20.460068, y: 3.8472347, z: -1}
+  - {x: -20.826874, y: 4.214548, z: -9.872894}
+  - {x: -20.460068, y: 3.8472347, z: -15.212341}
+  - {x: -28.860535, y: 4.214548, z: -65.86362}
+  - {x: -28.493729, y: 3.8472347, z: -71.203064}
+  - {x: -28.493729, y: 3.8472347, z: -45.903534}
+  - {x: -28.860535, y: 4.214548, z: -55.63611}
+  - {x: -28.493729, y: 3.8472347, z: -60.975555}
+  - {x: -28.860535, y: 4.214548, z: -24.866333}
+  - {x: -28.493729, y: 3.8472347, z: -30.20578}
+  - {x: -28.860535, y: 4.214548, z: -40.564087}
+  - {x: -28.860535, y: 4.214548, z: 4.339447}
+  - {x: -28.493729, y: 3.8472347, z: -1}
+  - {x: -28.860535, y: 4.214548, z: -9.872894}
+  - {x: -28.493729, y: 3.8472347, z: -15.212341}
+  - {x: -37.72058, y: 4.214548, z: -65.86362}
+  - {x: -37.353775, y: 3.8472347, z: -71.203064}
+  - {x: -37.353775, y: 3.8472347, z: -45.903534}
+  - {x: -37.72058, y: 4.214548, z: -55.63611}
+  - {x: -37.353775, y: 3.8472347, z: -60.975555}
+  - {x: -37.72058, y: 4.214548, z: -24.866333}
+  - {x: -37.353775, y: 3.8472347, z: -30.20578}
+  - {x: -37.72058, y: 4.214548, z: -40.564087}
+  - {x: -37.72058, y: 4.214548, z: 4.339447}
+  - {x: -37.353775, y: 3.8472347, z: -1}
+  - {x: -37.72058, y: 4.214548, z: -9.872894}
+  - {x: -37.353775, y: 3.8472347, z: -15.212341}
+  - {x: 23.76001, y: 4.214548, z: -65.86362}
+  - {x: 24.126816, y: 3.8472347, z: -71.203064}
+  - {x: 24.126816, y: 3.8472347, z: -45.903534}
+  - {x: 23.76001, y: 4.214548, z: -55.63611}
+  - {x: 24.126816, y: 3.8472347, z: -60.975555}
   - {x: 23.76001, y: 4.214548, z: -24.866333}
   - {x: 24.126816, y: 3.8472347, z: -30.20578}
-  - {x: 23.76001, y: -1.5671768, z: -24.866333}
   - {x: 23.76001, y: 4.214548, z: -40.564087}
   - {x: 23.76001, y: 4.214548, z: 4.339447}
   - {x: 24.126816, y: 3.8472347, z: -1}
-  - {x: 23.76001, y: -1.5671768, z: 4.339447}
   - {x: 23.76001, y: 4.214548, z: -9.872894}
   - {x: 24.126816, y: 3.8472347, z: -15.212341}
   m_Dering: 1
@@ -240354,7 +240470,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 0, y: NaN, z: 0, w: 0}
+  m_BoundingSphereOverride: {x: 7.89e-43, y: 7e-45, z: 0, w: 1.6114932e-38}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
