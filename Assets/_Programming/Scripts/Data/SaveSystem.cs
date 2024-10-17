@@ -18,7 +18,7 @@ public static class SaveSystem
 
     public static PlayerData LoadPlayer()
     {
-        string path = Application.persistentDataPath + "/checkpoint.ebic";
+        string path = Application.persistentDataPath + "/player.ebic";
 
         if(File.Exists(path))
         {
