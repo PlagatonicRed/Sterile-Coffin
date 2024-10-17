@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 /// <summary>
@@ -62,7 +63,7 @@ public class Encounter : MonoBehaviour
             return;
         }
 
-        AudioManager.instance.PlayMusic("Encounter_1");
+        PlayMusic("Encounter_1");
         currentWave = 0;
         encounterSysRef.currentEncounter = this;
         int temp = 0;
@@ -93,7 +94,7 @@ public class Encounter : MonoBehaviour
         {
             barrier.SetActive(false);
         }        
-        AudioManager.instance.PlayMusic("Level_1");
+        PlayMusic("Level_1");
     }
 
     public void EnemyKilled()
@@ -147,5 +148,21 @@ public class Encounter : MonoBehaviour
             StartEncounter();
             encounterTrigger.enabled = false;
         }
+    }
+
+    private void PlayMusic(string musicName)
+    {
+        if(AudioManager.instance != null)
+        {
+            AudioManager.instance.PlayMusic(musicName);
+        }        
+    }
+
+    private void PlaySound(string soundName)
+    {
+        if(AudioManager.instance != null)
+        {
+            AudioManager.instance.PlayMusic(soundName);
+        }        
     }
 }
