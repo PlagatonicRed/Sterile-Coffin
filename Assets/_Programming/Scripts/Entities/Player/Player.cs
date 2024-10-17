@@ -32,8 +32,13 @@ public class Player : Entity
             currentEncounter.DeactivateBarriers();
             currentEncounter.encounterTrigger.enabled = true;
             FindObjectOfType<EncounterSystem>().currentEncounter = null;
-        }
 
+        }
+        
+        if(AudioManager.instance != null)
+        {
+            AudioManager.instance.PlayMusic("Level_1");
+        }    
 
         GameManager.LoadPlayer(this);
 
