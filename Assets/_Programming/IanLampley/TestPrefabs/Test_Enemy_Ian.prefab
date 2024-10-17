@@ -164,6 +164,9 @@ MonoBehaviour:
   - {fileID: 1289493974544199652}
   movement: {fileID: 0}
   attackRange: 2
+  agressiveness: 2
+  passiveness: 0
+  updateTime: 1.46
   attackCooldown: 1
 --- !u!114 &2857287528032852143
 MonoBehaviour:

@@ -15,6 +15,15 @@ public class EnemyController : MonoBehaviour
     [SerializeField]
     private float attackRange = 2;
 
+    [SerializeField, Range(0, 100)]
+    private int agressiveness = 1;
+
+    [SerializeField, Range(0, 100)]
+    private int passiveness = 1;
+
+    [SerializeField, Range(0, 5)]
+    private float updateTime = 1; 
+
     [SerializeField]
     private float attackCooldown = 1;
 
@@ -25,6 +34,10 @@ public class EnemyController : MonoBehaviour
     private enum State {Chasing, Attacking, Fleeing, Idle}
     
     private State currentState = State.Chasing;
+
+    private float movementCooldownTimer = 0;
+
+    private int moveType;
 
     // Start is called before the first frame update
     void Start()
@@ -48,6 +61,15 @@ public class EnemyController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if(movementCooldownTimer > 0)
+        {
+            cooldownTimer -= Time.deltaTime;
+        }
+        else
+        {
+            cooldownTimer = updateTime;
+            moveType = Random.Range(-passiveness, agressiveness+1);
+        }
         if(cooldownTimer > 0)
         {
             cooldownTimer -= Time.deltaTime;
@@ -68,7 +90,19 @@ public class EnemyController : MonoBehaviour
                 {
                     SwitchState(State.Attacking);
                 }
-                movement.MovePerpendicular(player);
+
+                if(moveType < 0)
+                {
+                    movement.MoveTowards(-player.position);
+                }
+                else if(moveType > 0)
+                {
+                    movement.MoveTowards(player.position);
+                }
+                else
+                {
+                    movement.MovePerpendicular(player);
+                }
                 break;
 
             case State.Attacking:
