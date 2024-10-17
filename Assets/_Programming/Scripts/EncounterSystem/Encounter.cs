@@ -61,6 +61,8 @@ public class Encounter : MonoBehaviour
             Debug.LogWarning("Ecounter overlap");
             return;
         }
+
+        AudioManager.instance.PlayMusic("Encounter_1");
         currentWave = 0;
         encounterSysRef.currentEncounter = this;
         int temp = 0;
@@ -91,6 +93,7 @@ public class Encounter : MonoBehaviour
         {
             barrier.SetActive(false);
         }        
+        AudioManager.instance.PlayMusic("Level_1");
     }
 
     public void EnemyKilled()
