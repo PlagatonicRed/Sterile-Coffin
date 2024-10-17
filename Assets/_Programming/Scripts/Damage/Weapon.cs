@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -9,7 +10,7 @@ using UnityEngine.UI;
 */
 public abstract class Weapon : MonoBehaviour
 {
-
+    
 
     [SerializeField]
     public float damage = 0;
@@ -19,8 +20,16 @@ public abstract class Weapon : MonoBehaviour
 
     [SerializeField]
     private Image UIRef;
+
+    [SerializeField]
+    protected AudioSource audioSource;
+
     private void Awake()
     {
+        if(audioSource == null)
+        {
+            audioSource = gameObject.AddComponent<AudioSource>();
+        }
         //UIRef = GameObject.Find("GunImage").GetComponent<Image>();
     }
     public void Equip()
@@ -43,4 +52,6 @@ public abstract class Weapon : MonoBehaviour
     abstract public void Use();
 
     abstract public void StopUse();
+
+
 }

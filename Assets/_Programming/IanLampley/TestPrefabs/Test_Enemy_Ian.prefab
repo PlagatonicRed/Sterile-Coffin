@@ -195,9 +195,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   damage: 1
-  range: 3
+  range: 10
   duration: 1
-  attackDelay: 0
+  attackDelay: 1
   bodyLength: 1.5
   width: 3
   height: 2

@@ -32,7 +32,7 @@ public class Player : Entity
             FindObjectOfType<EncounterSystem>().currentEncounter = null;
         }
 
-
+        
         GameManager.LoadPlayer(this);
 
     }

@@ -52,6 +52,10 @@ public class AudioManager : MonoBehaviour
         {
             music.Add(musicList[i].soundName, musicList[i].sound);
         }
+        for(int i = 0; i < sfxList.Count; i++)
+        {
+            sfx.Add(sfxList[i].soundName, sfxList[i].sound);
+        }
         PlayMusic("Level_1");
     }
 
@@ -59,5 +63,11 @@ public class AudioManager : MonoBehaviour
     {
         musicSource.clip = music[musicName];
         musicSource.Play();
+    }
+
+    public void PlaySound(AudioSource source, string soundName)
+    {
+        source.clip = sfx[soundName];
+        source.Play();
     }
 }
