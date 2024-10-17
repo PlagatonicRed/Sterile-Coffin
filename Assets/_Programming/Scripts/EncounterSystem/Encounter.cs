@@ -76,10 +76,7 @@ public class Encounter : MonoBehaviour
         }
 
         // Activate each barrier that is associated with this encounter
-        foreach(GameObject barrier in barriers)
-        {
-            barrier.SetActive(true);
-        }
+        ActivateBarriers();
 
         currentEncounterEnemies = temp;
         waves[currentWave].SpawnWave(EnemyHolder);
@@ -90,10 +87,7 @@ public class Encounter : MonoBehaviour
     {
         encounterSysRef.currentEncounter = null;
         // Deactivate each barrier that is associated with this encounter
-        foreach(GameObject barrier in barriers)
-        {
-            barrier.SetActive(false);
-        }        
+        DeactivateBarriers();
         PlayMusic("Level_1");
     }
 
@@ -148,6 +142,22 @@ public class Encounter : MonoBehaviour
             StartEncounter();
             encounterTrigger.enabled = false;
         }
+    }
+
+    private void ActivateBarriers()
+    {
+        foreach(GameObject barrier in barriers)
+        {
+            barrier.SetActive(true);
+        }
+    }
+
+    public void DeactivateBarriers()
+    {
+        foreach(GameObject barrier in barriers)
+        {
+            barrier.SetActive(false);
+        }               
     }
 
     private void PlayMusic(string musicName)
