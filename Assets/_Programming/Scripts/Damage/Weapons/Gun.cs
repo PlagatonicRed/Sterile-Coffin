@@ -36,6 +36,10 @@ public abstract class Gun : Weapon
     public override void Use()
     {
         Fire();
+        if(AudioManager.instance)
+        {
+            AudioManager.instance.PlaySound(audioSource, "Gunshot_1");
+        }
     }
 
     public override void StopUse()

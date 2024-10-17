@@ -51,7 +51,9 @@ MonoBehaviour:
     sound: {fileID: 8300000, guid: 41c0a366b2a934ae5a2fc30fc1b85a53, type: 3}
   - soundName: Encounter_1
     sound: {fileID: 8300000, guid: fc3c74c79cc464ae89df5210a9888611, type: 3}
-  sfxList: []
+  sfxList:
+  - soundName: Gunshot_1
+    sound: {fileID: 8300000, guid: e86e25df46bce4735ba3cc07e188b0b6, type: 3}
   musicSource: {fileID: 4864467454809447515}
   sfxSource: {fileID: 17516150996257802}
 --- !u!82 &4864467454809447515
