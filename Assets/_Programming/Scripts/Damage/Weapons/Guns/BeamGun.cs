@@ -12,7 +12,7 @@ public class BeamGun : Gun
 {
 
     [SerializeField]
-    private float beamRadius = 0;
+    private float beamRadius = 1;
     protected LineRenderer lineRenderer;
 
     private bool isFiring = false;
