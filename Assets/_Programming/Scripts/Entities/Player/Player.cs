@@ -28,11 +28,12 @@ public class Player : Entity
         }
         if(FindObjectOfType<EncounterSystem>().currentEncounter != null)
         {
+            FindObjectOfType<EncounterSystem>().currentEncounter.DeactivateBarriers();
             FindObjectOfType<EncounterSystem>().currentEncounter.encounterTrigger.enabled = true;
             FindObjectOfType<EncounterSystem>().currentEncounter = null;
         }
 
-        
+
         GameManager.LoadPlayer(this);
 
     }
