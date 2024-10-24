@@ -24,6 +24,9 @@ public abstract class Weapon : MonoBehaviour
     [SerializeField]
     protected AudioSource audioSource;
 
+    [SerializeField]
+    public GameObject hitEffect;
+
     private void Awake()
     {
         if(audioSource == null)

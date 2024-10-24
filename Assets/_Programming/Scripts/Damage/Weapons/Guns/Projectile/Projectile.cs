@@ -9,6 +9,8 @@ public class Projectile : MonoBehaviour
 
     private Rigidbody rb;
 
+
+
     private void Awake()
     {
         //Add a rigidBody component (removes having to do this for all projectiles)
@@ -29,6 +31,7 @@ public class Projectile : MonoBehaviour
     {
         if(other.gameObject.TryGetComponent(out Entity entity))
         {
+            GameObject hitEffect = Instantiate(gun.hitEffect, transform.position, transform.rotation);
             entity.health.TakeDamage(gun.damage);
         }
     }
