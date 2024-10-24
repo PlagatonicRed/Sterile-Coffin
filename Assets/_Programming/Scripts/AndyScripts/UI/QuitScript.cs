@@ -18,12 +18,12 @@ public class QuitScript : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        //button = GetComponent<Button>();
+        button = GetComponent<Button>();
     }
 
     // Update is called once per frame
     void Update()
     {
-        //button.onClick.AddListener(() => ExitGame());
+        button.onClick.AddListener(() => ExitGame());
     }
 }
