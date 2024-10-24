@@ -35,8 +35,6 @@ public class CameraController : MonoBehaviour
         float mouseX = Input.GetAxis("Mouse X") * Time.deltaTime *sensitivity;
         float mouseY = Input.GetAxis("Mouse Y") * Time.deltaTime *sensitivity;
 
-        Debug.Log(mouseY);
-        Debug.Log(mouseX);
         yRot += mouseX;
         xRot -= mouseY;
     

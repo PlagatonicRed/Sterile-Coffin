@@ -27,11 +27,11 @@ public class EnemyController : MonoBehaviour
     [SerializeField]
     private float attackCooldown = 1;
 
-    private float cooldownTimer = 0;
+    private float attackCooldownTimer = 0;
 
     private Transform player;
 
-    private enum State {Chasing, Attacking, Fleeing, Idle}
+    private enum State {Chasing, Attacking, Fleeing}
     
     private State currentState = State.Chasing;
 
@@ -42,7 +42,6 @@ public class EnemyController : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        
         if(Attacks.Length == 0)
         {
             Attacks = GetComponents<EnemyAttack>();
@@ -70,9 +69,9 @@ public class EnemyController : MonoBehaviour
             movementCooldownTimer = updateTime;
             moveType = Random.Range(-passiveness, agressiveness+1);
         }
-        if(cooldownTimer > 0)
+        if(attackCooldownTimer > 0)
         {
-            cooldownTimer -= Time.deltaTime;
+            attackCooldownTimer -= Time.deltaTime;
         }
         HandleBehavior();
     }
@@ -111,14 +110,10 @@ public class EnemyController : MonoBehaviour
                 {
                     SwitchState(State.Chasing);
                 }
-                else if(cooldownTimer <= 0)
+                else if(attackCooldownTimer <= 0)
                 {
                     DoAttack(0);
                 }
-                break;
-
-            case State.Idle:
-                DoAttack(0);
                 break;
         }
     }
@@ -129,7 +124,7 @@ public class EnemyController : MonoBehaviour
         Attacks[index].Attack();
         SwitchState(State.Attacking);
 
-        cooldownTimer = attackCooldown;
+        attackCooldownTimer = attackCooldown;
     }
 
 

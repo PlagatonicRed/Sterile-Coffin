@@ -16,7 +16,7 @@ public class Projectile : MonoBehaviour
         rb.useGravity = false;
 
         // Set the collision detection mode to continuous to make sure no tunneling occurs
-        rb.collisionDetectionMode = CollisionDetectionMode.Continuous;
+        rb.collisionDetectionMode = CollisionDetectionMode.ContinuousDynamic;
     }
 
     private void Start()
@@ -35,7 +35,11 @@ public class Projectile : MonoBehaviour
 
     private void OnCollisionEnter(Collision other) 
     {
-        EntityCheck(other);
-        Destroy(transform.root.gameObject);
+        //TODO Quick fix for projectile hitting player
+        if(!other.collider.CompareTag("Player"))
+        {
+            EntityCheck(other);
+            Destroy(transform.root.gameObject);
+        }
     }
 }

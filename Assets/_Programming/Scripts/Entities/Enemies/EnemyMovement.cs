@@ -7,8 +7,14 @@ using UnityEngine.AI;
 
 public class EnemyMovement : MonoBehaviour
 {
+    [SerializeField]
+    private float moveSpeed = 1;
 
-    
+    [SerializeField]
+    private float stopDistance = 1;
+
+    [SerializeField]
+    private float acceleration = 1;    
     private NavMeshAgent agent;
     
     private void Start()
@@ -16,6 +22,14 @@ public class EnemyMovement : MonoBehaviour
         agent = GetComponent<NavMeshAgent>();
         agent.enabled = false;
         Invoke("EnableNavMeshAgent", .025f);
+        Invoke(nameof(ChangeAgentValues), 0.1f);
+    }
+
+    private void ChangeAgentValues()
+    {
+        agent.speed = moveSpeed;
+        agent.stoppingDistance = stopDistance;
+        agent.acceleration = acceleration;
     }
 
     private void EnableNavMeshAgent()
