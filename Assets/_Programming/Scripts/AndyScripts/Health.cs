@@ -30,7 +30,7 @@ public class Health : MonoBehaviour
     void Start()
     {
         curHealth = maxHealth;
-        if (this.gameObject.tag == "Player")
+        if (healthBar)
         {
             healthBar.setMaxHealth(maxHealth);
         }
@@ -40,12 +40,11 @@ public class Health : MonoBehaviour
     void Update()
     {
         RegenHealth();
-        if (this.gameObject.tag == "Player")
+        if (healthBar)
         {
             healthBar.setHealth(curHealth);
         }
     }
-
 
 #region Health management
     public void TakeDamage(float damage)
