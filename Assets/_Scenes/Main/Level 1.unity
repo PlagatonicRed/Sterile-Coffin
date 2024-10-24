@@ -2845,10 +2845,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f876494473e6dad4594d259d0f77f4ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxHealth: 5
-  regenRate: 0
+  maxHealth: 10
+  regenRate: 2
   regenWait: 3
-  healthBar: {fileID: 0}
+  healthBar: {fileID: 893747750}
   entityRef: {fileID: 0}
 --- !u!1 &59857514
 GameObject:
@@ -95469,6 +95469,17 @@ Mesh:
     offset: 0
     size: 0
     path: 
+--- !u!114 &893747750 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7797943837970312713, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+  m_PrefabInstance: {fileID: 1505274947}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 495d1a2187e76e04cb3f8de86ff7595c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &894339067
 GameObject:
   m_ObjectHideFlags: 0
@@ -104848,6 +104859,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 912289233}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 90}
+--- !u!1 &975156528 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5908976175721315098, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+  m_PrefabInstance: {fileID: 1505274947}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &984869853
 GameObject:
   m_ObjectHideFlags: 0
@@ -151993,7 +152009,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5908976175721315098, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1584300392}
   m_SourcePrefab: {fileID: 100100000, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
 --- !u!43 &1510568188
 Mesh:
@@ -159046,12 +159065,27 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8719289854386470407, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
   m_PrefabInstance: {fileID: 1505274947}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 975156528}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &1584300392
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 975156528}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cbf36b7578b95548a38dca5e8a687d4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  player: {fileID: 47335741}
+  hitScanPic: {fileID: 0}
+  projectilePic: {fileID: 0}
 --- !u!43 &1585319315
 Mesh:
   m_ObjectHideFlags: 0
