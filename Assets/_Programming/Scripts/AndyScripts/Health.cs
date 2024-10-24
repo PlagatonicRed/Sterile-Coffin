@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class Health : MonoBehaviour
 {
@@ -29,36 +30,38 @@ public class Health : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        curHealth = maxHealth;
-        if (this.gameObject.tag == "Player")
-        {
-            //healthBar.setMaxHealth(maxHealth);
-        }
+        setSliderMax();
+        RefillHealth();
     }
 
     // Update is called once per frame
     void Update()
     {
         RegenHealth();
-        if (this.gameObject.tag == "Player")
-        {
-            //healthBar.setHealth(curHealth);
-        }
     }
-
 
 #region Health management
     public void TakeDamage(float damage)
     {
         curHealth -= damage;
         regenTimer = 0f;
-        DeathCheck();
 
+        UpdateUI();
+
+        DeathCheck();
     }
 
     public void GainHealth(float health)
     {
         curHealth += health;
+        Mathf.Clamp(curHealth, 0, maxHealth);
+        UpdateUI();
+    }
+
+    public void GainMaxHealth()
+    {
+        curHealth = maxHealth;
+        UpdateUI();
     }
 
     public void Die()
@@ -78,7 +81,7 @@ public class Health : MonoBehaviour
     {
         if (curHealth < maxHealth)
         {
-            if (regenTimer <= regenWait)
+            if (regenTimer >= regenWait)
             {
                 GainHealth(regenRate * Time.deltaTime);
             }
@@ -87,13 +90,36 @@ public class Health : MonoBehaviour
                 regenTimer += Time.deltaTime;
             }
         }
+        else
+        {
+            regenTimer = 0f;
+        }
     }
 
     public void RefillHealth()
     {
-        curHealth = maxHealth;
+        GainMaxHealth();
+    }
+
+    private void UpdateUI()
+    {
+        if (healthBar)
+        {
+            healthBar.GetComponent<Slider>().value = curHealth;
+        }
+    }
+
+    #endregion
+
+#region Health bar management
+
+    void setSliderMax()
+    {
+        if (healthBar)
+        {
+            healthBar.GetComponent<Slider>().maxValue = maxHealth;
+        }
     }
 
 #endregion
-
 }
