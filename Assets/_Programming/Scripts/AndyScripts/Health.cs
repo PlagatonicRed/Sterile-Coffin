@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class Health : MonoBehaviour
 {
@@ -29,6 +30,7 @@ public class Health : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
+        setSliderMax();
         RefillHealth();
     }
 
@@ -56,6 +58,12 @@ public class Health : MonoBehaviour
         UpdateUI();
     }
 
+    public void GainMaxHealth()
+    {
+        curHealth = maxHealth;
+        UpdateUI();
+    }
+
     public void Die()
     {
         entityRef.OnDeath();
@@ -73,7 +81,7 @@ public class Health : MonoBehaviour
     {
         if (curHealth < maxHealth)
         {
-            if (regenTimer <= regenWait)
+            if (regenTimer >= regenWait)
             {
                 GainHealth(regenRate * Time.deltaTime);
             }
@@ -82,21 +90,36 @@ public class Health : MonoBehaviour
                 regenTimer += Time.deltaTime;
             }
         }
+        else
+        {
+            regenTimer = 0f;
+        }
     }
 
     public void RefillHealth()
     {
-       GainHealth(maxHealth);
+        GainMaxHealth();
     }
 
     private void UpdateUI()
     {
         if (healthBar)
         {
-            healthBar.setHealth(curHealth);
+            healthBar.GetComponent<Slider>().value = curHealth;
+        }
+    }
+
+    #endregion
+
+#region Health bar management
+
+    void setSliderMax()
+    {
+        if (healthBar)
+        {
+            healthBar.GetComponent<Slider>().maxValue = maxHealth;
         }
     }
 
 #endregion
-
 }
