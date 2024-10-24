@@ -811,6 +811,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1265691781860134181, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1265691781860134181, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3579591509759967279, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5.5392942
@@ -854,6 +862,10 @@ PrefabInstance:
     - target: {fileID: 4243707041022944574, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
       propertyPath: m_Name
       value: UIManager
+      objectReference: {fileID: 0}
+    - target: {fileID: 4243707041022944574, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -35681,7 +35693,9 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 4851605654793816414, guid: bdd7c362cbde84fe8b2fd7cc6d8a68fe, type: 3}
+    - {fileID: 6417310508176357028, guid: bdd7c362cbde84fe8b2fd7cc6d8a68fe, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: bdd7c362cbde84fe8b2fd7cc6d8a68fe, type: 3}

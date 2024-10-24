@@ -245,7 +245,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -838, y: -175}
+  m_AnchoredPosition: {x: -859, y: -15}
   m_SizeDelta: {x: 48.682, y: 435.41}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &7969773550954639135
@@ -431,7 +431,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0.0010375977}
+  m_AnchoredPosition: {x: 0, y: -4}
   m_SizeDelta: {x: 0, y: 0.0051879883}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3121829558088353555
@@ -462,7 +462,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 9c8169fe75dfd46b3b0fd3f31cc568ab, type: 3}
+  m_Sprite: {fileID: 21300000, guid: f1e9ab724877d473cabfaffff6d42ba1, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -537,7 +537,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 11847b2a3dfd242f58ccb0ed8bfce1fd, type: 3}
+  m_Sprite: {fileID: 21300000, guid: a7bffc14e77054e15aec0cd0e6c5838c, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -689,7 +689,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -714, y: 398}
+  m_AnchoredPosition: {x: -731, y: -385}
   m_SizeDelta: {x: 246.8953, y: 138.8785}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8659131560774142962
@@ -1332,11 +1332,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4991914363092595652, guid: 1602620ff7fb2455588c975350c2dd07, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -733
+      value: -708
       objectReference: {fileID: 0}
     - target: {fileID: 4991914363092595652, guid: 1602620ff7fb2455588c975350c2dd07, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 395
+      value: -392
       objectReference: {fileID: 0}
     - target: {fileID: 5166393466861442073, guid: 1602620ff7fb2455588c975350c2dd07, type: 3}
       propertyPath: m_Name
