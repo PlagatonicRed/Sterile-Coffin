@@ -18712,6 +18712,10 @@ PrefabInstance:
       propertyPath: m_ReceiveShadows
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 6223380901371847753, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: dashPower
+      value: 60
+      objectReference: {fileID: 0}
     - target: {fileID: 6666938589854003656, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.054764584

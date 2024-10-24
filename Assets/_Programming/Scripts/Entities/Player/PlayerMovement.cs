@@ -41,6 +41,7 @@ public class PlayerMovement : MonoBehaviour
         private float dashCooldown = 1;
 
         private float dashTimer = 0;
+
     [Header("Player References")]
 
         [SerializeField]
@@ -179,8 +180,6 @@ public class PlayerMovement : MonoBehaviour
             float fDrag = 0.5f * 1.225f * dragCoefficient * Mathf.Pow(horizontalV.magnitude,2);
             return -horizontalV.normalized * fDrag;            
         }
-        
-
     }
 
     void Drag()
@@ -249,7 +248,7 @@ public class PlayerMovement : MonoBehaviour
 
     public bool IsGrounded()
     {
-        return Physics.Raycast(groundCheck.position, Vector3.down, 0.1f);
+        return Physics.Raycast(groundCheck.position, Vector3.down, 0.3f);
     }
 
     private void TestThrowGrenade()

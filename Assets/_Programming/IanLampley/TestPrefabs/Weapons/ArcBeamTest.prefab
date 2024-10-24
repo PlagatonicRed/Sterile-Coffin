@@ -48,7 +48,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1584528514106053044
 Transform:
   m_ObjectHideFlags: 0
@@ -81,10 +81,11 @@ MonoBehaviour:
   damage: 0
   UISprite: {fileID: 0}
   UIRef: {fileID: 0}
+  audioSource: {fileID: 0}
   fireLocationTransform: {fileID: 6240103284517221421}
   range: 100
   fireRate: 10
-  beam: {fileID: 0}
+  beamRadius: 1
   arcs: 2
   arcDistance: 50
 --- !u!120 &8133243338660841124
