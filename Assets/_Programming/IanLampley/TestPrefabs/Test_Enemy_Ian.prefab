@@ -150,6 +150,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ba2c63ac18780f42ad67f6328d234e8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  moveSpeed: 25
+  stopDistance: 7
+  acceleration: 100
 --- !u!114 &5234850662739776490
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -165,11 +168,11 @@ MonoBehaviour:
   Attacks:
   - {fileID: 1289493974544199652}
   movement: {fileID: 0}
-  attackRange: 2
+  attackRange: 8
   agressiveness: 2
   passiveness: 0
   updateTime: 1.46
-  attackCooldown: 1
+  attackCooldown: 0
 --- !u!114 &2857287528032852143
 MonoBehaviour:
   m_ObjectHideFlags: 0

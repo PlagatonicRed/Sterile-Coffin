@@ -49,7 +49,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 1
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -220,6 +220,7 @@ GameObject:
   - component: {fileID: 6223380901371847753}
   - component: {fileID: 439760895468100739}
   - component: {fileID: 1889740886200459440}
+  - component: {fileID: 5452281027361249414}
   m_Layer: 7
   m_Name: Player Body
   m_TagString: Player
@@ -236,7 +237,7 @@ Transform:
   m_GameObject: {fileID: 3989361537295469976}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.14, z: -0.71}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -460,7 +461,7 @@ MonoBehaviour:
   dragCoefficient: 0.3
   moveSpeed: 20
   jumpHeight: 10
-  dashPower: 30
+  dashPower: 60
   dashCooldown: 1
   grenadePrefab: {fileID: 8919535472722253965, guid: 892f55013ee8c534abe940a5cff04bb8, type: 3}
   charController: {fileID: 618828064641453990}
@@ -493,7 +494,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 72a18327d9fec834f9438075527acdcd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  health: {fileID: 0}
+  health: {fileID: 5452281027361249414}
+--- !u!114 &5452281027361249414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3989361537295469976}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f876494473e6dad4594d259d0f77f4ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxHealth: 10
+  regenRate: 0
+  regenWait: 3
+  healthBar: {fileID: 0}
+  entityRef: {fileID: 0}
 --- !u!1 &8465116409990736774
 GameObject:
   m_ObjectHideFlags: 0
@@ -540,27 +558,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.36
+      value: 0.21494357
       objectReference: {fileID: 0}
     - target: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.36
+      value: 0.21494357
       objectReference: {fileID: 0}
     - target: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.36
+      value: 0.21494357
       objectReference: {fileID: 0}
     - target: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.1890001
+      value: 0.412
       objectReference: {fileID: 0}
     - target: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.40399992
+      value: -0.311
       objectReference: {fileID: 0}
     - target: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.787
+      value: 0.497
       objectReference: {fileID: 0}
     - target: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
       propertyPath: m_LocalRotation.w
@@ -614,6 +632,10 @@ PrefabInstance:
       propertyPath: damage
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8091788622201433754, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
+      propertyPath: UISprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 18723e08daf389049885c984741e7129, type: 3}
     - target: {fileID: 8091788622201433754, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
       propertyPath: projectileSpeed
       value: 100
@@ -901,27 +923,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.36
+      value: 0.21494357
       objectReference: {fileID: 0}
     - target: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.36
+      value: 0.21494357
       objectReference: {fileID: 0}
     - target: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.36
+      value: 0.21494357
       objectReference: {fileID: 0}
     - target: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.1890001
+      value: 0.412
       objectReference: {fileID: 0}
     - target: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.40399992
+      value: -0.3110001
       objectReference: {fileID: 0}
     - target: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.787
+      value: 0.49699998
       objectReference: {fileID: 0}
     - target: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
       propertyPath: m_LocalRotation.w
