@@ -32,7 +32,7 @@ public class Health : MonoBehaviour
         curHealth = maxHealth;
         if (this.gameObject.tag == "Player")
         {
-            //healthBar.setMaxHealth(maxHealth);
+            healthBar.setMaxHealth(maxHealth);
         }
     }
 
@@ -42,7 +42,7 @@ public class Health : MonoBehaviour
         RegenHealth();
         if (this.gameObject.tag == "Player")
         {
-            //healthBar.setHealth(curHealth);
+            healthBar.setHealth(curHealth);
         }
     }
 
