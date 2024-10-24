@@ -29,21 +29,13 @@ public class Health : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        curHealth = maxHealth;
-        if (healthBar)
-        {
-            healthBar.setMaxHealth(maxHealth);
-        }
+        RefillHealth();
     }
 
     // Update is called once per frame
     void Update()
     {
         RegenHealth();
-        if (healthBar)
-        {
-            healthBar.setHealth(curHealth);
-        }
     }
 
 #region Health management
@@ -51,13 +43,17 @@ public class Health : MonoBehaviour
     {
         curHealth -= damage;
         regenTimer = 0f;
-        DeathCheck();
 
+        UpdateUI();
+
+        DeathCheck();
     }
 
     public void GainHealth(float health)
     {
         curHealth += health;
+        Mathf.Clamp(curHealth, 0, maxHealth);
+        UpdateUI();
     }
 
     public void Die()
@@ -90,7 +86,15 @@ public class Health : MonoBehaviour
 
     public void RefillHealth()
     {
-        curHealth = maxHealth;
+       GainHealth(maxHealth);
+    }
+
+    private void UpdateUI()
+    {
+        if (healthBar)
+        {
+            healthBar.setHealth(curHealth);
+        }
     }
 
 #endregion
