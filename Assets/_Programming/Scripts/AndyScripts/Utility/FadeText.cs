@@ -30,7 +30,7 @@ public class FadeText : MonoBehaviour
         {
             fade = true;
         }
-
+        
         if(fade)
         {
             Color temp = prompt.color;
@@ -39,16 +39,6 @@ public class FadeText : MonoBehaviour
                 Destroy(gameObject);
             }
             temp.a -= Time.deltaTime/fadeTime;
-            prompt.color = temp;
-        }
-        else
-        {
-            Color temp = prompt.color;
-            if(temp.a + Time.deltaTime/fadeTime >= 1)
-            {
-                return;
-            }
-            temp.a += Time.deltaTime;
             prompt.color = temp;
         }
     }
