@@ -45,7 +45,7 @@ public class ArcGun : BeamGun
 
     }
 
-    protected override void Fire()
+    protected override bool Fire()
     {
         Vector3 direction = GetFireDirection();
 
@@ -60,6 +60,7 @@ public class ArcGun : BeamGun
         }
         FireBeam(fireLocationTransform.position, hit, enemyHit);
 
+        return true;
     }
 
 

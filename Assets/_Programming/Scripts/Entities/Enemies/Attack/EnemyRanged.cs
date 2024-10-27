@@ -4,10 +4,14 @@ using UnityEngine;
 
 public class EnemyRanged : EnemyAttack
 {
-    // Start is called before the first frame update
+
+    [SerializeField]
+    GameObject attackPrefab;
+
+    private Transform player;
     void Start()
     {
-        
+        player = FindObjectOfType<Player>().transform;
     }
 
     // Update is called once per frame
@@ -19,5 +23,10 @@ public class EnemyRanged : EnemyAttack
     public override void Attack()
     {
         throw new System.NotImplementedException();
+    }
+
+    private void SpawnAttack()
+    {
+        //False
     }
 }
