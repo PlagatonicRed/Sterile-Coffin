@@ -18765,9 +18765,25 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 21300000, guid: 18723e08daf389049885c984741e7129, type: 3}
     - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: fireRate
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: hitEffect
       value: 
       objectReference: {fileID: 80723645913549575, guid: a031300daf1b74b41abe756fc8dfcb0d, type: 3}
+    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: heatupRate
+      value: 0.118
+      objectReference: {fileID: 0}
+    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: cooldownRate
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: cooldownCooldownRate
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8465116409990736774, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_Name
       value: Player

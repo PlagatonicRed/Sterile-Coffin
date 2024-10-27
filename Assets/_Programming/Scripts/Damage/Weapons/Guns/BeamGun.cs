@@ -37,10 +37,11 @@ public class BeamGun : Gun
     }
 
     //! Temp implememntation until beam class is finished
-    protected override void Fire()
+    protected override bool Fire()
     {
         isFiring = true;
         lineRenderer.enabled = true;
+        return true;
     }
     public void FireBeam(Vector3 start, Vector3 end)
     {

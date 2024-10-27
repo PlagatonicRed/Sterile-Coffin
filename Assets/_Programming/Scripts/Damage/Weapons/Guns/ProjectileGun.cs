@@ -15,11 +15,19 @@ public class ProjectileGun : Gun
     [SerializeField]
     public float projectileSpeed;
 
-    protected override void Fire()
+    protected override bool Fire()
     {
+        if(fireRateTimer > 0)
+        {
+            return false;
+        }
+
+
         Quaternion direction = Quaternion.LookRotation(GetFireDirection());
 
         GameObject projectileInstance = Instantiate(projectilePrefab, fireLocationTransform.position, direction);
         projectileInstance.GetComponentInChildren<Projectile>().gun = this;
+
+        return true;
     }
 }
