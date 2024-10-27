@@ -8,7 +8,7 @@ public abstract class EnemyAttack : MonoBehaviour
     [SerializeField]
     public float damage = 1;
 
-    [SerializeField]
+    [HideInInspector]
     public float range = 10;
     
     [SerializeField]
@@ -16,6 +16,9 @@ public abstract class EnemyAttack : MonoBehaviour
 
     [SerializeField]
     protected float attackDelay = 0;
+
+    [SerializeField]
+    public GameObject hitEffect;
 
     abstract public void Attack();
 }

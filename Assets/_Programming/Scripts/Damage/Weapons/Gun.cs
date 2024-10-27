@@ -70,7 +70,6 @@ public abstract class Gun : Weapon
             cooldownTimer = cooldownCooldownRate;
             IncreaseHeat();
             fireRateTimer = currentHeat/fireRate;
-            Debug.Log(fireRateTimer);
             if(AudioManager.instance)
             {
                 AudioManager.instance.PlaySound(audioSource, "Gunshot_1");
