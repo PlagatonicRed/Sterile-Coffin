@@ -24,14 +24,101 @@ ModelImporter:
     animationDoRetargetingWarnings: 0
     importAnimatedCustomProperties: 0
     importConstraints: 0
-    animationCompression: 1
+    animationCompression: 3
     animationRotationError: 0.5
     animationPositionError: 0.5
     animationScaleError: 0.5
     animationWrapMode: 0
     extraExposedTransformPaths: []
     extraUserProperties: []
-    clipAnimations: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Humanoid Hit
+      takeName: rig|rig.001Action
+      internalID: -9183816575915885784
+      firstFrame: 0
+      lastFrame: 10
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Humanoid Attack
+      takeName: rig|rig.001Action.001
+      internalID: -5038026493675145468
+      firstFrame: 0
+      lastFrame: 15
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Humanoid Run
+      takeName: rig|rigAction
+      internalID: 3374748389425109202
+      firstFrame: 8
+      lastFrame: 38
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
     isReadable: 0
   meshes:
     lODScreenPercentages: []
@@ -82,7 +169,1527 @@ ModelImporter:
   humanDescription:
     serializedVersion: 3
     human: []
-    skeleton: []
+    skeleton:
+    - name: Humanoid(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Humanoid
+      parentName: Humanoid(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1.3107446, z: 1}
+    - name: rig
+      parentName: Humanoid(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: root
+      parentName: rig
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008940697, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: DEF-spine
+      parentName: root
+      position: {x: 1.02842836e-19, y: 0.0001866987, z: 0.0053735976}
+      rotation: {x: 0.7904555, y: -0, z: -0, w: 0.61251944}
+      scale: {x: 1, y: 0.99999976, z: 0.9999998}
+    - name: DEF-spine.001
+      parentName: DEF-spine
+      position: {x: -0, y: 0.0008797588, z: -6.286427e-11}
+      rotation: {x: -0.06447661, y: -0, z: -0, w: 0.99791926}
+      scale: {x: 1, y: 1.0000002, z: 1.0000002}
+    - name: DEF-spine.002
+      parentName: DEF-spine.001
+      position: {x: -0, y: 0.0007896977, z: 1.0244548e-10}
+      rotation: {x: -0.07080052, y: -0, z: -0, w: 0.9974905}
+      scale: {x: 1, y: 0.9999995, z: 0.9999995}
+    - name: DEF-spine.003
+      parentName: DEF-spine.002
+      position: {x: -0, y: 0.001722617, z: 9.3132255e-12}
+      rotation: {x: 0.000705421, y: -0.00000011920925, z: -8.4101615e-11, w: 0.9999998}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-spine.004
+      parentName: DEF-spine.003
+      position: {x: 5.957618e-19, y: 0.0011099554, z: -9.3132255e-12}
+      rotation: {x: 0.7035811, y: -0.00000016942381, z: -0.00000033549367, w: 0.71061504}
+      scale: {x: 1, y: 1.0000002, z: 1.0000001}
+    - name: DEF-spine.005
+      parentName: DEF-spine.004
+      position: {x: 7.233594e-16, y: 0.0002928195, z: 2.1187588e-10}
+      rotation: {x: -0.57270634, y: 0.00000019544603, z: 0.00000027308778, w: 0.8197607}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: DEF-spine.006
+      parentName: DEF-spine.005
+      position: {x: 8.064268e-17, y: 0.0005557577, z: 1.862645e-10}
+      rotation: {x: -0.24263048, y: 0.00000011564734, z: 0.000000028923857, w: 0.97011876}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: DEF-spine.006_end
+      parentName: DEF-spine.006
+      position: {x: -0, y: 0.0016585332, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: VIS_upper_arm_ik_pole.L
+      parentName: root
+      position: {x: -0.0013867917, y: 0.00043130247, z: 0.0063668382}
+      rotation: {x: 0.038537487, y: 0.7060559, z: 0.7060559, w: 0.038537487}
+      scale: {x: 1, y: 19.715214, z: 0.9999998}
+    - name: VIS_upper_arm_ik_pole.L_end
+      parentName: VIS_upper_arm_ik_pole.L
+      position: {x: -0, y: 0.00025342105, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: VIS_upper_arm_ik_pole.R
+      parentName: root
+      position: {x: 0.001386792, y: 0.0004313026, z: 0.006366837}
+      rotation: {x: -0.038537648, y: 0.7060559, z: 0.7060559, w: -0.03853749}
+      scale: {x: 0.9999999, y: 19.715206, z: 0.9999997}
+    - name: VIS_upper_arm_ik_pole.R_end
+      parentName: VIS_upper_arm_ik_pole.R
+      position: {x: -0, y: 0.00025342105, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: VIS_thigh_ik_pole.L
+      parentName: root
+      position: {x: -0.00080059253, y: -0.00033486585, z: 0.0028432214}
+      rotation: {x: 0.70562917, y: -0.045689736, z: -0.045689423, w: 0.70562917}
+      scale: {x: 1.0000001, y: 19.84354, z: 0.99999994}
+    - name: VIS_thigh_ik_pole.L_end
+      parentName: VIS_thigh_ik_pole.L
+      position: {x: -0, y: 0.00029275863, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: VIS_thigh_ik_pole.R
+      parentName: root
+      position: {x: 0.00080059253, y: -0.00033486585, z: 0.0028432214}
+      rotation: {x: 0.70562917, y: 0.045689736, z: 0.045689423, w: 0.70562917}
+      scale: {x: 1.0000001, y: 19.84354, z: 0.99999994}
+    - name: VIS_thigh_ik_pole.R_end
+      parentName: VIS_thigh_ik_pole.R
+      position: {x: -0, y: 0.00029275863, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-torso.parent
+      parentName: rig
+      position: {x: 1.02842836e-19, y: 0.0000768872, z: 0.0057995496}
+      rotation: {x: 0.00000008940697, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: torso
+      parentName: MCH-torso.parent
+      position: {x: 0, y: -9.757424e-11, z: 0.00051226787}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999976, z: 0.99999976}
+    - name: hips
+      parentName: torso
+      position: {x: -0, y: -0.00020690738, z: 0.0012096589}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: hips_end
+      parentName: hips
+      position: {x: -0, y: 0.0011255073, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: chest
+      parentName: torso
+      position: {x: -0, y: -0.00020690738, z: 0.0012096589}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.9999998, z: 0.99999994}
+    - name: chest_end
+      parentName: chest
+      position: {x: -0, y: 0.0015006765, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-spine.001
+      parentName: torso
+      position: {x: -0, y: -0.00020690738, z: 0.0012096589}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: spine_fk.001
+      parentName: MCH-spine.001
+      position: {x: -0, y: -1.11758706e-10, z: 0}
+      rotation: {x: 0.74931765, y: -0, z: -0, w: 0.6622108}
+      scale: {x: 1, y: 0.99999964, z: 0.99999964}
+    - name: MCH-spine
+      parentName: spine_fk.001
+      position: {x: -0, y: -0.000789698, z: 4.6566128e-12}
+      rotation: {x: -0.74931765, y: -0, z: -0, w: 0.6622108}
+      scale: {x: 1, y: 1, z: 1}
+    - name: spine_fk
+      parentName: MCH-spine
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.7904554, y: -0, z: -0, w: 0.6125196}
+      scale: {x: 1, y: 0.99999964, z: 0.9999998}
+    - name: tweak_spine
+      parentName: spine_fk
+      position: {x: -0, y: -0.0008797593, z: 1.8626451e-11}
+      rotation: {x: 0.00000026822087, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: ORG-spine
+      parentName: tweak_spine
+      position: {x: -8.271806e-27, y: -1.9092113e-10, z: 0}
+      rotation: {x: -0.00000023841855, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-pelvis.L
+      parentName: ORG-spine
+      position: {x: -0, y: -7.497147e-10, z: 1.8626451e-11}
+      rotation: {x: -0.15245509, y: 0.79333067, z: 0.28550386, w: 0.5156272}
+      scale: {x: 1.0000004, y: 0.9999998, z: 1.0000004}
+    - name: DEF-pelvis.L
+      parentName: ORG-pelvis.L
+      position: {x: 7.341816e-11, y: 4.1184897e-10, z: 3.525283e-10}
+      rotation: {x: 0.000000052154057, y: -0.000000029802319, z: 0.0000001490116, w: 1}
+      scale: {x: 0.99999976, y: 1, z: 0.9999998}
+    - name: DEF-pelvis.L_end
+      parentName: DEF-pelvis.L
+      position: {x: -0, y: 0.00119832, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-pelvis.R
+      parentName: ORG-spine
+      position: {x: -0, y: -7.497147e-10, z: 1.8626451e-11}
+      rotation: {x: -0.15245509, y: -0.79333067, z: -0.28550386, w: 0.5156272}
+      scale: {x: 1.0000004, y: 0.9999998, z: 1.0000004}
+    - name: DEF-pelvis.R
+      parentName: ORG-pelvis.R
+      position: {x: -7.341816e-11, y: 4.1184897e-10, z: 3.525283e-10}
+      rotation: {x: 0.000000052154057, y: 0.000000029802319, z: -0.0000001490116, w: 1}
+      scale: {x: 0.99999976, y: 1, z: 0.9999998}
+    - name: DEF-pelvis.R_end
+      parentName: DEF-pelvis.R
+      position: {x: -0, y: 0.00119832, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-thigh.L
+      parentName: ORG-spine
+      position: {x: -0.0005663951, y: 0.00040929875, z: 0.00014993412}
+      rotation: {x: 0.9761658, y: -0.06250716, z: -0.12565039, w: 0.16554533}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000001}
+    - name: ORG-shin.L
+      parentName: ORG-thigh.L
+      position: {x: 1.8626451e-11, y: 0.0029117023, z: -1.8626451e-11}
+      rotation: {x: 0.10109971, y: -0.00000011967494, z: -0.000000014901159, w: 0.9948763}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: ORG-foot.L
+      parentName: ORG-shin.L
+      position: {x: 1.5657861e-10, y: 0.0029275855, z: 1.6880221e-11}
+      rotation: {x: -0.60825694, y: 0.11535564, z: 0.008736711, w: 0.7852645}
+      scale: {x: 0.99999976, y: 1.0000006, z: 1.0000012}
+    - name: ORG-toe.L
+      parentName: ORG-foot.L
+      position: {x: -2.1824632e-10, y: 0.00078451843, z: 0.0000000014645047}
+      rotation: {x: 0.006906604, y: 0.988582, z: -0.15052536, w: 0.00031825888}
+      scale: {x: 1.0000111, y: 0.9999995, z: 1.0000117}
+    - name: ORG-toe.L_end
+      parentName: ORG-toe.L
+      position: {x: -0, y: 0.0006456178, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-heel.02.L
+      parentName: ORG-foot.L
+      position: {x: 0.00022862678, y: 0.000005070873, z: 0.00044892973}
+      rotation: {x: -0.41395137, y: 0.38217676, z: -0.5949321, w: -0.5732722}
+      scale: {x: 0.9999997, y: 1.0000001, z: 0.99999976}
+    - name: ORG-heel.02.L_end
+      parentName: ORG-heel.02.L
+      position: {x: -0, y: 0.00046236342, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-foot_tweak.L
+      parentName: ORG-foot.L
+      position: {x: 9.180047e-11, y: -7.101335e-11, z: -3.8417056e-10}
+      rotation: {x: -0.000000089406946, y: -0.0000010207293, z: 0.00000017881389, w: 1}
+      scale: {x: 1, y: 0.99999964, z: 0.9999995}
+    - name: foot_tweak.L
+      parentName: MCH-foot_tweak.L
+      position: {x: 8.8650864e-11, y: 1.5716067e-11, z: 1.9790605e-11}
+      rotation: {x: 0.00000020861621, y: 0.0000009536741, z: -0.00000016391286, w: 1}
+      scale: {x: 1, y: 1.0000004, z: 1.0000008}
+    - name: foot_tweak.L_end
+      parentName: foot_tweak.L
+      position: {x: -0, y: 0.00019612945, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-shin_tweak.L
+      parentName: ORG-shin.L
+      position: {x: 1.11758706e-10, y: -1.6298145e-11, z: -1.8626451e-11}
+      rotation: {x: -0, y: -0.00000002513011, z: 0.00000004748744, w: 1}
+      scale: {x: 0.99999976, y: 1.0000005, z: 1.0000005}
+    - name: shin_tweak.L
+      parentName: MCH-shin_tweak.L
+      position: {x: 1.8626451e-11, y: 3.72529e-10, z: 0}
+      rotation: {x: 0.00000010430811, y: -0.000000018997714, z: -0.00000005798107, w: 1}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000005}
+    - name: shin_tweak.L_end
+      parentName: shin_tweak.L
+      position: {x: -0, y: 0.0007318964, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-shin_tweak.L.001
+      parentName: ORG-shin.L
+      position: {x: 7.916242e-11, y: 0.0014637924, z: 0}
+      rotation: {x: -0.000000029802319, y: 0.06448101, z: 0.000000045169138, w: 0.99791896}
+      scale: {x: 0.9999996, y: 1, z: 1.0000006}
+    - name: shin_tweak.L.001
+      parentName: MCH-shin_tweak.L.001
+      position: {x: -5.122274e-11, y: 1.6996636e-10, z: -9.3132255e-12}
+      rotation: {x: -5.572573e-10, y: -0.06448111, z: -0.000000037506855, w: 0.99791896}
+      scale: {x: 1, y: 0.99999994, z: 0.9999998}
+    - name: shin_tweak.L.001_end
+      parentName: shin_tweak.L.001
+      position: {x: -0, y: 0.0007318964, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-thigh_parent_widget.L
+      parentName: ORG-thigh.L
+      position: {x: 9.895302e-11, y: -2.0489097e-10, z: -5.122274e-11}
+      rotation: {x: 0.00000013411042, y: -0.000000058673308, z: 0.000000014901158, w: 1}
+      scale: {x: 0.9999999, y: 1.0000002, z: 1.0000002}
+    - name: MCH-thigh_parent_widget.L_end
+      parentName: MCH-thigh_parent_widget.L
+      position: {x: -0, y: 0.00024264213, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-thigh_tweak.L.001
+      parentName: ORG-thigh.L
+      position: {x: 4.6566126e-11, y: 0.0014558509, z: -3.7252902e-11}
+      rotation: {x: 0.000000014901159, y: -0.00000014994292, z: 0.00000006332993, w: 1}
+      scale: {x: 0.99999946, y: 0.99999964, z: 0.9999999}
+    - name: thigh_tweak.L.001
+      parentName: MCH-thigh_tweak.L.001
+      position: {x: 2.3283063e-11, y: 3.4226103e-10, z: -3.7252902e-11}
+      rotation: {x: -7.993604e-15, y: 0.00000010803342, z: -0.00000008568166, w: 1}
+      scale: {x: 1.0000002, y: 1.0000005, z: 1.0000007}
+    - name: thigh_tweak.L.001_end
+      parentName: thigh_tweak.L.001
+      position: {x: -0, y: 0.0007279258, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-thigh.R
+      parentName: ORG-spine
+      position: {x: 0.0005663951, y: 0.00040929875, z: 0.00014993412}
+      rotation: {x: 0.9761658, y: 0.06250716, z: 0.12565039, w: 0.16554533}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000001}
+    - name: ORG-shin.R
+      parentName: ORG-thigh.R
+      position: {x: -1.8626451e-11, y: 0.0029117023, z: -1.8626451e-11}
+      rotation: {x: 0.10109971, y: 0.00000011967494, z: 0.000000014901159, w: 0.9948763}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: ORG-foot.R
+      parentName: ORG-shin.R
+      position: {x: -1.5657861e-10, y: 0.0029275855, z: 1.6880221e-11}
+      rotation: {x: -0.60825694, y: -0.11535564, z: -0.008736711, w: 0.7852645}
+      scale: {x: 0.99999976, y: 1.0000006, z: 1.0000012}
+    - name: ORG-toe.R
+      parentName: ORG-foot.R
+      position: {x: 2.1824632e-10, y: 0.00078451843, z: 0.0000000014645047}
+      rotation: {x: -0.006906604, y: 0.988582, z: -0.15052536, w: -0.00031825888}
+      scale: {x: 1.0000111, y: 0.9999995, z: 1.0000117}
+    - name: ORG-toe.R_end
+      parentName: ORG-toe.R
+      position: {x: -0, y: 0.0006456178, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-heel.02.R
+      parentName: ORG-foot.R
+      position: {x: -0.00023665142, y: 0.0000054775214, z: 0.00044876998}
+      rotation: {x: -0.5949321, y: -0.5732723, z: -0.41395152, w: 0.3821766}
+      scale: {x: 0.99999964, y: 1.0000001, z: 0.99999946}
+    - name: ORG-heel.02.R_end
+      parentName: ORG-heel.02.R
+      position: {x: -0, y: 0.00046236342, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-foot_tweak.R
+      parentName: ORG-foot.R
+      position: {x: -9.180047e-11, y: -7.101335e-11, z: -3.8417056e-10}
+      rotation: {x: -0.000000089406946, y: 0.0000010207293, z: -0.00000017881389, w: 1}
+      scale: {x: 1, y: 0.99999964, z: 0.9999995}
+    - name: foot_tweak.R
+      parentName: MCH-foot_tweak.R
+      position: {x: -8.8650864e-11, y: 1.5716067e-11, z: 1.9790605e-11}
+      rotation: {x: 0.00000020861621, y: -0.0000009536741, z: 0.00000016391286, w: 1}
+      scale: {x: 1, y: 1.0000004, z: 1.0000008}
+    - name: foot_tweak.R_end
+      parentName: foot_tweak.R
+      position: {x: -0, y: 0.00019612945, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-shin_tweak.R
+      parentName: ORG-shin.R
+      position: {x: -1.11758706e-10, y: -1.6298145e-11, z: -1.8626451e-11}
+      rotation: {x: -0, y: 0.00000002513011, z: -0.00000004748744, w: 1}
+      scale: {x: 0.99999976, y: 1.0000005, z: 1.0000005}
+    - name: shin_tweak.R
+      parentName: MCH-shin_tweak.R
+      position: {x: -1.8626451e-11, y: 3.72529e-10, z: 0}
+      rotation: {x: 0.00000010430811, y: 0.000000018997714, z: 0.00000005798107, w: 1}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000005}
+    - name: shin_tweak.R_end
+      parentName: shin_tweak.R
+      position: {x: -0, y: 0.0007318964, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-shin_tweak.R.001
+      parentName: ORG-shin.R
+      position: {x: -7.916242e-11, y: 0.0014637924, z: 0}
+      rotation: {x: -0.000000029802319, y: -0.06448101, z: -0.0000000372529, w: 0.99791896}
+      scale: {x: 0.9999996, y: 1.0000002, z: 1.0000011}
+    - name: shin_tweak.R.001
+      parentName: MCH-shin_tweak.R.001
+      position: {x: 5.3551046e-11, y: 4.8894434e-11, z: -1.8626451e-11}
+      rotation: {x: 6.9448086e-10, y: 0.06448114, z: 0.000000048962736, w: 0.99791896}
+      scale: {x: 1, y: 0.9999997, z: 0.99999964}
+    - name: shin_tweak.R.001_end
+      parentName: shin_tweak.R.001
+      position: {x: -0, y: 0.0007318964, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-thigh_parent_widget.R
+      parentName: ORG-thigh.R
+      position: {x: -9.895302e-11, y: -2.0489097e-10, z: -5.122274e-11}
+      rotation: {x: 0.00000013411042, y: 0.000000058673308, z: -0.000000014901158, w: 1}
+      scale: {x: 0.9999999, y: 1.0000002, z: 1.0000002}
+    - name: MCH-thigh_parent_widget.R_end
+      parentName: MCH-thigh_parent_widget.R
+      position: {x: -0, y: 0.00024264213, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-thigh_tweak.R.001
+      parentName: ORG-thigh.R
+      position: {x: -4.6566126e-11, y: 0.0014558509, z: -3.7252902e-11}
+      rotation: {x: 0.000000014901159, y: 0.00000013224779, z: -0.000000048428767, w: 1}
+      scale: {x: 0.9999996, y: 0.99999934, z: 0.99999976}
+    - name: thigh_tweak.R.001
+      parentName: MCH-thigh_tweak.R.001
+      position: {x: 9.3132255e-12, y: 4.0745362e-11, z: -1.8626451e-11}
+      rotation: {x: -0.000000014901167, y: -0.000000094063566, z: 0.00000009313224, w: 1}
+      scale: {x: 0.9999999, y: 1.0000005, z: 1.0000005}
+    - name: thigh_tweak.R.001_end
+      parentName: thigh_tweak.R.001
+      position: {x: -0, y: 0.0007279258, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: thigh_parent.L
+      parentName: ORG-spine
+      position: {x: -0.00056639523, y: 0.00040929756, z: 0.00014993442}
+      rotation: {x: 0.9835385, y: -0.047236193, z: -0.03660314, w: 0.17053191}
+      scale: {x: 1, y: 0.99999994, z: 0.9999998}
+    - name: thigh_parent.L_end
+      parentName: thigh_parent.L
+      position: {x: -0, y: 0.0007279258, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-thigh_parent.L
+      parentName: ORG-spine
+      position: {x: -0.00056639523, y: 0.00040929756, z: 0.00014993442}
+      rotation: {x: -0.7904556, y: -0, z: -0, w: 0.61251944}
+      scale: {x: 1, y: 0.99999964, z: 0.9999995}
+    - name: thigh_fk.L
+      parentName: MCH-thigh_parent.L
+      position: {x: -0, y: 1.303384e-12, z: -4.5199487e-12}
+      rotation: {x: 0.72877675, y: 0.061033837, z: -0.12637217, w: -0.670216}
+      scale: {x: 0.9999998, y: 1.0000005, z: 1.0000005}
+    - name: shin_fk.L
+      parentName: thigh_fk.L
+      position: {x: 2.7939677e-11, y: 0.0029117027, z: -5.5879353e-11}
+      rotation: {x: 0.101099655, y: -0.00000015273689, z: -0.0000000074505797, w: 0.9948764}
+      scale: {x: 1.0000001, y: 1, z: 0.9999998}
+    - name: MCH-foot_fk.L
+      parentName: shin_fk.L
+      position: {x: -7.566996e-12, y: 0.0029275848, z: -3.3760442e-11}
+      rotation: {x: -0.60825634, y: 0.115356006, z: 0.0087368805, w: 0.7852648}
+      scale: {x: 0.99999976, y: 1, z: 0.99999994}
+    - name: foot_fk.L
+      parentName: MCH-foot_fk.L
+      position: {x: 9.774849e-11, y: -4.8312358e-11, z: 4.6566128e-12}
+      rotation: {x: -0.00000026822084, y: -0.00000010430811, z: -0.000000007450579, w: 1}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000002}
+    - name: MCH-toe_fk.L
+      parentName: foot_fk.L
+      position: {x: 8.9792423e-11, y: 0.0007845177, z: -1.8626451e-11}
+      rotation: {x: 0.0069066407, y: 0.98858196, z: -0.15052548, w: 0.00031814762}
+      scale: {x: 1.0000001, y: 1.0000006, z: 1.0000004}
+    - name: toe_fk.L
+      parentName: MCH-toe_fk.L
+      position: {x: 1.7462298e-12, y: -8.614734e-11, z: 1.6880221e-11}
+      rotation: {x: -0.000000044967912, y: -0.00000003975583, z: -0.000000015832482, w: 1}
+      scale: {x: 1.0000005, y: 1.0000001, z: 1}
+    - name: toe_fk.L_end
+      parentName: toe_fk.L
+      position: {x: -0, y: 0.0006456178, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-thigh_ik_swing.L
+      parentName: MCH-thigh_parent.L
+      position: {x: -0, y: 1.303384e-12, z: -4.5199487e-12}
+      rotation: {x: 0.6919785, y: 0.064249106, z: -0.13883547, w: -0.70552295}
+      scale: {x: 0.99999994, y: 1.0000005, z: 1.0000002}
+    - name: thigh_ik.L
+      parentName: MCH-thigh_ik_swing.L
+      position: {x: 5.5879353e-11, y: -0.0000000022445055, z: 4.6566128e-12}
+      rotation: {x: -0.05074801, y: 0.0137331635, z: 0.0006978771, w: 0.9986168}
+      scale: {x: 1.0000001, y: 1.000001, z: 1.0000011}
+    - name: MCH-shin_ik.L
+      parentName: thigh_ik.L
+      position: {x: 5.5879353e-11, y: 0.002911702, z: -5.5879353e-11}
+      rotation: {x: 0.10109966, y: -0.00000009406356, z: 0.000000012398229, w: 0.9948763}
+      scale: {x: 0.9999998, y: 1, z: 0.9999999}
+    - name: MCH-shin_ik.L_end
+      parentName: MCH-shin_ik.L
+      position: {x: -0, y: 0.0029275855, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-thigh_tweak.L
+      parentName: ORG-spine
+      position: {x: -0.0005663951, y: 0.00040929875, z: 0.00014993412}
+      rotation: {x: 0.9761659, y: -0.06250715, z: -0.12564965, w: 0.16554534}
+      scale: {x: 0.9999999, y: 0.9999997, z: 0.9999998}
+    - name: thigh_tweak.L
+      parentName: MCH-thigh_tweak.L
+      position: {x: -4.0745362e-11, y: -2.0139851e-10, z: 2.3283063e-11}
+      rotation: {x: -0, y: -0.00000007823109, z: 0.00000001117587, w: 1}
+      scale: {x: 1.0000001, y: 0.9999999, z: 1.0000004}
+    - name: thigh_tweak.L_end
+      parentName: thigh_tweak.L
+      position: {x: -0, y: 0.0007279258, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-thigh.L
+      parentName: ORG-spine
+      position: {x: -0.0005663951, y: 0.00040929875, z: 0.00014993412}
+      rotation: {x: 0.9761658, y: -0.06250715, z: -0.1256502, w: 0.16554533}
+      scale: {x: 0.9999999, y: 1, z: 1.0000001}
+    - name: DEF-thigh.L.001
+      parentName: DEF-thigh.L
+      position: {x: -9.313225e-11, y: 0.0014558507, z: 1.8626451e-11}
+      rotation: {x: 0.00000008940694, y: -0.0000001173466, z: 0.000000022351735, w: 1}
+      scale: {x: 0.99999964, y: 1, z: 0.99999994}
+    - name: DEF-shin.L
+      parentName: DEF-thigh.L.001
+      position: {x: -1.3038516e-10, y: 0.0014558516, z: 1.8626451e-11}
+      rotation: {x: 0.10109962, y: -0.00000007457286, z: -0.000000019199744, w: 0.9948763}
+      scale: {x: 1.0000002, y: 1.0000005, z: 1.0000005}
+    - name: DEF-shin.L.001
+      parentName: DEF-shin.L
+      position: {x: 5.122274e-11, y: 0.0014637924, z: 0}
+      rotation: {x: -0, y: 0.000000024263617, z: -0.000000009954633, w: 1}
+      scale: {x: 0.9999999, y: 1.0000004, z: 1.0000006}
+    - name: DEF-foot.L
+      parentName: DEF-shin.L.001
+      position: {x: 9.9826133e-11, y: 0.0014637932, z: 4.0745362e-11}
+      rotation: {x: -0.6082568, y: 0.11535591, z: 0.00873657, w: 0.7852645}
+      scale: {x: 1.0000001, y: 1.0000005, z: 1.0000012}
+    - name: DEF-toe.L
+      parentName: DEF-foot.L
+      position: {x: -1.5758842e-11, y: 0.0007845185, z: 4.4237822e-11}
+      rotation: {x: 0.006906598, y: 0.988582, z: -0.15052529, w: 0.00031847504}
+      scale: {x: 1.0000111, y: 0.9999997, z: 1.0000122}
+    - name: DEF-toe.L_end
+      parentName: DEF-toe.L
+      position: {x: -0, y: 0.0006456178, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: thigh_parent.R
+      parentName: ORG-spine
+      position: {x: 0.00056639523, y: 0.00040929756, z: 0.00014993442}
+      rotation: {x: 0.9835385, y: 0.047236193, z: 0.03660314, w: 0.17053191}
+      scale: {x: 1, y: 0.99999994, z: 0.9999998}
+    - name: thigh_parent.R_end
+      parentName: thigh_parent.R
+      position: {x: -0, y: 0.0007279258, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-thigh_parent.R
+      parentName: ORG-spine
+      position: {x: 0.00056639523, y: 0.00040929756, z: 0.00014993442}
+      rotation: {x: -0.7904556, y: -0, z: -0, w: 0.61251944}
+      scale: {x: 1, y: 0.99999964, z: 0.9999995}
+    - name: thigh_fk.R
+      parentName: MCH-thigh_parent.R
+      position: {x: -0, y: 1.303384e-12, z: -4.5199487e-12}
+      rotation: {x: 0.72877675, y: -0.061033837, z: 0.12637217, w: -0.670216}
+      scale: {x: 0.9999998, y: 1.0000005, z: 1.0000005}
+    - name: shin_fk.R
+      parentName: thigh_fk.R
+      position: {x: -2.7939677e-11, y: 0.0029117027, z: -5.5879353e-11}
+      rotation: {x: 0.101099655, y: 0.00000015273689, z: 0.0000000074505797, w: 0.9948764}
+      scale: {x: 1.0000001, y: 1, z: 0.9999998}
+    - name: MCH-foot_fk.R
+      parentName: shin_fk.R
+      position: {x: 7.566996e-12, y: 0.0029275848, z: -3.3760442e-11}
+      rotation: {x: -0.60825634, y: -0.115356006, z: -0.0087368805, w: 0.7852648}
+      scale: {x: 0.99999976, y: 1, z: 0.99999994}
+    - name: foot_fk.R
+      parentName: MCH-foot_fk.R
+      position: {x: -9.774849e-11, y: -4.8312358e-11, z: 4.6566128e-12}
+      rotation: {x: -0.00000026822084, y: 0.00000010430811, z: 0.000000007450579, w: 1}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000002}
+    - name: MCH-toe_fk.R
+      parentName: foot_fk.R
+      position: {x: -8.9792423e-11, y: 0.0007845177, z: -1.8626451e-11}
+      rotation: {x: -0.0069066407, y: 0.98858196, z: -0.15052548, w: -0.00031814762}
+      scale: {x: 1.0000001, y: 1.0000006, z: 1.0000004}
+    - name: toe_fk.R
+      parentName: MCH-toe_fk.R
+      position: {x: -1.7462298e-12, y: -8.614734e-11, z: 1.6880221e-11}
+      rotation: {x: -0.000000044967912, y: 0.00000003975583, z: 0.000000015832482, w: 1}
+      scale: {x: 1.0000005, y: 1.0000001, z: 1}
+    - name: toe_fk.R_end
+      parentName: toe_fk.R
+      position: {x: -0, y: 0.0006456178, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-thigh_ik_swing.R
+      parentName: MCH-thigh_parent.R
+      position: {x: -0, y: 1.303384e-12, z: -4.5199487e-12}
+      rotation: {x: 0.6919785, y: -0.064249106, z: 0.13883547, w: -0.70552295}
+      scale: {x: 0.99999994, y: 1.0000005, z: 1.0000002}
+    - name: thigh_ik.R
+      parentName: MCH-thigh_ik_swing.R
+      position: {x: -5.5879353e-11, y: -0.0000000022445055, z: 4.6566128e-12}
+      rotation: {x: -0.05074801, y: -0.0137331635, z: -0.0006978771, w: 0.9986168}
+      scale: {x: 1.0000001, y: 1.000001, z: 1.0000011}
+    - name: MCH-shin_ik.R
+      parentName: thigh_ik.R
+      position: {x: -5.5879353e-11, y: 0.002911702, z: -5.5879353e-11}
+      rotation: {x: 0.10109966, y: 0.00000009406356, z: -0.000000012398229, w: 0.9948763}
+      scale: {x: 0.9999998, y: 1, z: 0.9999999}
+    - name: MCH-shin_ik.R_end
+      parentName: MCH-shin_ik.R
+      position: {x: -0, y: 0.0029275855, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-thigh_tweak.R
+      parentName: ORG-spine
+      position: {x: 0.0005663951, y: 0.00040929875, z: 0.00014993412}
+      rotation: {x: 0.9761659, y: 0.06250715, z: 0.12564965, w: 0.16554534}
+      scale: {x: 0.9999999, y: 0.9999997, z: 0.9999998}
+    - name: thigh_tweak.R
+      parentName: MCH-thigh_tweak.R
+      position: {x: 4.0745362e-11, y: -2.0139851e-10, z: 2.3283063e-11}
+      rotation: {x: -0, y: 0.00000007823109, z: -0.00000001117587, w: 1}
+      scale: {x: 1.0000001, y: 0.9999999, z: 1.0000004}
+    - name: thigh_tweak.R_end
+      parentName: thigh_tweak.R
+      position: {x: -0, y: 0.0007279258, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-thigh.R
+      parentName: ORG-spine
+      position: {x: 0.0005663951, y: 0.00040929875, z: 0.00014993412}
+      rotation: {x: 0.9761658, y: 0.06250715, z: 0.1256502, w: 0.16554533}
+      scale: {x: 0.9999999, y: 1, z: 1.0000001}
+    - name: DEF-thigh.R.001
+      parentName: DEF-thigh.R
+      position: {x: 9.313225e-11, y: 0.0014558507, z: 1.8626451e-11}
+      rotation: {x: 0.000000014901159, y: 0.00000006519257, z: -0.00000002235174, w: 1}
+      scale: {x: 0.9999996, y: 0.9999998, z: 0.9999997}
+    - name: DEF-shin.R
+      parentName: DEF-thigh.R.001
+      position: {x: 1.862645e-10, y: 0.0014558514, z: -5.5879353e-11}
+      rotation: {x: 0.10109969, y: 0.00000011342115, z: -0.000000008424733, w: 0.9948763}
+      scale: {x: 1.0000002, y: 1.0000007, z: 1.0000005}
+    - name: DEF-shin.R.001
+      parentName: DEF-shin.R
+      position: {x: 4.6566128e-12, y: 0.0014637924, z: -3.7252902e-11}
+      rotation: {x: -0, y: -0.000000003239499, z: 0.00000006024081, w: 1}
+      scale: {x: 0.9999998, y: 1.0000001, z: 1.0000008}
+    - name: DEF-foot.R
+      parentName: DEF-shin.R.001
+      position: {x: -1.504668e-10, y: 0.0014637932, z: 5.2386893e-12}
+      rotation: {x: -0.6082568, y: -0.115355924, z: -0.00873659, w: 0.7852645}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000018}
+    - name: DEF-toe.R
+      parentName: DEF-foot.R
+      position: {x: 2.5067948e-11, y: 0.00078451855, z: 1.16415315e-11}
+      rotation: {x: -0.006906598, y: 0.988582, z: -0.15052529, w: -0.0003184974}
+      scale: {x: 1.0000111, y: 0.9999996, z: 1.0000122}
+    - name: DEF-toe.R_end
+      parentName: DEF-toe.R
+      position: {x: -0, y: 0.0006456178, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: tweak_spine.001
+      parentName: spine_fk
+      position: {x: -0, y: -3.556488e-10, z: 5.3551046e-11}
+      rotation: {x: -0.06447636, y: -0, z: -0, w: 0.9979192}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: ORG-spine.001
+      parentName: tweak_spine.001
+      position: {x: -0, y: -2.2497261e-10, z: 1.16415315e-11}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: ORG-spine.001_end
+      parentName: ORG-spine.001
+      position: {x: -0, y: 0.0007896982, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-WGT-hips
+      parentName: spine_fk
+      position: {x: -0, y: -0.0008797593, z: 1.8626451e-11}
+      rotation: {x: 0.000000059604638, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: MCH-WGT-hips_end
+      parentName: MCH-WGT-hips
+      position: {x: -0, y: 0.00087975897, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-spine.002
+      parentName: torso
+      position: {x: -0, y: -0.00020690738, z: 0.0012096589}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: spine_fk.002
+      parentName: MCH-spine.002
+      position: {x: -0, y: -1.11758706e-10, z: 0}
+      rotation: {x: 0.70055234, y: -0, z: -0, w: 0.7136011}
+      scale: {x: 1, y: 0.99999964, z: 0.99999964}
+    - name: MCH-pivot
+      parentName: spine_fk.002
+      position: {x: -8.271806e-27, y: -1.8597347e-10, z: -9.3132255e-12}
+      rotation: {x: 0.070800565, y: -0, z: -0, w: 0.9974905}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: tweak_spine.002
+      parentName: MCH-pivot
+      position: {x: -0, y: -8.381903e-11, z: 9.3132255e-12}
+      rotation: {x: -0.070800565, y: -0, z: -0, w: 0.9974905}
+      scale: {x: 1, y: 0.9999998, z: 0.9999998}
+    - name: ORG-spine.002
+      parentName: tweak_spine.002
+      position: {x: -0, y: -1.9412255e-10, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: ORG-spine.002_end
+      parentName: ORG-spine.002
+      position: {x: -0, y: 0.0017226173, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-spine.003
+      parentName: spine_fk.002
+      position: {x: -8.271806e-27, y: 0.001722617, z: -1.8626451e-11}
+      rotation: {x: -0.7005522, y: -0, z: -0, w: 0.7136011}
+      scale: {x: 1, y: 1.0000002, z: 1.0000002}
+    - name: spine_fk.003
+      parentName: MCH-spine.003
+      position: {x: 8.271806e-27, y: 2.7939677e-11, z: 5.9604643e-10}
+      rotation: {x: 0.70105547, y: -0.00000008500895, z: -0.00000008357229, w: 0.7131068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-spine.004
+      parentName: spine_fk.003
+      position: {x: 1.8639005e-17, y: 0.0011099554, z: -5.5879353e-11}
+      rotation: {x: 0.7035814, y: -0.00000016942394, z: -0.00000033549378, w: 0.7106148}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: ORG-spine.005
+      parentName: ORG-spine.004
+      position: {x: 7.547253e-16, y: 0.0002928195, z: 2.1187588e-10}
+      rotation: {x: -0.57270664, y: 0.00000019544623, z: 0.0000002730879, w: 0.81976044}
+      scale: {x: 1, y: 0.99999976, z: 0.99999994}
+    - name: ORG-spine.006
+      parentName: ORG-spine.005
+      position: {x: 1.1200859e-16, y: 0.0005557577, z: 1.862645e-10}
+      rotation: {x: -0.24263048, y: 0.00000011564718, z: 0.000000028923814, w: 0.97011876}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: ORG-spine.006_end
+      parentName: ORG-spine.006
+      position: {x: -0, y: 0.0016585332, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-ROT-neck
+      parentName: spine_fk.003
+      position: {x: 2.816208e-18, y: 0.0011099554, z: 9.3132255e-12}
+      rotation: {x: -0.70105547, y: 0.00000008500896, z: 0.000000083572296, w: 0.7131068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: neck
+      parentName: MCH-ROT-neck
+      position: {x: -4.1612148e-18, y: 1.8626451e-11, z: 0}
+      rotation: {x: 0.9110429, y: -0.00000014745406, z: -0.0000003258143, w: 0.4123114}
+      scale: {x: 1, y: 1.0000006, z: 1.0000006}
+    - name: MCH-ROT-head
+      parentName: neck
+      position: {x: 3.7193484e-16, y: 0.000711743, z: 4.842877e-10}
+      rotation: {x: -0.9110429, y: 0.00000014745412, z: 0.00000032581417, w: 0.41231152}
+      scale: {x: 1, y: 0.9999997, z: 0.99999946}
+    - name: head
+      parentName: MCH-ROT-head
+      position: {x: -9.4276706e-17, y: 0, z: 0}
+      rotation: {x: 0.6460675, y: -0, z: -1.1368685e-13, w: 0.76328033}
+      scale: {x: 1, y: 1.0000005, z: 1.0000005}
+    - name: head_end
+      parentName: head
+      position: {x: -0, y: 0.0016585332, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: tweak_spine.004
+      parentName: neck
+      position: {x: 6.3047925e-17, y: 1.862645e-10, z: 2.4214386e-10}
+      rotation: {x: 0.3999795, y: 1.0635935e-13, z: -0.00000028608756, w: 0.91652405}
+      scale: {x: 1, y: 1, z: 0.9999998}
+    - name: tweak_spine.004_end
+      parentName: tweak_spine.004
+      position: {x: -0, y: 0.00014640974, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-STR-neck
+      parentName: neck
+      position: {x: 6.3047925e-17, y: 1.862645e-10, z: 2.4214386e-10}
+      rotation: {x: -0.00000008940697, y: 5.684342e-14, z: 1.4210855e-14, w: 1}
+      scale: {x: 1, y: 0.9999998, z: 0.9999998}
+    - name: MCH-spine.005
+      parentName: MCH-STR-neck
+      position: {x: 1.5355808e-10, y: 0.00019912749, z: 0.00021469027}
+      rotation: {x: 0.00000011920929, y: -7.1054274e-15, z: 6.140989e-21, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: tweak_spine.005
+      parentName: MCH-spine.005
+      position: {x: 9.2148516e-17, y: -2.4214386e-10, z: 8.1956386e-10}
+      rotation: {x: -0.19701163, y: 0.00000023374577, z: 0.00000009394243, w: 0.98040116}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: tweak_spine.005_end
+      parentName: tweak_spine.005
+      position: {x: -0, y: 0.00027787822, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: tweak_spine.003
+      parentName: spine_fk.003
+      position: {x: 4.8212913e-18, y: 1.5468686e-10, z: 1.8626451e-11}
+      rotation: {x: -0.000000029802322, y: 3.5527137e-14, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-spine.003
+      parentName: tweak_spine.003
+      position: {x: -3.7829372e-18, y: 1.5439582e-10, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: ORG-shoulder.L
+      parentName: ORG-spine.003
+      position: {x: -0.000105765546, y: 0.00079823314, z: 0.00044308836}
+      rotation: {x: -0.5053377, y: 0.53542686, z: 0.33696198, w: 0.58686334}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000002}
+    - name: ORG-upper_arm.L
+      parentName: ORG-shoulder.L
+      position: {x: 0.000023094093, y: 0.0010367953, z: -0.0005872227}
+      rotation: {x: -0.2546952, y: -0.7640261, z: 0.50413364, w: 0.3118393}
+      scale: {x: 1.0000004, y: 0.99999976, z: 1.0000002}
+    - name: ORG-forearm.L
+      parentName: ORG-upper_arm.L
+      position: {x: 3.7252902e-11, y: 0.002547627, z: -1.4901161e-10}
+      rotation: {x: 0.18275447, y: -0.00000035762778, z: -0.00000005960463, w: 0.9831586}
+      scale: {x: 1.0000004, y: 0.9999999, z: 0.99999976}
+    - name: ORG-hand.L
+      parentName: ORG-forearm.L
+      position: {x: -1.8830178e-10, y: 0.0025342095, z: 4.0745362e-11}
+      rotation: {x: -0.029500153, y: 0.0025203608, z: 0.08506876, w: 0.99593514}
+      scale: {x: 1, y: 1.0000007, z: 0.99999976}
+    - name: MCH-hand_tweak.L
+      parentName: ORG-hand.L
+      position: {x: 1.5570549e-10, y: 9.866198e-11, z: 3.2901878e-10}
+      rotation: {x: -0.000000011175867, y: 0.000000019092106, z: 0.00000009917854, w: 1}
+      scale: {x: 1.0000008, y: 1.0000007, z: 1.0000001}
+    - name: hand_tweak.L
+      parentName: MCH-hand_tweak.L
+      position: {x: 5.2386893e-12, y: 4.1356543e-10, z: -2.73576e-11}
+      rotation: {x: -0.0000000018626294, y: 0.00000014994288, z: -0.000000003055899, w: 1}
+      scale: {x: 1.0000006, y: 1.0000007, z: 1}
+    - name: hand_tweak.L_end
+      parentName: hand_tweak.L
+      position: {x: -0, y: 0.00020686403, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-forearm_tweak.L
+      parentName: ORG-forearm.L
+      position: {x: -3.4458936e-10, y: 1.4901161e-10, z: 1.6763806e-10}
+      rotation: {x: -0.000000059604623, y: -0.000000040193342, z: -0.000000053154277, w: 1}
+      scale: {x: 0.9999997, y: 1.0000007, z: 0.99999976}
+    - name: forearm_tweak.L
+      parentName: MCH-forearm_tweak.L
+      position: {x: 1.11758706e-10, y: -3.213063e-10, z: 0}
+      rotation: {x: -0.000000059604616, y: -0.000000055877578, z: 0.000000025543235, w: 1}
+      scale: {x: 1.0000005, y: 1.0000002, z: 1.0000004}
+    - name: forearm_tweak.L_end
+      parentName: forearm_tweak.L
+      position: {x: -0, y: 0.00063355226, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-forearm_tweak.L.001
+      parentName: ORG-forearm.L
+      position: {x: -1.6763806e-10, y: 0.0012671048, z: 2.2351741e-10}
+      rotation: {x: -0.000000014901159, y: 0.0012626991, z: -0.00000006525078, w: 0.9999993}
+      scale: {x: 0.9999995, y: 1.0000006, z: 0.99999964}
+    - name: forearm_tweak.L.001
+      parentName: MCH-forearm_tweak.L.001
+      position: {x: -1.3504177e-10, y: 2.3283064e-12, z: -1.8626451e-11}
+      rotation: {x: -0.00000010421076, y: -0.0012627741, z: -0.000000011907854, w: 0.9999993}
+      scale: {x: 1.0000005, y: 1.0000008, z: 1.0000002}
+    - name: forearm_tweak.L.001_end
+      parentName: forearm_tweak.L.001
+      position: {x: -0, y: 0.00063355226, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-upper_arm_parent_widget.L
+      parentName: ORG-upper_arm.L
+      position: {x: -1.5716067e-11, y: -5.570473e-10, z: -1.11758706e-10}
+      rotation: {x: -0.00000020861621, y: -0.00000011920926, z: -0.00000011920926, w: 1}
+      scale: {x: 1.0000002, y: 1.0000006, z: 0.9999999}
+    - name: MCH-upper_arm_parent_widget.L_end
+      parentName: MCH-upper_arm_parent_widget.L
+      position: {x: -0, y: 0.000212302, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-upper_arm_tweak.L.001
+      parentName: ORG-upper_arm.L
+      position: {x: 9.3132255e-12, y: 0.0012738132, z: -1.3038516e-10}
+      rotation: {x: -0.000000141561, y: -0.0000003129243, z: -0.000000029802315, w: 1}
+      scale: {x: 1.0000004, y: 1.0000008, z: 1}
+    - name: upper_arm_tweak.L.001
+      parentName: MCH-upper_arm_tweak.L.001
+      position: {x: -1.5832484e-10, y: -3.958121e-11, z: -2.2351741e-10}
+      rotation: {x: 0.00000016391272, y: 0.000000283122, z: -1.13242715e-14, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 0.9999999}
+    - name: upper_arm_tweak.L.001_end
+      parentName: upper_arm_tweak.L.001
+      position: {x: -0, y: 0.0006369066, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-shoulder.L
+      parentName: ORG-shoulder.L
+      position: {x: 5.122274e-11, y: -1.8626451e-11, z: -4.1676684e-10}
+      rotation: {x: 0.00000005960463, y: 0.000000089406946, z: -0, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: DEF-shoulder.L_end
+      parentName: DEF-shoulder.L
+      position: {x: -0, y: 0.0010450172, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: upper_arm_parent.L
+      parentName: ORG-shoulder.L
+      position: {x: 0.000023094097, y: 0.0010367952, z: -0.0005872227}
+      rotation: {x: 0.50016713, y: -0.32352328, z: 0.26239893, w: -0.7591524}
+      scale: {x: 0.9999997, y: 0.9999998, z: 1.0000001}
+    - name: upper_arm_parent.L_end
+      parentName: upper_arm_parent.L
+      position: {x: -0, y: 0.0006369066, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-upper_arm_parent.L
+      parentName: ORG-shoulder.L
+      position: {x: 0.000023094097, y: 0.0010367952, z: -0.0005872227}
+      rotation: {x: 0.055273563, y: 0.024243876, z: -0.49490777, w: 0.86684686}
+      scale: {x: 0.99999976, y: 1.0000002, z: 1.0000001}
+    - name: upper_arm_fk.L
+      parentName: MCH-upper_arm_parent.L
+      position: {x: 2.1680865e-13, y: 7.422387e-11, z: 8.1622594e-13}
+      rotation: {x: 0.12788208, y: -0.7680392, z: 0.62739396, w: -0.011783578}
+      scale: {x: 1.0000008, y: 1.0000004, z: 1}
+    - name: forearm_fk.L
+      parentName: upper_arm_fk.L
+      position: {x: 1.11758706e-10, y: 0.0025476264, z: -1.862645e-10}
+      rotation: {x: 0.18275449, y: -0.00000038743005, z: -0.00000008940694, w: 0.9831586}
+      scale: {x: 0.99999964, y: 0.99999964, z: 0.99999976}
+    - name: MCH-hand_fk.L
+      parentName: forearm_fk.L
+      position: {x: -8.760253e-11, y: 0.0025342095, z: -3.4924596e-12}
+      rotation: {x: -0.029500179, y: 0.0025205647, z: 0.085068785, w: 0.9959351}
+      scale: {x: 1.0000005, y: 1.0000005, z: 1.0000002}
+    - name: hand_fk.L
+      parentName: MCH-hand_fk.L
+      position: {x: 1.7345883e-10, y: 5.400216e-10, z: -9.3132255e-12}
+      rotation: {x: 0.0000000018626445, y: -0.00000016577536, z: -0.00000007163905, w: 1}
+      scale: {x: 1.0000008, y: 1.0000011, z: 1}
+    - name: hand_fk.L_end
+      parentName: hand_fk.L
+      position: {x: -0, y: 0.0008274564, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-upper_arm_ik_swing.L
+      parentName: MCH-upper_arm_parent.L
+      position: {x: 2.1680865e-13, y: 7.422387e-11, z: 8.1622594e-13}
+      rotation: {x: 0.11389013, y: -0.7077017, z: 0.6971869, w: -0.010857903}
+      scale: {x: 0.9999999, y: 1, z: 0.99999994}
+    - name: upper_arm_ik.L
+      parentName: MCH-upper_arm_ik_swing.L
+      position: {x: 2.1565938e-10, y: 1.2343207e-10, z: 2.0954757e-11}
+      rotation: {x: -0.091505535, y: -0.017703647, z: -0.0016270351, w: 0.99564594}
+      scale: {x: 1.0000006, y: 0.9999998, z: 1.0000002}
+    - name: MCH-forearm_ik.L
+      parentName: upper_arm_ik.L
+      position: {x: -9.313225e-11, y: 0.002547626, z: -1.6763806e-10}
+      rotation: {x: 0.18275434, y: -0.0000004824249, z: -0.00000009196807, w: 0.9831586}
+      scale: {x: 0.9999999, y: 1, z: 1.0000002}
+    - name: MCH-forearm_ik.L_end
+      parentName: MCH-forearm_ik.L
+      position: {x: -0, y: 0.0025342086, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-upper_arm_tweak.L
+      parentName: ORG-shoulder.L
+      position: {x: 0.000023094093, y: 0.0010367953, z: -0.0005872227}
+      rotation: {x: -0.25469518, y: -0.7640261, z: 0.50413364, w: 0.3118393}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000004}
+    - name: upper_arm_tweak.L
+      parentName: MCH-upper_arm_tweak.L
+      position: {x: -3.434252e-11, y: -7.101335e-11, z: -1.5133991e-10}
+      rotation: {x: -0.000000007450579, y: -0.000000029802315, z: 0.000000014901158, w: 1}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1}
+    - name: upper_arm_tweak.L_end
+      parentName: upper_arm_tweak.L
+      position: {x: -0, y: 0.0006369066, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-upper_arm.L
+      parentName: ORG-shoulder.L
+      position: {x: 0.00002309408, y: 0.0010367953, z: -0.0005872227}
+      rotation: {x: 0.013667284, y: -0.8809792, z: 0.19153067, w: 0.43244064}
+      scale: {x: 1.0000005, y: 1.0000006, z: 1}
+    - name: DEF-upper_arm.L.001
+      parentName: DEF-upper_arm.L
+      position: {x: -1.3969838e-11, y: 0.001273813, z: -2.7939676e-10}
+      rotation: {x: 0.00000009685753, y: -0.00000008940696, z: -0.00000004470348, w: 1}
+      scale: {x: 0.99999976, y: 0.9999996, z: 1.0000002}
+    - name: DEF-forearm.L
+      parentName: DEF-upper_arm.L.001
+      position: {x: 1.862645e-10, y: 0.0012738127, z: -1.8626451e-11}
+      rotation: {x: 0.025231991, y: 0.0028142328, z: -0.015141853, w: 0.999563}
+      scale: {x: 0.99999946, y: 0.99999964, z: 0.99999976}
+    - name: DEF-forearm.L.001
+      parentName: DEF-forearm.L
+      position: {x: -2.4680047e-10, y: 0.0012671045, z: -7.4505804e-11}
+      rotation: {x: 0.00000007450579, y: -0.000000058600804, z: 0.000000010892983, w: 1}
+      scale: {x: 1.0000002, y: 1, z: 0.99999964}
+    - name: DEF-hand.L
+      parentName: DEF-forearm.L.001
+      position: {x: -1.7724232e-10, y: 0.0012671038, z: 8.9639796e-11}
+      rotation: {x: -0.029500404, y: 0.0025202106, z: 0.08506874, w: 0.99593514}
+      scale: {x: 1.0000004, y: 1.0000005, z: 1.0000004}
+    - name: DEF-hand.L_end
+      parentName: DEF-hand.L
+      position: {x: -0, y: 0.000827457, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-shoulder.R
+      parentName: ORG-spine.003
+      position: {x: 0.00010576575, y: 0.00079823314, z: 0.00044308833}
+      rotation: {x: -0.5053377, y: -0.5354266, z: -0.33696184, w: 0.5868637}
+      scale: {x: 0.9999998, y: 0.99999994, z: 0.99999994}
+    - name: ORG-upper_arm.R
+      parentName: ORG-shoulder.R
+      position: {x: -0.00002309379, y: 0.0010367954, z: -0.00058722316}
+      rotation: {x: 0.2546951, y: -0.764026, z: 0.5041338, w: -0.31183928}
+      scale: {x: 1.0000008, y: 1.0000006, z: 1.0000005}
+    - name: ORG-forearm.R
+      parentName: ORG-upper_arm.R
+      position: {x: -1.2107193e-10, y: 0.0025476264, z: -1.4901161e-10}
+      rotation: {x: 0.18275434, y: 0.00000044703478, z: 0.00000013411044, w: 0.9831587}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000002}
+    - name: ORG-hand.R
+      parentName: ORG-forearm.R
+      position: {x: -4.802132e-11, y: 0.00253421, z: 6.170012e-11}
+      rotation: {x: -0.029500015, y: -0.0025206113, z: -0.085068725, w: 0.9959351}
+      scale: {x: 0.9999999, y: 1, z: 1.0000002}
+    - name: MCH-hand_tweak.R
+      parentName: ORG-hand.R
+      position: {x: -2.2933817e-10, y: 6.039045e-11, z: -5.1077222e-11}
+      rotation: {x: -0.000000052154054, y: -0.00000009522771, z: -0.000000003965396, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.9999998}
+    - name: hand_tweak.R
+      parentName: MCH-hand_tweak.R
+      position: {x: -1.4260876e-11, y: 1.1044903e-10, z: 9.0221875e-12}
+      rotation: {x: 0.00000002235173, y: -0.000000056345, z: -0.00000008373898, w: 1}
+      scale: {x: 1.0000006, y: 1.0000006, z: 1.0000001}
+    - name: hand_tweak.R_end
+      parentName: hand_tweak.R
+      position: {x: -0, y: 0.00020686403, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-forearm_tweak.R
+      parentName: ORG-forearm.R
+      position: {x: -3.7252902e-11, y: 9.592622e-10, z: -3.7252902e-11}
+      rotation: {x: 0.00000004470347, y: 0.000000037470144, z: 0.000000038504126, w: 1}
+      scale: {x: 0.9999998, y: 0.9999998, z: 1.0000001}
+    - name: forearm_tweak.R
+      parentName: MCH-forearm_tweak.R
+      position: {x: 6.519258e-11, y: 6.0070304e-10, z: -1.8626451e-11}
+      rotation: {x: 0.000000014901161, y: -0.000000034746893, z: -0.000000023853909, w: 1}
+      scale: {x: 1, y: 1.0000002, z: 0.9999999}
+    - name: forearm_tweak.R_end
+      parentName: forearm_tweak.R
+      position: {x: -0, y: 0.00063355226, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-forearm_tweak.R.001
+      parentName: ORG-forearm.R
+      position: {x: -6.519258e-11, y: 0.0012671056, z: -3.7252902e-11}
+      rotation: {x: 0.00000008940697, y: -0.0012629153, z: 0.000000044572516, w: 0.9999993}
+      scale: {x: 0.99999917, y: 0.9999994, z: 1.0000001}
+    - name: forearm_tweak.R.001
+      parentName: MCH-forearm_tweak.R.001
+      position: {x: -9.3132255e-12, y: 1.5133991e-10, z: 1.3038516e-10}
+      rotation: {x: -0.00000010430812, y: 0.0012629153, z: -0.000000044553705, w: 0.9999993}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1}
+    - name: forearm_tweak.R.001_end
+      parentName: forearm_tweak.R.001
+      position: {x: -0, y: 0.00063355226, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-upper_arm_parent_widget.R
+      parentName: ORG-upper_arm.R
+      position: {x: -1.00699254e-10, y: -7.235212e-10, z: 8.381903e-11}
+      rotation: {x: -0.00000023841855, y: 0.000000119209275, z: 0.000000014901159, w: 1}
+      scale: {x: 1.0000005, y: 1.0000006, z: 1.0000002}
+    - name: MCH-upper_arm_parent_widget.R_end
+      parentName: MCH-upper_arm_parent_widget.R
+      position: {x: -0, y: 0.000212302, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-upper_arm_tweak.R.001
+      parentName: ORG-upper_arm.R
+      position: {x: -7.916242e-11, y: 0.0012738132, z: -1.8626451e-11}
+      rotation: {x: -0.00000012665986, y: 0.00000035762784, z: 0.0000000745058, w: 1}
+      scale: {x: 1.0000001, y: 1.0000008, z: 1.0000004}
+    - name: upper_arm_tweak.R.001
+      parentName: MCH-upper_arm_tweak.R.001
+      position: {x: -1.3038516e-10, y: 4.4237822e-11, z: 0}
+      rotation: {x: 0.00000012665987, y: -0.00000031292436, z: -0.00000008940695, w: 1}
+      scale: {x: 1.0000004, y: 1.0000002, z: 0.9999999}
+    - name: upper_arm_tweak.R.001_end
+      parentName: upper_arm_tweak.R.001
+      position: {x: -0, y: 0.0006369066, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-shoulder.R
+      parentName: ORG-shoulder.R
+      position: {x: -9.313225e-11, y: -7.4505804e-11, z: -3.2712705e-10}
+      rotation: {x: 0.000000059604638, y: -0.000000059604638, z: 0.000000059604638, w: 1}
+      scale: {x: 1.0000002, y: 1.0000006, z: 1.0000001}
+    - name: DEF-shoulder.R_end
+      parentName: DEF-shoulder.R
+      position: {x: -0, y: 0.0010450172, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: upper_arm_parent.R
+      parentName: ORG-shoulder.R
+      position: {x: -0.000023094024, y: 0.0010367953, z: -0.0005872226}
+      rotation: {x: 0.50016725, y: 0.32352325, z: -0.2623988, w: -0.7591523}
+      scale: {x: 1.0000001, y: 1.0000007, z: 1.0000013}
+    - name: upper_arm_parent.R_end
+      parentName: upper_arm_parent.R
+      position: {x: -0, y: 0.0006369066, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-upper_arm_parent.R
+      parentName: ORG-shoulder.R
+      position: {x: -0.000023094024, y: 0.0010367953, z: -0.0005872226}
+      rotation: {x: 0.055273443, y: -0.02424395, z: 0.49490768, w: 0.8668469}
+      scale: {x: 1, y: 1.0000004, z: 1}
+    - name: upper_arm_fk.R
+      parentName: MCH-upper_arm_parent.R
+      position: {x: 1.1860876e-12, y: -7.347717e-11, z: 1.3972926e-11}
+      rotation: {x: -0.127882, y: -0.7680391, z: 0.62739414, w: 0.011783557}
+      scale: {x: 1.0000004, y: 1, z: 1.0000001}
+    - name: forearm_fk.R
+      parentName: upper_arm_fk.R
+      position: {x: -2.7939677e-11, y: 0.002547627, z: -2.6077032e-10}
+      rotation: {x: 0.18275431, y: 0.00000046379853, z: 0.000000096857526, w: 0.9831587}
+      scale: {x: 1.0000005, y: 1.0000007, z: 0.99999976}
+    - name: MCH-hand_fk.R
+      parentName: forearm_fk.R
+      position: {x: -1.1001248e-10, y: 0.0025342095, z: -6.984919e-12}
+      rotation: {x: -0.029500008, y: -0.002520755, z: -0.08506875, w: 0.9959351}
+      scale: {x: 1.0000005, y: 1.0000005, z: 1}
+    - name: hand_fk.R
+      parentName: MCH-hand_fk.R
+      position: {x: -7.392373e-11, y: -7.21775e-11, z: -1.5716067e-11}
+      rotation: {x: -0.0000002812593, y: 0.00000010803338, z: 0.0000001400403, w: 1}
+      scale: {x: 1.0000004, y: 1.0000006, z: 0.9999999}
+    - name: hand_fk.R_end
+      parentName: hand_fk.R
+      position: {x: -0, y: 0.0008274564, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-upper_arm_ik_swing.R
+      parentName: MCH-upper_arm_parent.R
+      position: {x: 1.1860876e-12, y: -7.347717e-11, z: 1.3972926e-11}
+      rotation: {x: -0.113890186, y: -0.7077016, z: 0.69718695, w: 0.010857954}
+      scale: {x: 1.0000004, y: 1.0000008, z: 1.0000002}
+    - name: upper_arm_ik.R
+      parentName: MCH-upper_arm_ik_swing.R
+      position: {x: -1.09139364e-10, y: 0.0000000012554574, z: 8.614734e-11}
+      rotation: {x: -0.091505595, y: 0.017703645, z: 0.0016270127, w: 0.9956459}
+      scale: {x: 1.000001, y: 1.0000002, z: 0.99999976}
+    - name: MCH-forearm_ik.R
+      parentName: upper_arm_ik.R
+      position: {x: -0, y: 0.0025476252, z: -2.4214386e-10}
+      rotation: {x: 0.18275443, y: 0.0000004693864, z: 0.00000010617074, w: 0.98315865}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000001}
+    - name: MCH-forearm_ik.R_end
+      parentName: MCH-forearm_ik.R
+      position: {x: -0, y: 0.0025342086, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-upper_arm_tweak.R
+      parentName: ORG-shoulder.R
+      position: {x: -0.00002309379, y: 0.0010367954, z: -0.00058722316}
+      rotation: {x: 0.25469512, y: -0.76402605, z: 0.50413376, w: -0.31183937}
+      scale: {x: 1.0000007, y: 1.0000012, z: 1.0000007}
+    - name: upper_arm_tweak.R
+      parentName: MCH-upper_arm_tweak.R
+      position: {x: -7.566996e-12, y: -6.7520885e-11, z: 1.094304e-10}
+      rotation: {x: 0.000000014901158, y: 0.000000089406946, z: -0.00000005960463, w: 1}
+      scale: {x: 1, y: 0.99999964, z: 0.9999996}
+    - name: upper_arm_tweak.R_end
+      parentName: upper_arm_tweak.R
+      position: {x: -0, y: 0.0006369066, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-upper_arm.R
+      parentName: ORG-shoulder.R
+      position: {x: -0.000023093793, y: 0.0010367954, z: -0.00058722316}
+      rotation: {x: -0.01366734, y: -0.88097924, z: 0.19153057, w: -0.43244067}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000004}
+    - name: DEF-upper_arm.R.001
+      parentName: DEF-upper_arm.R
+      position: {x: -2.188608e-10, y: 0.0012738125, z: -7.4505804e-11}
+      rotation: {x: -0.000000052154057, y: 0.000000029802319, z: -0, w: 1}
+      scale: {x: 0.99999917, y: 0.99999976, z: 1}
+    - name: DEF-forearm.R
+      parentName: DEF-upper_arm.R.001
+      position: {x: -1.5832484e-10, y: 0.0012738126, z: -1.862645e-10}
+      rotation: {x: 0.025232282, y: -0.0028142922, z: 0.015141876, w: 0.99956304}
+      scale: {x: 1.0000004, y: 0.99999994, z: 1.0000002}
+    - name: DEF-forearm.R.001
+      parentName: DEF-forearm.R
+      position: {x: 1.7229468e-10, y: 0.0012671058, z: 3.7252902e-11}
+      rotation: {x: 0.00000014901156, y: 0.000000050431037, z: -0.000000054843547, w: 1}
+      scale: {x: 0.99999976, y: 0.99999976, z: 0.99999964}
+    - name: DEF-hand.R
+      parentName: DEF-forearm.R.001
+      position: {x: -2.910383e-11, y: 0.0012671042, z: -1.6298145e-11}
+      rotation: {x: -0.029500205, y: -0.0025206972, z: -0.085068665, w: 0.9959351}
+      scale: {x: 1.0000008, y: 1.0000002, z: 1.0000001}
+    - name: DEF-hand.R_end
+      parentName: DEF-hand.R
+      position: {x: -0, y: 0.000827457, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-breast.L
+      parentName: ORG-spine.003
+      position: {x: -0.00068429805, y: -0.000031054, z: -0.0002467735}
+      rotation: {x: 0.00000014431289, y: 0.70105547, z: 0.7131068, w: -0.000000052928204}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: DEF-breast.L
+      parentName: ORG-breast.L
+      position: {x: -1.4243526e-11, y: 3.829197e-12, z: 5.159329e-10}
+      rotation: {x: -1.2978606e-15, y: 1.9539924e-14, z: -0.00000001972291, w: 1}
+      scale: {x: 1.0000005, y: 1.0000004, z: 1.0000004}
+    - name: DEF-breast.L_end
+      parentName: DEF-breast.L
+      position: {x: -0, y: 0.00080451247, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ORG-breast.R
+      parentName: ORG-spine.003
+      position: {x: 0.0006842979, y: -0.000031054, z: -0.00024677385}
+      rotation: {x: 0.00000014431289, y: 0.70105547, z: 0.7131068, w: -0.000000052928204}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: DEF-breast.R
+      parentName: ORG-breast.R
+      position: {x: -1.4243526e-11, y: 1.935152e-12, z: 6.9049255e-10}
+      rotation: {x: -1.2978606e-15, y: 1.9539924e-14, z: -0.00000001972291, w: 1}
+      scale: {x: 1.0000005, y: 1.0000004, z: 1.0000004}
+    - name: DEF-breast.R_end
+      parentName: DEF-breast.R
+      position: {x: -0, y: 0.00080451247, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: breast.L
+      parentName: ORG-spine.003
+      position: {x: -0.00068429805, y: -0.000031054, z: -0.0002467735}
+      rotation: {x: 0.00000014431289, y: 0.70105547, z: 0.7131068, w: -0.000000052928204}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: breast.L_end
+      parentName: breast.L
+      position: {x: -0, y: 0.00080451247, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: breast.R
+      parentName: ORG-spine.003
+      position: {x: 0.0006842979, y: -0.000031054, z: -0.00024677385}
+      rotation: {x: 0.00000014431289, y: 0.70105547, z: 0.7131068, w: -0.000000052928204}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: breast.R_end
+      parentName: breast.R
+      position: {x: -0, y: 0.00080451247, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: shoulder.L
+      parentName: ORG-spine.003
+      position: {x: -0.000105765546, y: 0.00079823314, z: 0.00044308836}
+      rotation: {x: -0.64712363, y: 0.32966933, z: 0.3699184, w: 0.57940453}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000002}
+    - name: shoulder.L_end
+      parentName: shoulder.L
+      position: {x: -0, y: 0.0010450172, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: shoulder.R
+      parentName: ORG-spine.003
+      position: {x: 0.00010576575, y: 0.00079823314, z: 0.00044308833}
+      rotation: {x: -0.64712363, y: -0.3296691, z: -0.3699183, w: 0.5794047}
+      scale: {x: 0.9999998, y: 0.99999994, z: 0.99999994}
+    - name: shoulder.R_end
+      parentName: shoulder.R
+      position: {x: -0, y: 0.0010450172, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-WGT-chest
+      parentName: spine_fk.003
+      position: {x: 4.8212913e-18, y: 1.5468686e-10, z: 1.8626451e-11}
+      rotation: {x: -0.00000008940696, y: 4.263256e-14, z: 1.065814e-14, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-WGT-chest_end
+      parentName: MCH-WGT-chest
+      position: {x: -0, y: 0.001109955, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-hand_ik.parent.L
+      parentName: rig
+      position: {x: -0.0016537679, y: -0.000017799395, z: 0.0038870703}
+      rotation: {x: 0.00000008940697, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: hand_ik.L
+      parentName: MCH-hand_ik.parent.L
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.067713685, y: -0.67077965, z: 0.7325569, w: -0.09396791}
+      scale: {x: 0.9999999, y: 0.99999976, z: 0.99999976}
+    - name: MCH-upper_arm_ik_target.L
+      parentName: hand_ik.L
+      position: {x: 5.500624e-11, y: 5.122274e-11, z: 1.3533281e-11}
+      rotation: {x: -9.313226e-10, y: 0.000000014901161, z: -0.000000011175871, w: 1}
+      scale: {x: 1.0000004, y: 1.0000005, z: 0.99999994}
+    - name: MCH-upper_arm_ik_target.L_end
+      parentName: MCH-upper_arm_ik_target.L
+      position: {x: -0, y: 0.0008274564, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-upper_arm_ik_target.parent.L
+      parentName: rig
+      position: {x: -0.002429428, y: 0.005314819, z: 0.00653025}
+      rotation: {x: 0.00000008940697, y: 2.646978e-23, z: -5.421011e-16, w: 1}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000002}
+    - name: upper_arm_ik_target.L
+      parentName: MCH-upper_arm_ik_target.parent.L
+      position: {x: -5.69228e-11, y: 1.6468206e-10, z: 6.356449e-10}
+      rotation: {x: 0.15396334, y: 0.0000000580267, z: 0.98235095, w: -0.1062163}
+      scale: {x: 1.0000023, y: 0.99999994, z: 0.99999976}
+    - name: upper_arm_ik_target.L_end
+      parentName: upper_arm_ik_target.L
+      position: {x: -0, y: 0.00062453136, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-hand_ik.parent.R
+      parentName: rig
+      position: {x: 0.0016537679, y: -0.000017799395, z: 0.0038870703}
+      rotation: {x: 0.00000008940697, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: hand_ik.R
+      parentName: MCH-hand_ik.parent.R
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.067713626, y: -0.67077965, z: 0.7325569, w: 0.09396786}
+      scale: {x: 1.0000004, y: 0.9999999, z: 0.99999976}
+    - name: MCH-upper_arm_ik_target.R
+      parentName: hand_ik.R
+      position: {x: 3.288733e-11, y: 4.6566126e-11, z: 1.2805685e-11}
+      rotation: {x: -0.0000000018626451, y: -0.000000029802322, z: 0.000000022351742, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: MCH-upper_arm_ik_target.R_end
+      parentName: MCH-upper_arm_ik_target.R
+      position: {x: -0, y: 0.0008274564, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-upper_arm_ik_target.parent.R
+      parentName: rig
+      position: {x: 0.0024294283, y: 0.0053148186, z: 0.00653025}
+      rotation: {x: 0.00000008940697, y: 2.3905856e-16, z: 1.0842023e-15, w: 1}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000002}
+    - name: upper_arm_ik_target.R
+      parentName: MCH-upper_arm_ik_target.parent.R
+      position: {x: 1.1403638e-10, y: 1.5677176e-10, z: 5.9604643e-10}
+      rotation: {x: -0.15396334, y: 0.0000000580267, z: 0.98235095, w: 0.1062163}
+      scale: {x: 1.0000023, y: 0.99999994, z: 0.9999997}
+    - name: upper_arm_ik_target.R_end
+      parentName: upper_arm_ik_target.R
+      position: {x: -0, y: 0.00062453136, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-foot_ik.parent.L
+      parentName: rig
+      position: {x: -0.0011879117, y: -0.00003870367, z: -0.000043478387}
+      rotation: {x: 0.00000008940697, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: foot_ik.L
+      parentName: MCH-foot_ik.parent.L
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999976, z: 0.99999976}
+    - name: foot_spin_ik.L
+      parentName: foot_ik.L
+      position: {x: 0.000039695202, y: -0.0007290929, z: -0.00028690783}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: foot_heel_ik.L
+      parentName: foot_spin_ik.L
+      position: {x: -0.000039695202, y: 0.0007290929, z: 0.00028690783}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999976, z: 0.99999976}
+    - name: foot_heel_ik.L_end
+      parentName: foot_heel_ik.L
+      position: {x: -0, y: 0.0003922589, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-heel.02_rock2.L
+      parentName: foot_spin_ik.L
+      position: {x: 0.00017992735, y: 0.0009007454, z: -0.00013277672}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999976, z: 0.99999976}
+    - name: MCH-heel.02_rock1.L
+      parentName: MCH-heel.02_rock2.L
+      position: {x: -0.00046236342, y: 3.7252902e-11, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: MCH-heel.02_roll2.L
+      parentName: MCH-heel.02_rock1.L
+      position: {x: 0.00023118168, y: 0, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.9999998, z: 0.9999998}
+    - name: MCH-heel.02_roll1.L
+      parentName: MCH-heel.02_roll2.L
+      position: {x: 0.000051254407, y: -0.0009007452, z: 0.00013277672}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: MCH-foot_roll.L
+      parentName: MCH-heel.02_roll1.L
+      position: {x: -0.000039695202, y: 0.00072909286, z: 0.00028690783}
+      rotation: {x: 0.9821661, y: 0.0267165, z: -0.005057563, w: -0.18603887}
+      scale: {x: 1.0000001, y: 0.9999998, z: 1.0000004}
+    - name: MCH-thigh_ik_target.L
+      parentName: MCH-foot_roll.L
+      position: {x: 1.8941008e-11, y: -2.9103829e-12, z: -3.4924596e-12}
+      rotation: {x: -0.00000016391276, y: 0.00000005634501, z: 0.000000014901159, w: 1}
+      scale: {x: 1.0000001, y: 0.9999999, z: 1}
+    - name: MCH-toe_ik_parent.L
+      parentName: MCH-thigh_ik_target.L
+      position: {x: 7.977689e-11, y: 0.00078451773, z: 3.958121e-11}
+      rotation: {x: -0.9821662, y: -0.026716445, z: 0.005057668, w: -0.1860387}
+      scale: {x: 0.99999976, y: 1.0000002, z: 0.99999934}
+    - name: toe_ik.L
+      parentName: MCH-toe_ik_parent.L
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.000017743558, y: -0.036100924, z: 0.9987692, w: -0.034013692}
+      scale: {x: 1.0000114, y: 1.0000001, z: 1.000013}
+    - name: toe_ik.L_end
+      parentName: toe_ik.L
+      position: {x: -0, y: 0.0006456178, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-thigh_ik_target.parent.L
+      parentName: rig
+      position: {x: 0.00068940397, y: -0.005946966, z: 0.002661549}
+      rotation: {x: 0.00000008940697, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: thigh_ik_target.L
+      parentName: MCH-thigh_ik_target.parent.L
+      position: {x: -0, y: 7.9320356e-11, z: 1.2078981e-10}
+      rotation: {x: 0.015770286, y: -0.0000000033369423, z: 0.1293436, w: 0.9914745}
+      scale: {x: 0.9999998, y: 0.99999976, z: 1}
+    - name: thigh_ik_target.L_end
+      parentName: thigh_ik_target.L
+      position: {x: -0, y: 0.0007261712, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-foot_ik.parent.R
+      parentName: rig
+      position: {x: 0.0011879117, y: -0.00003870367, z: -0.000043478387}
+      rotation: {x: 0.00000008940697, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: foot_ik.R
+      parentName: MCH-foot_ik.parent.R
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999976, z: 0.99999976}
+    - name: foot_spin_ik.R
+      parentName: foot_ik.R
+      position: {x: -0.000039695202, y: -0.0007290929, z: -0.00028690783}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: foot_heel_ik.R
+      parentName: foot_spin_ik.R
+      position: {x: 0.000039695202, y: 0.0007290929, z: 0.00028690783}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999976, z: 0.99999976}
+    - name: foot_heel_ik.R_end
+      parentName: foot_heel_ik.R
+      position: {x: -0, y: 0.0003922589, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-heel.02_rock2.R
+      parentName: foot_spin_ik.R
+      position: {x: -0.00018796384, y: 0.0009007454, z: -0.00013277672}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999976, z: 0.99999976}
+    - name: MCH-heel.02_rock1.R
+      parentName: MCH-heel.02_rock2.R
+      position: {x: 0.00046236342, y: 3.7252902e-11, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: MCH-heel.02_roll2.R
+      parentName: MCH-heel.02_rock1.R
+      position: {x: -0.00023118168, y: 0, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.9999998, z: 0.9999998}
+    - name: MCH-heel.02_roll1.R
+      parentName: MCH-heel.02_roll2.R
+      position: {x: -0.00004321791, y: -0.0009007452, z: 0.00013277672}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: MCH-foot_roll.R
+      parentName: MCH-heel.02_roll1.R
+      position: {x: 0.000039695202, y: 0.00072909286, z: 0.00028690783}
+      rotation: {x: 0.9821661, y: -0.0267165, z: 0.005057563, w: -0.18603887}
+      scale: {x: 1.0000001, y: 0.9999998, z: 1.0000004}
+    - name: MCH-thigh_ik_target.R
+      parentName: MCH-foot_roll.R
+      position: {x: -1.8941008e-11, y: -2.9103829e-12, z: -3.4924596e-12}
+      rotation: {x: -0.00000016391276, y: -0.00000005634501, z: -0.000000014901159, w: 1}
+      scale: {x: 1.0000001, y: 0.9999999, z: 1}
+    - name: MCH-toe_ik_parent.R
+      parentName: MCH-thigh_ik_target.R
+      position: {x: -7.977689e-11, y: 0.00078451773, z: 3.958121e-11}
+      rotation: {x: -0.9821662, y: 0.026716445, z: -0.005057668, w: -0.1860387}
+      scale: {x: 0.99999976, y: 1.0000002, z: 0.99999934}
+    - name: toe_ik.R
+      parentName: MCH-toe_ik_parent.R
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.000017743558, y: -0.036100924, z: 0.9987692, w: 0.034013692}
+      scale: {x: 1.0000114, y: 1.0000001, z: 1.000013}
+    - name: toe_ik.R_end
+      parentName: toe_ik.R
+      position: {x: -0, y: 0.0006456178, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: MCH-thigh_ik_target.parent.R
+      parentName: rig
+      position: {x: -0.00068940397, y: -0.005946966, z: 0.002661549}
+      rotation: {x: 0.00000008940697, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: thigh_ik_target.R
+      parentName: MCH-thigh_ik_target.parent.R
+      position: {x: -0, y: 7.9320356e-11, z: 1.2078981e-10}
+      rotation: {x: 0.015770286, y: 0.0000000033369423, z: -0.1293436, w: 0.9914745}
+      scale: {x: 0.9999998, y: 0.99999976, z: 1}
+    - name: thigh_ik_target.R_end
+      parentName: thigh_ik_target.R
+      position: {x: -0, y: 0.0007261712, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
     armTwist: 0.5
     foreArmTwist: 0.5
     upperLegTwist: 0.5
@@ -93,13 +1700,13 @@ ModelImporter:
     globalScale: 1
     rootMotionBoneName: 
     hasTranslationDoF: 0
-    hasExtraRoot: 0
+    hasExtraRoot: 1
     skeletonHasParents: 1
   lastHumanDescriptionAvatarSource: {instanceID: 0}
   autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 2
   humanoidOversampling: 1
-  avatarSetup: 0
+  avatarSetup: 1
   addHumanoidExtraRootOnlyWhenUsingAvatar: 1
   importBlendShapeDeformPercent: 1
   remapMaterialsIfMaterialImportModeIsNone: 0
