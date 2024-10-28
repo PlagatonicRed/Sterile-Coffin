@@ -82,7 +82,7 @@ MonoBehaviour:
   UIRef: {fileID: 0}
   audioSource: {fileID: 0}
   hitEffect: {fileID: 80723645913549575, guid: a031300daf1b74b41abe756fc8dfcb0d, type: 3}
-  fireLocationTransform: {fileID: 0}
+  fireLocationTransform: {fileID: 6240103284517221421}
   range: 1000
   fireRate: 10
   cooldownRate: 1

@@ -23,7 +23,7 @@ public class Wave : MonoBehaviour
 
 
 
-     int currentWaveEnemies = 0;
+    static int currentWaveEnemies = 0;
 
     public void SpawnWaveDelay(Transform parent)
     {
