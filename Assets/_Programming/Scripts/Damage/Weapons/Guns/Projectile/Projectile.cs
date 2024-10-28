@@ -31,7 +31,10 @@ public class Projectile : MonoBehaviour
     {
         if(other.gameObject.TryGetComponent(out Entity entity))
         {
-            GameObject hitEffect = Instantiate(gun.hitEffect, transform.position, transform.rotation);
+            if(gun.hitEffect)
+            {
+                GameObject hitEffect = Instantiate(gun.hitEffect, transform.position, transform.rotation);
+            }
             entity.health.TakeDamage(gun.damage);
         }
     }
