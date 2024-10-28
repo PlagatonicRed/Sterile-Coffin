@@ -55,13 +55,19 @@ public class Encounter : MonoBehaviour
         }
     }
 
+    private void Update()
+    {
+    }
+
     public void StartEncounter()
     {
+    
         if(encounterSysRef.currentEncounter != null)
         {
-            Debug.LogWarning("Ecounter overlap");
             return;
         }
+
+        waves[currentWave].SpawnWave(EnemyHolder);
 
         PlayMusic("Encounter_1");
         currentWave = 0;
@@ -79,7 +85,6 @@ public class Encounter : MonoBehaviour
         ActivateBarriers();
 
         currentEncounterEnemies = temp;
-        waves[currentWave].SpawnWave(EnemyHolder);
     }
 
 

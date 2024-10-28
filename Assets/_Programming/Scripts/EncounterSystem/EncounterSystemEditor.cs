@@ -1,3 +1,4 @@
+#if UNITY_EDITOR
 using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEditor;
@@ -103,3 +104,4 @@ public class EncounterSystemEditor : Editor
         Debug.Log(encounterSystem.children.Count);
     }
 }
+#endif

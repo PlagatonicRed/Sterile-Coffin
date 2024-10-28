@@ -1,7 +1,5 @@
-using System.Collections;
-using System.Collections.Generic;
+using System;
 using UnityEngine;
-
 public class Wave : MonoBehaviour
 {
     [System.Serializable]
@@ -18,16 +16,16 @@ public class Wave : MonoBehaviour
     public EnemySpawn[] spawns;
 
     [SerializeField]
-    private float initialSpawnDelay = 1;
+    private float initialSpawnDelay = 0;
 
     [HideInInspector]
     public Encounter encounterRef;
 
 
 
-    static int currentWaveEnemies = 0;
+     int currentWaveEnemies = 0;
 
-    public void SpawnWave(Transform parent)
+    public void SpawnWaveDelay(Transform parent)
     {
         currentWaveEnemies = 0;
         foreach (EnemySpawn spawner in spawns)
@@ -39,6 +37,28 @@ public class Wave : MonoBehaviour
                 currentWaveEnemies++;
             }
         }
+    }
+
+    private void Update()
+    {
+    }
+
+    public void SpawnWave(Transform parent)
+    {
+        InvokeLambda(() =>
+        {
+            SpawnWaveDelay(parent);
+        }, initialSpawnDelay);
+    }
+    private void InvokeLambda(Action action, float delay)
+    {
+        StartCoroutine(InvokeWithLambdaCoroutine(action, delay));
+    }
+
+    private System.Collections.IEnumerator InvokeWithLambdaCoroutine(Action action, float delay)
+    {
+        yield return new WaitForSeconds(delay);
+        action();
     }
 
     public void EnemyKilled()

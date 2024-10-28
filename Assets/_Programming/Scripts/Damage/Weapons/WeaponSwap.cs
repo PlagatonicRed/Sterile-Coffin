@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.Profiling;
 using UnityEngine;
 
 public class WeaponSwap : MonoBehaviour
@@ -11,8 +12,19 @@ public class WeaponSwap : MonoBehaviour
     public Weapon equippedWeapon;
     private int equippedWeaponIndex;
 
+    public WeaponSwap instance;
     private void Awake()
     {
+        if(instance == null)
+        {
+            instance = this;
+
+            DontDestroyOnLoad(gameObject);
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
         if(weapons.Count == 0)
         {
             GameObject gameObject = new GameObject();

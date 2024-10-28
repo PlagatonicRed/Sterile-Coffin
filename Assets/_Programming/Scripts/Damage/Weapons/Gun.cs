@@ -1,6 +1,4 @@
-using System.Collections;
-using System.Collections.Generic;
-using UnityEditor.EditorTools;
+
 using UnityEngine;
 /*
 * This class the base behavior for gun weapons
