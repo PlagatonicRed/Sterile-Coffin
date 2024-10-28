@@ -77,19 +77,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d6973042e0370d743b5aa0d52cf1ca50, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  damage: 0
-  UISprite: {fileID: 0}
+  damage: 1
+  UISprite: {fileID: 21300000, guid: 18723e08daf389049885c984741e7129, type: 3}
   UIRef: {fileID: 0}
   audioSource: {fileID: 0}
-  hitEffect: {fileID: 0}
-  fireLocationTransform: {fileID: 6240103284517221421}
+  hitEffect: {fileID: 80723645913549575, guid: a031300daf1b74b41abe756fc8dfcb0d, type: 3}
+  fireLocationTransform: {fileID: 0}
   range: 1000
   fireRate: 10
   cooldownRate: 1
   cooldownCooldownRate: 1
-  heatupRate: 0.15
-  projectilePrefab: {fileID: 0}
-  projectileSpeed: 0
+  heatupRate: 0.118
+  projectilePrefab: {fileID: 6325117337250987365, guid: c5abdbbfedebdd84faeb447e14364efc, type: 3}
+  projectileSpeed: 100
 --- !u!1001 &534239727412304736
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -18611,7 +18611,7 @@ MonoBehaviour:
     rotation: {x: 0, y: 0, z: 0, w: 1}
     scale: {x: 1, y: 1, z: 1}
     enemyPrefab: {fileID: 1479855798469314772, guid: 73b6069b850648d4e817b5224d475289, type: 3}
-  initialSpawnDelay: 1
+  initialSpawnDelay: 0
   encounterRef: {fileID: 1377191108}
 --- !u!43 &304930303
 Mesh:
@@ -18977,31 +18977,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6666938589854003656, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 200.3814
+      value: 201.04616
       objectReference: {fileID: 0}
     - target: {fileID: 6666938589854003656, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 10.193201
+      value: 15.685843
       objectReference: {fileID: 0}
     - target: {fileID: 6666938589854003656, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 447.01923
+      value: 469.9108
       objectReference: {fileID: 0}
     - target: {fileID: 6666938589854003656, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.08948525
+      value: 0.041895177
       objectReference: {fileID: 0}
     - target: {fileID: 6666938589854003656, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.008242234
+      value: 0.0025812038
       objectReference: {fileID: 0}
     - target: {fileID: 6666938589854003656, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.99175954
+      value: 0.9972107
       objectReference: {fileID: 0}
     - target: {fileID: 6666938589854003656, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.091309756
+      value: -0.061716758
       objectReference: {fileID: 0}
     - target: {fileID: 6666938589854003656, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -19317,7 +19317,7 @@ MonoBehaviour:
     rotation: {x: -0, y: -0.47575516, z: -0, w: 0.87957776}
     scale: {x: 1, y: 1, z: 1}
     enemyPrefab: {fileID: 1479855798469314772, guid: 73b6069b850648d4e817b5224d475289, type: 3}
-  initialSpawnDelay: 1
+  initialSpawnDelay: 0
   encounterRef: {fileID: 715041803}
 --- !u!43 &341061016
 Mesh:
@@ -22973,7 +22973,7 @@ MonoBehaviour:
     rotation: {x: 0, y: 0, z: 0, w: 1}
     scale: {x: 1, y: 1, z: 1}
     enemyPrefab: {fileID: 1479855798469314772, guid: 94adbac1ef8cb104285ee35566676152, type: 3}
-  initialSpawnDelay: 1
+  initialSpawnDelay: 0
   encounterRef: {fileID: 39553669}
 --- !u!1 &410684465
 GameObject:
@@ -32766,7 +32766,7 @@ MonoBehaviour:
     rotation: {x: 0, y: 0, z: 0, w: 1}
     scale: {x: 1, y: 1, z: 1}
     enemyPrefab: {fileID: 1479855798469314772, guid: 94adbac1ef8cb104285ee35566676152, type: 3}
-  initialSpawnDelay: 1
+  initialSpawnDelay: 0
   encounterRef: {fileID: 1377191108}
 --- !u!43 &673038719
 Mesh:
@@ -79821,7 +79821,7 @@ MonoBehaviour:
     rotation: {x: -0, y: -0.32507807, z: -0, w: 0.9456872}
     scale: {x: 1, y: 1, z: 1}
     enemyPrefab: {fileID: 1479855798469314772, guid: 94adbac1ef8cb104285ee35566676152, type: 3}
-  initialSpawnDelay: 1
+  initialSpawnDelay: 0
   encounterRef: {fileID: 39553669}
 --- !u!1 &695302421
 GameObject:
@@ -82564,7 +82564,7 @@ MonoBehaviour:
     rotation: {x: 0, y: 0, z: 0, w: 1}
     scale: {x: 1, y: 1, z: 1}
     enemyPrefab: {fileID: 1479855798469314772, guid: 73b6069b850648d4e817b5224d475289, type: 3}
-  initialSpawnDelay: 1
+  initialSpawnDelay: 0
   encounterRef: {fileID: 1377191108}
 --- !u!1 &759265143
 GameObject:
@@ -118944,7 +118944,7 @@ MonoBehaviour:
     rotation: {x: 0, y: 0, z: 0, w: 1}
     scale: {x: 1, y: 1, z: 1}
     enemyPrefab: {fileID: 1479855798469314772, guid: 94adbac1ef8cb104285ee35566676152, type: 3}
-  initialSpawnDelay: 1
+  initialSpawnDelay: 0
   encounterRef: {fileID: 39553669}
 --- !u!1 &1108707793
 GameObject:
@@ -119027,7 +119027,7 @@ MonoBehaviour:
     rotation: {x: 0, y: 0, z: 0, w: 1}
     scale: {x: 1, y: 1, z: 1}
     enemyPrefab: {fileID: 1479855798469314772, guid: 73b6069b850648d4e817b5224d475289, type: 3}
-  initialSpawnDelay: 1
+  initialSpawnDelay: 0
   encounterRef: {fileID: 715041803}
 --- !u!1 &1109332979
 GameObject:
@@ -129692,7 +129692,7 @@ MonoBehaviour:
     rotation: {x: -0, y: -0.47575516, z: -0, w: 0.87957776}
     scale: {x: 1, y: 1, z: 1}
     enemyPrefab: {fileID: 1479855798469314772, guid: 73b6069b850648d4e817b5224d475289, type: 3}
-  initialSpawnDelay: 1
+  initialSpawnDelay: 0
   encounterRef: {fileID: 715041803}
 --- !u!43 &1218646468
 Mesh:
@@ -129944,7 +129944,7 @@ MonoBehaviour:
     rotation: {x: 0, y: 0, z: 0, w: 1}
     scale: {x: 1, y: 1, z: 1}
     enemyPrefab: {fileID: 1479855798469314772, guid: 94adbac1ef8cb104285ee35566676152, type: 3}
-  initialSpawnDelay: 1
+  initialSpawnDelay: 0
   encounterRef: {fileID: 495548029}
 --- !u!1 &1225946287
 GameObject:
@@ -132722,7 +132722,7 @@ MonoBehaviour:
     rotation: {x: 0, y: 0, z: 0, w: 1}
     scale: {x: 1, y: 1, z: 1}
     enemyPrefab: {fileID: 1479855798469314772, guid: 94adbac1ef8cb104285ee35566676152, type: 3}
-  initialSpawnDelay: 1
+  initialSpawnDelay: 0
   encounterRef: {fileID: 984869856}
 --- !u!1 &1307998455
 GameObject:
@@ -225339,7 +225339,7 @@ MonoBehaviour:
     rotation: {x: 0, y: 0, z: 0, w: 1}
     scale: {x: 1, y: 1, z: 1}
     enemyPrefab: {fileID: 1479855798469314772, guid: 94adbac1ef8cb104285ee35566676152, type: 3}
-  initialSpawnDelay: 1
+  initialSpawnDelay: 0
   encounterRef: {fileID: 1480873112}
 --- !u!43 &1855346912
 Mesh:
@@ -243397,7 +243397,7 @@ MonoBehaviour:
     rotation: {x: 0, y: 0, z: 0, w: 1}
     scale: {x: 1, y: 1, z: 1}
     enemyPrefab: {fileID: 1479855798469314772, guid: 94adbac1ef8cb104285ee35566676152, type: 3}
-  initialSpawnDelay: 1
+  initialSpawnDelay: 0
   encounterRef: {fileID: 1533093970}
 --- !u!1 &2147188772
 GameObject:
