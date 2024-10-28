@@ -16,7 +16,7 @@ public class Wave : MonoBehaviour
     public EnemySpawn[] spawns;
 
     [SerializeField]
-    private float initialSpawnDelay = 1;
+    private float initialSpawnDelay = 0;
 
     [HideInInspector]
     public Encounter encounterRef;
