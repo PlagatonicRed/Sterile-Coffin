@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using UnityEditor.EditorTools;
 using UnityEngine;
 /*
 * This class the base behavior for gun weapons
@@ -17,7 +18,36 @@ public abstract class Gun : Weapon
     [SerializeField]
     protected float fireRate;
 
-    protected abstract void Fire();
+    [SerializeField, Tooltip("Time in seconds it takes for this gun to cool down from max")]
+    protected float cooldownRate;
+
+    [SerializeField, Tooltip("How long before gun starts cooling down")]
+    protected float cooldownCooldownRate;
+
+    [SerializeField, Range(0f, 1f), Tooltip("The percentage of heat buildup per shot represented as a normalized value from 0 to 1 (example: 0.5 would mean that 2 shots will fully oveerheat the gun)")]
+    protected float heatupRate;
+
+    protected float currentHeat = 0;
+
+    protected float fireRateTimer = 1;
+
+    protected float cooldownTimer = 1;
+
+    private void Update()
+    {
+        if(cooldownTimer > 0)
+        {
+            cooldownTimer -= Time.deltaTime;
+        }
+        if(fireRateTimer > 0)
+        {
+            fireRateTimer -= Time.deltaTime;
+        }
+        HandleHeatBuildup();
+
+    }
+
+    protected abstract bool Fire();
     
     protected Vector3 GetFireDirection()
     {
@@ -35,11 +65,18 @@ public abstract class Gun : Weapon
 
     public override void Use()
     {
-        Fire();
-        if(AudioManager.instance)
+        if(Fire())
         {
-            AudioManager.instance.PlaySound(audioSource, "Gunshot_1");
+            cooldownTimer = cooldownCooldownRate;
+            IncreaseHeat();
+            fireRateTimer = currentHeat/fireRate;
+            if(AudioManager.instance)
+            {
+                AudioManager.instance.PlaySound(audioSource, "Gunshot_1");
+            }
         }
+
+
     }
 
     public override void StopUse()
@@ -47,5 +84,21 @@ public abstract class Gun : Weapon
 
     }
 
+    private void HandleHeatBuildup()
+    {
+        if(currentHeat > 0 && cooldownTimer <= 0)
+        {
+            currentHeat -= Time.deltaTime*cooldownRate;
+        }
+        else if (currentHeat < 0)
+        {
+            currentHeat = 0;
+        }
+    }
+
+    protected void IncreaseHeat()
+    {
+        currentHeat += heatupRate;
+    }
 
 }

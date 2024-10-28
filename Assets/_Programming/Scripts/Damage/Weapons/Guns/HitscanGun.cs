@@ -9,7 +9,7 @@ using UnityEngine;
 public class HitscanGun : Gun
 {
 
-    protected override void Fire()
+    protected override bool Fire()
     {
         Vector3 direction = GetFireDirection();
 
@@ -23,6 +23,6 @@ public class HitscanGun : Gun
             }
         }
 
-        //TODO Handle on hit after health and damage is fully implemented
+        return true;        
     }
 }

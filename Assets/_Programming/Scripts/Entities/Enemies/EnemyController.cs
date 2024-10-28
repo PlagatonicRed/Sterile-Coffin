@@ -47,6 +47,10 @@ public class EnemyController : MonoBehaviour
             Attacks = GetComponents<EnemyAttack>();
 
         }        
+        foreach(EnemyAttack attack in Attacks)
+        {
+            attack.range = attackRange;
+        }
         if(movement == null)
         {
             if(!TryGetComponent(out movement))
