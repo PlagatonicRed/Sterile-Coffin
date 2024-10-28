@@ -46,7 +46,7 @@ public class EnemyMelee : EnemyAttack
         // Damage entities hit by the box cast
         foreach (RaycastHit hit in hits)
         {
-            if (hit.collider != null)
+            if (hit.collider != null && hit.collider.CompareTag("Player"))
             {
                 Entity entity = hit.collider.GetComponent<Entity>();
                 if (entity != null)

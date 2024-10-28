@@ -15,7 +15,7 @@ public class Enemy : Entity
     [SerializeField]
     public override void OnDeath()
     {
-        FindObjectOfType<EncounterSystem>().currentEncounter.EnemyKilled();
+        EncounterSystem.instance.currentEncounter.EnemyKilled();
         Destroy(gameObject);
 
     }

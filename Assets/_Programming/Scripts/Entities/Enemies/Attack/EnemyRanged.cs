@@ -43,7 +43,6 @@ public class EnemyRanged : EnemyAttack
 
     private Vector3 GetFireDirection()
     {
-
         return Camera.main.transform.position+player.GetMoveDirection()-fireTransform.position;
     }
 }

@@ -77,10 +77,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d6973042e0370d743b5aa0d52cf1ca50, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  damage: 0
+  UISprite: {fileID: 0}
+  UIRef: {fileID: 0}
+  audioSource: {fileID: 0}
+  hitEffect: {fileID: 0}
   fireLocationTransform: {fileID: 6240103284517221421}
   range: 1000
   fireRate: 10
+  cooldownRate: 1
+  cooldownCooldownRate: 1
+  heatupRate: 0.15
   projectilePrefab: {fileID: 0}
+  projectileSpeed: 0
 --- !u!1001 &534239727412304736
 PrefabInstance:
   m_ObjectHideFlags: 0

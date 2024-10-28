@@ -22,7 +22,10 @@ public class EnemyController : MonoBehaviour
     private int passiveness = 1;
 
     [SerializeField, Range(0, 5)]
-    private float updateTime = 1; 
+    private float updateTime = 1;
+
+    [SerializeField]
+    private Animator animator;
 
     [SerializeField]
     private float attackCooldown = 1;
@@ -89,6 +92,7 @@ public class EnemyController : MonoBehaviour
         switch(currentState)
         {
             case State.Chasing:
+                animator.SetBool("Run", true);
                 if(Vector3.Distance(transform.position, player.position) <= attackRange)
                 {
                     SwitchState(State.Attacking);
@@ -125,6 +129,7 @@ public class EnemyController : MonoBehaviour
 
     private void DoAttack(int index)
     {
+        animator.SetBool("Attack", true);
         Attacks[index].Attack();
         SwitchState(State.Attacking);
 

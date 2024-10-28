@@ -1,3 +1,4 @@
+#if UNITY_EDITOR
 using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
@@ -17,13 +18,17 @@ public class EncounterEditor : Editor
             RemoveWave();
         }
     }
-
+    
+    [SerializeField]
+    private float waves;
     GameObject CreateChild(Transform parent)
     {
         Encounter encounter = (Encounter)target;
 
         // Create a new GameObject
         GameObject childObject = new GameObject($"wave {encounter.GetTotalWaves()}");
+            
+        waves =encounter.GetTotalWaves();
 
         // Set the new GameObject as a child of the current GameObject
         childObject.transform.parent = parent;
@@ -41,6 +46,7 @@ public class EncounterEditor : Editor
     void AddWave()
     {
         Encounter encounter = (Encounter)target;
+        waves =encounter.GetTotalWaves();
 
         
         GameObject child = CreateChild(encounter.transform);
@@ -99,3 +105,4 @@ public class EncounterEditor : Editor
 
     }
 }
+#endif

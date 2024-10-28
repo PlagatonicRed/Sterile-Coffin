@@ -31,10 +31,6 @@ public class EncounterSystem : MonoBehaviour
 
     private void Update()
     {
-        if(Input.GetKeyDown(KeyCode.L))
-        {
-            encounters[0].StartEncounter();
-        }
     }
 
     [HideInInspector]
