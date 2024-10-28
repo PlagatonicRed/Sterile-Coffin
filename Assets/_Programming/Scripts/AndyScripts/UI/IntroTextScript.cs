@@ -21,7 +21,7 @@ public class IntroTextScript : MonoBehaviour
 
     private float timeWaiting = 0.0f;
 
-    private float timeToWait = 5.0f;
+    private float timeToWait = 3.0f;
 
     private List<GameObject> texts;
 
