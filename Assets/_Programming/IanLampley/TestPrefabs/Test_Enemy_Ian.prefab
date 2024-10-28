@@ -11,13 +11,13 @@ GameObject:
   - component: {fileID: 989400700672710018}
   - component: {fileID: 2325997137680474278}
   - component: {fileID: 7034198283457156389}
-  - component: {fileID: 8190875202225625882}
   - component: {fileID: 9100172289679078890}
   - component: {fileID: 4504933660934299530}
   - component: {fileID: 5234850662739776490}
   - component: {fileID: 2857287528032852143}
   - component: {fileID: 1289493974544199652}
   - component: {fileID: 2500591989530451614}
+  - component: {fileID: 37392018700895027}
   m_Layer: 0
   m_Name: Test_Enemy_Ian
   m_TagString: Enemy
@@ -93,29 +93,6 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!136 &8190875202225625882
-CapsuleCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1479855798469314772}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 1.5
-  m_Height: 2
-  m_Direction: 1
-  m_Center: {x: 0, y: 0, z: -0.15}
 --- !u!195 &9100172289679078890
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -203,6 +180,7 @@ MonoBehaviour:
   range: 10
   duration: 1
   attackDelay: 1
+  hitEffect: {fileID: 0}
   bodyLength: 1.5
   width: 3
   height: 2
@@ -233,6 +211,27 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!135 &37392018700895027
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1479855798469314772}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 1.94
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &4636541425038089918
 GameObject:
   m_ObjectHideFlags: 0
