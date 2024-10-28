@@ -42,7 +42,7 @@ public class UIView : MonoBehaviour
         {
             if (introText.activeInHierarchy)
             {
-                if (introText.GetComponent<IntroTextScript>().getStage() == 3 && Input.GetKeyDown(KeyCode.Space))
+                if (introText.GetComponent<IntroTextScript>().getStage() == 2 && Input.GetKeyDown(KeyCode.Space))
                 {
                     introText.SetActive(false);
                 }
@@ -92,6 +92,7 @@ public class UIView : MonoBehaviour
 
                 mainMenu.SetActive(false);
                 inMenu = false;
+                Cursor.lockState = CursorLockMode.Locked;
             }
         }
         else

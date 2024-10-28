@@ -10,7 +10,7 @@ public class QuitScript : MonoBehaviour
     {
         Debug.Log("Quit Pressed");
         Application.Quit();
-        //UnityEditor.EditorApplication.isPlaying = false;
+        UnityEditor.EditorApplication.isPlaying = false;
     }
 
     // Start is called before the first frame update
