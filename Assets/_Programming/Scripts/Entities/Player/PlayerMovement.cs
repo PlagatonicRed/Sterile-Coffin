@@ -237,14 +237,20 @@ public class PlayerMovement : MonoBehaviour
     {
         if(moveVector != Vector3.zero)
         {
-            return moveVector.normalized;
+            return moveVector;
         }
         if(velocity != Vector3.zero)
         {
-            return velocity.normalized;
+            if(IsGrounded())
+            {
+                return new Vector3 (velocity.x,0, velocity.z);
+            }
+            return velocity;
         }
         return Vector3.forward;
     }
+
+    public Vector3 GetVelocity() {return velocity;}
 
     public bool IsGrounded()
     {
