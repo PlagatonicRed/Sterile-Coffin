@@ -11,6 +11,9 @@ public class UIView : MonoBehaviour
     [Tooltip("In game UI")]
     public GameObject inGameUI;
 
+    [Tooltip("Intro text UI")]
+    public GameObject introText;
+
     [Tooltip("Back button")]
     public Button backButton;
 
@@ -20,18 +23,32 @@ public class UIView : MonoBehaviour
 
     public GameObject pausePage;
 
+    private float timeWaited = 0f;
+
 
     // Start is called before the first frame update
     void Start()
     {
+        introText.SetActive(true);
         mainMenu.SetActive(false);
-        inGameUI.SetActive(true);
+        inGameUI.SetActive(false);
         Cursor.lockState = CursorLockMode.Locked;
     }
 
     // Update is called once per frame
     void Update()
     {
+        if (introText)
+        {
+            if (introText.activeInHierarchy)
+            {
+                if (introText.GetComponent<IntroTextScript>().getStage() == 3 && Input.GetKeyDown(KeyCode.Space))
+                {
+                    introText.SetActive(false);
+                }
+            }
+        }
+
         if (Input.GetKeyDown(KeyCode.P))
         {
             if (!inMenu)
@@ -66,6 +83,20 @@ public class UIView : MonoBehaviour
     {
         Time.timeScale = 1;
 
-        setDefault();
+        if (introText)
+        {
+            if (introText.activeInHierarchy)
+            {
+                settingsPage.SetActive(false);
+                pausePage.SetActive(true);
+
+                mainMenu.SetActive(false);
+                inMenu = false;
+            }
+        }
+        else
+        {
+            setDefault();
+        }
     }
 }

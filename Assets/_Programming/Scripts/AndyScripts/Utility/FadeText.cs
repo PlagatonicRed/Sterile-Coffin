@@ -13,6 +13,16 @@ public class FadeText : MonoBehaviour
 
     private bool fade = false;
 
+    public void setFade()
+    {
+        fade = true;
+    }
+
+    public bool getFade()
+    {
+        return fade;
+    }
+
     private void Start()
     {
         if(!prompt)
@@ -26,7 +36,7 @@ public class FadeText : MonoBehaviour
     }
     void Update()
     {
-        if(Input.GetKeyDown(KeyCode.F))
+        if(Input.GetKeyDown(KeyCode.Space))
         {
             fade = true;
         }
