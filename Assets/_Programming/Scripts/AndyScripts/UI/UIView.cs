@@ -45,6 +45,7 @@ public class UIView : MonoBehaviour
                 if (introText.GetComponent<IntroTextScript>().getStage() == 2 && Input.GetKeyDown(KeyCode.Space))
                 {
                     introText.SetActive(false);
+                    setDefault();
                 }
             }
         }
