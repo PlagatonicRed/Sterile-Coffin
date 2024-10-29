@@ -237,6 +237,7 @@ GameObject:
   - component: {fileID: 1889740886200459440}
   - component: {fileID: 5452281027361249414}
   - component: {fileID: 3237551970596803276}
+  - component: {fileID: 589900802000554601}
   m_Layer: 7
   m_Name: Player Body
   m_TagString: Player
@@ -497,7 +498,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   weapons:
-  - {fileID: 0}
   - {fileID: 7194969453882200688}
   equippedWeapon: {fileID: 7194969453882200688}
 --- !u!114 &1889740886200459440
@@ -512,7 +512,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 72a18327d9fec834f9438075527acdcd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  health: {fileID: 3237551970596803276}
+  health: {fileID: 589900802000554601}
 --- !u!114 &5452281027361249414
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -531,6 +531,23 @@ MonoBehaviour:
   healthBar: {fileID: 0}
   entityRef: {fileID: 0}
 --- !u!114 &3237551970596803276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3989361537295469976}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f876494473e6dad4594d259d0f77f4ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxHealth: 10
+  regenRate: 2
+  regenWait: 3
+  healthBar: {fileID: 0}
+  entityRef: {fileID: 0}
+--- !u!114 &589900802000554601
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

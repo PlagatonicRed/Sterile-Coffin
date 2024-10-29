@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 [System.Serializable]
 public class PlayerData
@@ -10,7 +11,7 @@ public class PlayerData
 
     public int enemiesKilled;
 
-
+    public string levelName;
 
     public PlayerData()
     {
@@ -29,6 +30,8 @@ public class PlayerData
         respawnRotation[1] = checkpoint.spawnPoint.rotation.y;
         respawnRotation[2] = checkpoint.spawnPoint.rotation.z;
         respawnRotation[3] = checkpoint.spawnPoint.rotation.w;
+
+        levelName = SceneManager.GetActiveScene().name;
         
     }
 }

@@ -37,6 +37,11 @@ public class UIView : MonoBehaviour
         {
             inGameUI.SetActive(true);
         }
+        if(LoadContinueSave.instance.loadSave)
+        {
+            inGameUI.SetActive(true);
+
+        }
         mainMenu.SetActive(false);
         Cursor.lockState = CursorLockMode.Locked;
     }

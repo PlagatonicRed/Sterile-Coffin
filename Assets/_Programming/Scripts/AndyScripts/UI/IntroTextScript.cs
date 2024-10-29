@@ -39,6 +39,14 @@ public class IntroTextScript : MonoBehaviour
         continuePrompt.SetActive(false);
     }
 
+    void Awake()
+    {
+        if (LoadContinueSave.instance.loadSave)
+        {
+            Destroy(gameObject);
+        }
+    }
+
     // Update is called once per frame
     void Update()
     {

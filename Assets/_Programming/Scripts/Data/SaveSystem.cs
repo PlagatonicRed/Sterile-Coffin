@@ -37,6 +37,7 @@ public static class SaveSystem
         }
     }
 
+
     public static bool SaveExists()
     {
         string path = Application.persistentDataPath + "/player.ebic";
