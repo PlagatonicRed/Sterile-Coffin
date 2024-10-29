@@ -31,6 +31,11 @@ public abstract class Gun : Weapon
 
     protected float cooldownTimer = 1;
 
+    public float getHeat()
+    {
+        return currentHeat;
+    }
+
     private void Update()
     {
         if(cooldownTimer > 0)

@@ -7,6 +7,8 @@ public class HealthBar : MonoBehaviour
 {
     public GameObject healthBar;
 
+    public GameObject player;
+
     private Slider slider;
 
     public void setMaxHealth(float maxHealth)

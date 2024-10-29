@@ -23,8 +23,6 @@ public class UIView : MonoBehaviour
 
     public GameObject pausePage;
 
-    private float timeWaited = 0f;
-
 
     // Start is called before the first frame update
     void Start()
@@ -94,6 +92,10 @@ public class UIView : MonoBehaviour
                 mainMenu.SetActive(false);
                 inMenu = false;
                 Cursor.lockState = CursorLockMode.Locked;
+            }
+            else
+            {
+                setDefault();
             }
         }
         else
