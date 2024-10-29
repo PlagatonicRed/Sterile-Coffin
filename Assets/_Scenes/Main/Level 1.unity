@@ -5000,6 +5000,7 @@ GameObject:
   m_Component:
   - component: {fileID: 73002923}
   - component: {fileID: 73002924}
+  - component: {fileID: 73002925}
   m_Layer: 5
   m_Name: Dash Bar
   m_TagString: Untagged
@@ -5027,7 +5028,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 375, y: 390}
+  m_AnchoredPosition: {x: 375, y: 483}
   m_SizeDelta: {x: 48.682, y: 435.41}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &73002924
@@ -5081,6 +5082,20 @@ MonoBehaviour:
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &73002925
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 73002922}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 780d01e1b328e3c4d82b6c38551afb1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  dashBar: {fileID: 73002922}
+  player: {fileID: 1435287702}
 --- !u!1 &85802012
 GameObject:
   m_ObjectHideFlags: 0

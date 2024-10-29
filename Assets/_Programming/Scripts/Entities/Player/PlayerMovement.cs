@@ -82,6 +82,10 @@ public class PlayerMovement : MonoBehaviour
         HandleFootsteps();
     }
 
+    public float getDashCooldown()
+    {
+        return dashCooldownTimer;
+    }
 
 #region Movement
 
