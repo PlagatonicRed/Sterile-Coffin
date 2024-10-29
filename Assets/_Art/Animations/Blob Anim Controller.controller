@@ -114,7 +114,7 @@ AnimatorController:
   m_Name: Blob Anim Controller
   serializedVersion: 5
   m_AnimatorParameters:
-  - m_Name: Walk
+  - m_Name: Run
     m_Type: 9
     m_DefaultFloat: 0
     m_DefaultInt: 0

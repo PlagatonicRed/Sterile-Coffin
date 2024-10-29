@@ -71,6 +71,7 @@ public class PlayerMovement : MonoBehaviour
         if(!audioSource)
         {
             audioSource = gameObject.AddComponent<AudioSource>();
+            audioSource.playOnAwake = false;
         }
     }
 
@@ -132,6 +133,7 @@ public class PlayerMovement : MonoBehaviour
 
         if(dashCooldownTimer <= 0)
         {
+            PlayAudio("Dash");
             Vector3 dashVector = new Vector3(x, 0, z);
 
             dashVector = GetMoveDirection();
@@ -299,6 +301,11 @@ public class PlayerMovement : MonoBehaviour
 
     private void PlayAudio(string sound)
     {
+        if(!audioSource.enabled)
+        {
+            audioSource.enabled = true;
+        }
+        audioSource.pitch = 1;
         if(AudioManager.instance)
         {
             AudioManager.instance.PlaySound(audioSource, sound);
@@ -323,7 +330,7 @@ public class PlayerMovement : MonoBehaviour
             audioSource.pitch = x;
             PlayAudio("Footstep_1");
         }
-        else if(audioSource.enabled)
+        else if(audioSource.clip.name == "FootSteps1")
         {
             audioSource.enabled = false;
         }

@@ -60,6 +60,8 @@ MonoBehaviour:
     sound: {fileID: 8300000, guid: 525bc7f6147744965beb3f88d387ec63, type: 3}
   - soundName: Footstep_1
     sound: {fileID: 8300000, guid: a3198a929102749fcab17f867195087d, type: 3}
+  - soundName: Dash
+    sound: {fileID: 8300000, guid: 76df2cae6971e4a32beee23ce959f2c0, type: 3}
   musicSource: {fileID: 4864467454809447515}
   sfxSource: {fileID: 17516150996257802}
 --- !u!82 &4864467454809447515
