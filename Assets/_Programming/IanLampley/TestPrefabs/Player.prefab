@@ -183,8 +183,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fdc55aaf37fc5ab42b440088ef5cfd59, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  leanAngle: 94.1
-  leanSpeed: 41.1
+  leanAngle: 3
+  leanSpeed: 5
 --- !u!1 &3171509086429533425
 GameObject:
   m_ObjectHideFlags: 0

@@ -2968,23 +2968,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3989361537295469976, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
   m_PrefabInstance: {fileID: 326022206}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &47335764
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 47335741}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f876494473e6dad4594d259d0f77f4ff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  maxHealth: 10
-  regenRate: 2
-  regenWait: 3
-  healthBar: {fileID: 893747750}
-  entityRef: {fileID: 0}
 --- !u!1 &59857514
 GameObject:
   m_ObjectHideFlags: 0
@@ -18923,78 +18906,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1018987835653686580, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1018987835653686580, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1889740886200459440, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: health
+    - target: {fileID: 3237551970596803276, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: healthBar
       value: 
-      objectReference: {fileID: 47335764}
-    - target: {fileID: 3403958994468893547, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.788
-      objectReference: {fileID: 0}
-    - target: {fileID: 3403958994468893547, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.429
-      objectReference: {fileID: 0}
-    - target: {fileID: 3403958994468893547, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 1.07
-      objectReference: {fileID: 0}
-    - target: {fileID: 3508205613087215951, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_ActionEvents.Array.size
-      value: 7
-      objectReference: {fileID: 0}
-    - target: {fileID: 3508205613087215951, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_ActionEvents.Array.data[5].m_ActionId
-      value: 2de09ee7-6d1e-46bf-a2cd-3e7f8b8074dd
-      objectReference: {fileID: 0}
-    - target: {fileID: 3508205613087215951, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_ActionEvents.Array.data[6].m_ActionId
-      value: 84e26b16-50a9-4525-a08a-33bc3fa4152f
-      objectReference: {fileID: 0}
-    - target: {fileID: 3508205613087215951, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_ActionEvents.Array.data[5].m_ActionName
-      value: Ground/SwapWeapons[/Keyboard/1,/Keyboard/2,/Keyboard/3,/Keyboard/4]
-      objectReference: {fileID: 0}
-    - target: {fileID: 3508205613087215951, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_ActionEvents.Array.data[6].m_ActionName
-      value: Ground/CycleWeapons[/Keyboard/q,/Keyboard/e]
-      objectReference: {fileID: 0}
-    - target: {fileID: 4572955133118220292, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_ReceiveShadows
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6223380901371847753, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: dashTime
-      value: 0.075
-      objectReference: {fileID: 0}
-    - target: {fileID: 6223380901371847753, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: dashPower
-      value: 60
-      objectReference: {fileID: 0}
-    - target: {fileID: 6223380901371847753, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: jumpHeight
-      value: 15
-      objectReference: {fileID: 0}
-    - target: {fileID: 6223380901371847753, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: dashCooldown
-      value: 1.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 6223380901371847753, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: frictionConst
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 6223380901371847753, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: dragCoefficient
-      value: 0.3
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 893747750}
     - target: {fileID: 6666938589854003656, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1
@@ -19039,57 +18954,14 @@ PrefabInstance:
       propertyPath: UIRef
       value: 
       objectReference: {fileID: 1584300389}
-    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: UISprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 18723e08daf389049885c984741e7129, type: 3}
-    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: fireRate
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: hitEffect
-      value: 
-      objectReference: {fileID: 80723645913549575, guid: a031300daf1b74b41abe756fc8dfcb0d, type: 3}
-    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: heatupRate
-      value: 0.118
-      objectReference: {fileID: 0}
-    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: cooldownRate
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: cooldownCooldownRate
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 8465116409990736774, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
-    - target: {fileID: 9177945688508190204, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_ClearFlags
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9177945688508190204, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_BackGroundColor.b
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9177945688508190204, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_BackGroundColor.g
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9177945688508190204, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_BackGroundColor.r
-      value: 0
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3989361537295469976, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 47335764}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
 --- !u!43 &331084762
 Mesh:
