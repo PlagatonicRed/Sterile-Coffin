@@ -39,7 +39,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 5068788448092639353}
+  - {fileID: 3157193290577198411}
   - {fileID: 4620433678952228478}
   - {fileID: 4354288500803054482}
   m_Father: {fileID: 0}
@@ -255,7 +255,7 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!1 &4636541425038089918
+--- !u!1 &4560337865671670853
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -263,45 +263,45 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 5068788448092639353}
-  - component: {fileID: 7502669657649141598}
+  - component: {fileID: 3157193290577198411}
+  - component: {fileID: 1097437379758082445}
   m_Layer: 0
   m_Name: Point Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &5068788448092639353
+  m_IsActive: 0
+--- !u!4 &3157193290577198411
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4636541425038089918}
+  m_GameObject: {fileID: 4560337865671670853}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.57, z: 1.459}
+  m_LocalRotation: {x: 0.00000086426735, y: 0.37808862, z: -0.92576945, w: -0.0000008046627}
+  m_LocalPosition: {x: 0, y: 1.8049927, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 989400700672710018}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!108 &7502669657649141598
+  m_LocalEulerAnglesHint: {x: 135.569, y: 180, z: 0}
+--- !u!108 &1097437379758082445
 Light:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4636541425038089918}
+  m_GameObject: {fileID: 4560337865671670853}
   m_Enabled: 1
   serializedVersion: 10
-  m_Type: 2
+  m_Type: 0
   m_Shape: 0
-  m_Color: {r: 1, g: 0, b: 0.29890394, a: 1}
-  m_Intensity: 1.5
-  m_Range: 2
-  m_SpotAngle: 30
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 0.75
+  m_Range: 9.63
+  m_SpotAngle: 74.5
   m_InnerSpotAngle: 21.80208
   m_CookieSize: 10
   m_Shadows:
@@ -475,10 +475,22 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: -6857662200620839672, guid: efa0280030c32364796f252e962b4b89, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: d7c8fc990610ba045ad974d15c55c5fc, type: 2}
+    - target: {fileID: -2305536625388957257, guid: efa0280030c32364796f252e962b4b89, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: d7c8fc990610ba045ad974d15c55c5fc, type: 2}
     - target: {fileID: 919132149155446097, guid: efa0280030c32364796f252e962b4b89, type: 3}
       propertyPath: m_Name
       value: Spider
       objectReference: {fileID: 0}
+    - target: {fileID: 8676271989542397717, guid: efa0280030c32364796f252e962b4b89, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: d7c8fc990610ba045ad974d15c55c5fc, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
