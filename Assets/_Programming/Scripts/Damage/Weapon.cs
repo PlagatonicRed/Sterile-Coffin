@@ -16,10 +16,7 @@ public abstract class Weapon : MonoBehaviour
     public float damage = 0;
 
     [SerializeField]
-    public Sprite UISprite;
-
-    [SerializeField]
-    private Image UIRef;
+    private Sprite UISprite;
 
     [SerializeField]
     protected AudioSource audioSource;
@@ -39,8 +36,6 @@ public abstract class Weapon : MonoBehaviour
     {
         //! Temp logic for equipping weapon
         gameObject.SetActive(true);
-        UIRef.sprite = UISprite;
-
         gameObject.SetActive(false);
         //Logic for equip goes here
     }
@@ -55,6 +50,11 @@ public abstract class Weapon : MonoBehaviour
     abstract public void Use();
 
     abstract public void StopUse();
+
+    public Sprite GetUISprite()
+    {
+        return UISprite;
+    }
 
 
 }

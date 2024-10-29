@@ -5,23 +5,13 @@ using UnityEngine.UI;
 
 public class WeaponSwapUI : MonoBehaviour
 {
-    public GameObject player;
 
-    private Weapon equippedWeapon;
-
-    [Header("Images for each gun")]
-
-    public Sprite blackHolePic;
-
-    public Sprite hitScanPic;
-
-    public Sprite projectilePic;
-
-    public Sprite arcGunPic;
-
+    [SerializeField]
+    private Image image;
     // Start is called before the first frame update
     void Start()
     {
+        image = GetComponent<Image>();
         setCurrentWeapon();
     }
 
@@ -33,33 +23,9 @@ public class WeaponSwapUI : MonoBehaviour
 
     void setCurrentWeapon()
     {
-        if (player)
+        if (WeaponSwap.instance.equippedWeapon)
         {
-            equippedWeapon = player.GetComponent<WeaponSwap>().equippedWeapon;
-
-            if (equippedWeapon == player.GetComponent<WeaponSwap>().weapons[0])
-            {
-                GetComponent<Image>().sprite = hitScanPic;
-            }
-            else if (equippedWeapon == player.GetComponent<WeaponSwap>().weapons[1])
-            {
-                GetComponent<Image>().sprite = projectilePic;
-            }
-            else if (equippedWeapon == player.GetComponent<WeaponSwap>().weapons[2])
-            {
-                GetComponent<Image>().sprite = blackHolePic;
-            }
-            else
-            {
-                if (arcGunPic)
-                {
-                    GetComponent<Image>().sprite = arcGunPic;
-                }
-                else
-                {
-                    GetComponent<Image>().sprite = hitScanPic;
-                }
-            }
+            image.sprite = WeaponSwap.instance.equippedWeapon.GetUISprite();
         }
     }
 }
