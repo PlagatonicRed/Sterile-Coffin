@@ -20,7 +20,6 @@ public class WeaponSwap : MonoBehaviour
         {
             instance = this;
 
-            DontDestroyOnLoad(gameObject);
         }
         else
         {

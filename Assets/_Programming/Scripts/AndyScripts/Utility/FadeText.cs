@@ -31,8 +31,8 @@ public class FadeText : MonoBehaviour
         }
         else 
         {
-            Debug.LogError("FadeText cannot find TextMeshPro object", this);
-            
+            Debug.LogWarning("FadeText cannot find TextMeshPro object", this);
+            Destroy(this);
         }
     }
     void Update()

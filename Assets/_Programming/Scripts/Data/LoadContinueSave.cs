@@ -17,7 +17,7 @@ public class LoadContinueSave : MonoBehaviour
         }
         else
         {
-            Destroy(this);
+            Destroy(gameObject);
         }
     }
 
@@ -33,10 +33,16 @@ public class LoadContinueSave : MonoBehaviour
     }
 
     // called third
-    static void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    public void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
         GameManager.LoadPlayer(FindObjectOfType<Player>());
         SceneManager.sceneLoaded -= OnSceneLoaded;
+        loadSave = false;
+    }
+
+    public void OnSceneDeloaded(Scene scene, LoadSceneMode mode)
+    {
+        loadSave = false;
     }
 
     public void Test()

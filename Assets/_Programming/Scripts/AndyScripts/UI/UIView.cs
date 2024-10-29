@@ -37,7 +37,7 @@ public class UIView : MonoBehaviour
         {
             inGameUI.SetActive(true);
         }
-        if(LoadContinueSave.instance.loadSave)
+        if(LoadContinueSave.instance && LoadContinueSave.instance.loadSave)
         {
             inGameUI.SetActive(true);
 

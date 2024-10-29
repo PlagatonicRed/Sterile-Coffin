@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -41,7 +42,7 @@ public class IntroTextScript : MonoBehaviour
 
     void Awake()
     {
-        if (LoadContinueSave.instance.loadSave)
+        if (LoadContinueSave.instance && LoadContinueSave.instance.loadSave)
         {
             Destroy(gameObject);
         }
