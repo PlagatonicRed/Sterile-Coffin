@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 5234850662739776490}
   - component: {fileID: 2857287528032852143}
   - component: {fileID: 9074464657011644821}
+  - component: {fileID: 1131566092789918937}
   - component: {fileID: 3313469984717011101}
   - component: {fileID: 2007203504114681016}
   - component: {fileID: 7884192274281513605}
@@ -166,7 +167,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 24432045fd1210e4d9f1320e41c1a885, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  health: {fileID: 0}
+  health: {fileID: 1131566092789918937}
   moveSpeed: 0
 --- !u!114 &9074464657011644821
 MonoBehaviour:
@@ -188,6 +189,23 @@ MonoBehaviour:
   enemyProjectilePrefab: {fileID: 6874021040136510376, guid: 1546127a97d3e504daaaf6d7b52f59b1, type: 3}
   fireTransform: {fileID: 2655659039937568206}
   projectileSpeed: 26.11
+--- !u!114 &1131566092789918937
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1479855798469314772}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f876494473e6dad4594d259d0f77f4ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxHealth: 1
+  regenRate: 0
+  regenWait: 3
+  healthBar: {fileID: 0}
+  entityRef: {fileID: 0}
 --- !u!54 &3313469984717011101
 Rigidbody:
   m_ObjectHideFlags: 0
