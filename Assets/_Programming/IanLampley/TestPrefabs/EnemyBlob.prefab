@@ -232,7 +232,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 1.94
+  m_Radius: 1.22
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!95 &3755219713144088468
 Animator:
@@ -243,7 +243,7 @@ Animator:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1479855798469314772}
   m_Enabled: 1
-  m_Avatar: {fileID: 0}
+  m_Avatar: {fileID: 9000000, guid: c1b371d3c798535478db34722639af2e, type: 3}
   m_Controller: {fileID: 9100000, guid: f1c285bccbc0fd049a35934080604273, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
@@ -425,7 +425,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c1b371d3c798535478db34722639af2e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -1.79
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c1b371d3c798535478db34722639af2e, type: 3}
       propertyPath: m_LocalPosition.z
