@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using Unity.Profiling;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class WeaponSwap : MonoBehaviour
@@ -12,7 +13,7 @@ public class WeaponSwap : MonoBehaviour
     public Weapon equippedWeapon;
     private int equippedWeaponIndex;
 
-    public WeaponSwap instance;
+    static public WeaponSwap instance;
     private void Awake()
     {
         if(instance == null)
@@ -41,6 +42,7 @@ public class WeaponSwap : MonoBehaviour
         {
             equippedWeapon = weapons[0];
         }
+
     }
     
 
@@ -105,5 +107,10 @@ public class WeaponSwap : MonoBehaviour
     public Weapon GetEquippedWeapon()
     {
         return equippedWeapon; 
+    }
+
+    public void AddWeapon(Weapon weapon)
+    {
+        weapons.Add(weapon);
     }
 }

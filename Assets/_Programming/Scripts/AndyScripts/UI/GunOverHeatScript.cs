@@ -7,15 +7,21 @@ public class GunOverHeatScript : MonoBehaviour
 {
     public GameObject heatBar;
 
-    public List<GameObject> gunList;
-
     private Slider slider;
 
-    private GameObject currentGun;
+    private Weapon currentGun;
+
+    [SerializeField]
+    protected Image fill;
+
+    [SerializeField]
+    protected Gradient fillGradient;
+
+    [SerializeField]
+    protected float barFillSpeed = 1;
 
     public void Start()
     {
-        currentGun = getCurrentGun();
         slider = heatBar.GetComponent<Slider>();
         slider.maxValue = 1;
         slider.value = 1;
@@ -23,22 +29,18 @@ public class GunOverHeatScript : MonoBehaviour
 
     public void Update()
     {
-        currentGun = getCurrentGun();
-        if (currentGun)
+        Debug.Log(barFillSpeed);
+        currentGun = WeaponSwap.instance.equippedWeapon;
+        if (currentGun as Gun)
         {
-            slider.value = 1 - currentGun.GetComponent<Gun>().getHeat();
+            SetBarColor();
+            slider.value = Mathf.Lerp(slider.value, (currentGun as Gun).getHeat(), Time.deltaTime * barFillSpeed);
         }
     }
 
-    public GameObject getCurrentGun()
+
+    public virtual void SetBarColor()
     {
-        for (int i = 0; i < 4; i++)
-        {
-            if (gunList[i].activeInHierarchy)
-            {
-                return gunList[i];
-            }
-        }
-        return null;
+        fill.color = fillGradient.Evaluate(slider.value/slider.maxValue);
     }
 }
