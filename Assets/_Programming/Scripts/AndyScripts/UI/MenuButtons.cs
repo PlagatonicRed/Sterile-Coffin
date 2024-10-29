@@ -32,5 +32,9 @@ public class MenuButtons : MonoBehaviour
     void Update()
     {
         button.onClick.AddListener(()=> openNewScreen());
+        if(Time.timeScale == 0)
+        {
+            Time.timeScale = 1;
+        }
     }
 }

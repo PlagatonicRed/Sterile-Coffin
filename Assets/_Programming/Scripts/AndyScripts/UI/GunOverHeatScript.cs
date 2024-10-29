@@ -27,13 +27,14 @@ public class GunOverHeatScript : MonoBehaviour
     {
         slider = heatBar.GetComponent<Slider>();
         slider.maxValue = 1;
-        slider.value = 1;
+        slider.value = 0;
     }
 
     public void Update()
     {
-        Debug.Log(barFillSpeed);
         currentGun = WeaponSwap.instance.equippedWeapon;
+        Debug.Log(currentGun);
+
         if (currentGun as Gun)
         {
             SetBarColor();

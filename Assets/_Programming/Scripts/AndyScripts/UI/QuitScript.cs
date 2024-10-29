@@ -17,11 +17,7 @@ public class QuitScript : MonoBehaviour
     void Start()
     {
         button = GetComponent<Button>();
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
         button.onClick.AddListener(() => ExitGame());
+
     }
 }
