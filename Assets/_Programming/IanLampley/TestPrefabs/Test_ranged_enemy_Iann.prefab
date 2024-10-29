@@ -131,9 +131,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ba2c63ac18780f42ad67f6328d234e8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 15
+  moveSpeed: 5
   stopDistance: 3
-  acceleration: 100
+  acceleration: 50
 --- !u!114 &5234850662739776490
 MonoBehaviour:
   m_ObjectHideFlags: 0

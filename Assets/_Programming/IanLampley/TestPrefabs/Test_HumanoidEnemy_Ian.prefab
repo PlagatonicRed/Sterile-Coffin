@@ -155,7 +155,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   moveSpeed: 15
   stopDistance: 3
-  acceleration: 100
+  acceleration: 75
 --- !u!114 &5234850662739776490
 MonoBehaviour:
   m_ObjectHideFlags: 0

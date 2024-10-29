@@ -129,9 +129,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ba2c63ac18780f42ad67f6328d234e8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 25
+  moveSpeed: 12
   stopDistance: 7
-  acceleration: 100
+  acceleration: 75
 --- !u!114 &5234850662739776490
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -439,27 +439,27 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: efa0280030c32364796f252e962b4b89, type: 3}
       propertyPath: m_LocalScale.x
-      value: 24.98
+      value: 0.29289
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: efa0280030c32364796f252e962b4b89, type: 3}
       propertyPath: m_LocalScale.y
-      value: 24.98
+      value: 0.29289
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: efa0280030c32364796f252e962b4b89, type: 3}
       propertyPath: m_LocalScale.z
-      value: 24.98
+      value: 0.29289
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: efa0280030c32364796f252e962b4b89, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.009795766
+      value: -0.19129
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: efa0280030c32364796f252e962b4b89, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.7787528
+      value: -0.35140002
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: efa0280030c32364796f252e962b4b89, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.07442093
+      value: 0.58622
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: efa0280030c32364796f252e962b4b89, type: 3}
       propertyPath: m_LocalRotation.w

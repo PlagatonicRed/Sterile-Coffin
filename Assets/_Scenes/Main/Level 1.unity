@@ -25729,6 +25729,11 @@ Mesh:
     offset: 0
     size: 0
     path: 
+--- !u!1 &235829611 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8465116409990736774, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+  m_PrefabInstance: {fileID: 1435287701}
+  m_PrefabAsset: {fileID: 0}
 --- !u!43 &259848685
 Mesh:
   m_ObjectHideFlags: 0
@@ -155318,6 +155323,10 @@ PrefabInstance:
       propertyPath: UIRef
       value: 
       objectReference: {fileID: 1662999175}
+    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: heatMult
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8465116409990736774, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_Name
       value: Player
@@ -166586,6 +166595,10 @@ PrefabInstance:
       propertyPath: fillGradient.m_NumColorKeys
       value: 4
       objectReference: {fileID: 0}
+    - target: {fileID: 7797943837970312713, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 235829611}
     - target: {fileID: 8101677116473452052, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
       propertyPath: player
       value: 
