@@ -168345,6 +168345,22 @@ PrefabInstance:
       propertyPath: player
       value: 
       objectReference: {fileID: 1435287702}
+    - target: {fileID: 3599207338628335995, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: arcGunPic
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3599207338628335995, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: hitScanPic
+      value: 
+      objectReference: {fileID: 21300000, guid: fdede44900ae4c145901ef10c4f4c5af, type: 3}
+    - target: {fileID: 3599207338628335995, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: blackHolePic
+      value: 
+      objectReference: {fileID: 21300000, guid: 0f58cb5f0e78f644bb9b3a23ada381d0, type: 3}
+    - target: {fileID: 3599207338628335995, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: projectilePic
+      value: 
+      objectReference: {fileID: 21300000, guid: 46db18d703bf1d145a5a92abb1f9b174, type: 3}
     - target: {fileID: 4243707041022944574, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
       propertyPath: m_Name
       value: UIManager
