@@ -30,10 +30,14 @@ public class UIView : MonoBehaviour
         if(introText)
         {
             introText.SetActive(true);
+            inGameUI.SetActive(false);
 
         }
+        else
+        {
+            inGameUI.SetActive(true);
+        }
         mainMenu.SetActive(false);
-        inGameUI.SetActive(false);
         Cursor.lockState = CursorLockMode.Locked;
     }
 
