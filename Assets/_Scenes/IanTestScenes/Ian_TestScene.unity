@@ -384,6 +384,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: Test_Enemy_Ian
       objectReference: {fileID: 0}
+    - target: {fileID: 3755219713144088468, guid: 73b6069b850648d4e817b5224d475289, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: e03643ea3291b964397e2fca4215d70a, type: 2}
+    - target: {fileID: 3755219713144088468, guid: 73b6069b850648d4e817b5224d475289, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4620433678952228478, guid: 73b6069b850648d4e817b5224d475289, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4620433678952228478, guid: 73b6069b850648d4e817b5224d475289, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4620433678952228478, guid: 73b6069b850648d4e817b5224d475289, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.5
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1961,6 +1981,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 200022039123537625, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: maxHealth
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 6666938589854003656, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.4995656
