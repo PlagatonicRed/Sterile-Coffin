@@ -152662,7 +152662,8 @@ PrefabInstance:
       propertyPath: player
       value: 
       objectReference: {fileID: 47335741}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 3599207338628335995, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
     m_RemovedGameObjects:
     - {fileID: 1009433541045021785, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
     m_AddedGameObjects:
@@ -159758,9 +159759,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   player: {fileID: 47335741}
-  blackHolePic: {fileID: 0}
-  hitScanPic: {fileID: 21300000, guid: 18723e08daf389049885c984741e7129, type: 3}
-  projectilePic: {fileID: 21300000, guid: 18723e08daf389049885c984741e7129, type: 3}
+  blackHolePic: {fileID: 21300000, guid: 0f58cb5f0e78f644bb9b3a23ada381d0, type: 3}
+  hitScanPic: {fileID: 21300000, guid: fdede44900ae4c145901ef10c4f4c5af, type: 3}
+  projectilePic: {fileID: 21300000, guid: 46db18d703bf1d145a5a92abb1f9b174, type: 3}
 --- !u!43 &1585319315
 Mesh:
   m_ObjectHideFlags: 0

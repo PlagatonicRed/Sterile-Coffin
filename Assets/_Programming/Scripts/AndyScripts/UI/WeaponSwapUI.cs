@@ -17,6 +17,8 @@ public class WeaponSwapUI : MonoBehaviour
 
     public Sprite projectilePic;
 
+    public Sprite arcGunPic;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -49,7 +51,14 @@ public class WeaponSwapUI : MonoBehaviour
             }
             else
             {
-                GetComponent<Image>().sprite = hitScanPic;
+                if (arcGunPic)
+                {
+                    GetComponent<Image>().sprite = arcGunPic;
+                }
+                else
+                {
+                    GetComponent<Image>().sprite = hitScanPic;
+                }
             }
         }
     }
