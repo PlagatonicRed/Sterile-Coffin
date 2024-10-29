@@ -92,6 +92,8 @@ public abstract class Gun : Weapon
         {
             currentHeat = 0;
         }
+
+        currentHeat = Mathf.Clamp(currentHeat, 0, 1);
     }
 
     protected void IncreaseHeat()

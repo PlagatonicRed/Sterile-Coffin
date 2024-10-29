@@ -38,9 +38,14 @@ public class PlayerMovement : MonoBehaviour
         private float dashPower = 5;
 
         [SerializeField]
+        private float dashTime = 0.5f;
+
+        [SerializeField]
         private float dashCooldown = 1;
 
         private float dashTimer = 0;
+
+        private float dashCooldownTimer = 0;
 
     [Header("Player References")]
 
@@ -53,6 +58,9 @@ public class PlayerMovement : MonoBehaviour
         [SerializeField]
         private Transform groundCheck;
 
+        [SerializeField]
+        private AudioSource audioSource;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -60,17 +68,18 @@ public class PlayerMovement : MonoBehaviour
         {
             charController = GetComponent<CharacterController>();
         }
+        if(!audioSource)
+        {
+            audioSource = gameObject.AddComponent<AudioSource>();
+        }
     }
 
     // Update is called once per frame
     void Update()
     {
-        TestThrowGrenade();
+        Debug.Log(velocity);
         DashCoolDown();
-    }
-    void FixedUpdate()
-    {
-
+        HandleFootsteps();
     }
 
 
@@ -78,28 +87,31 @@ public class PlayerMovement : MonoBehaviour
 
     public void WASDMovement(float x, float z)
     {
-        
-        moveVector = new Vector3(x, 0, z);
-
-        moveVector = transform.TransformDirection(moveVector);
-
-        moveVector = moveVector.normalized;
-        
-        Vector3 xMoveVector = new Vector3 (moveVector.x,0,0);
-        Vector3 zMoveVector = new Vector3 (0, 0, moveVector.z);
-        if(moveVector.magnitude == 0)
+        if(dashTime > 0)
         {
-            return;
-        }
-        if(velocity.z <= moveSpeed)
-        {
-            charController.Move(zMoveVector*Time.deltaTime*moveSpeed);
+            moveVector = new Vector3(x, 0, z);
 
+            moveVector = transform.TransformDirection(moveVector);
+
+            moveVector = moveVector.normalized;
+            
+            Vector3 xMoveVector = new Vector3 (moveVector.x,0,0);
+            Vector3 zMoveVector = new Vector3 (0, 0, moveVector.z);
+            if(moveVector.magnitude == 0)
+            {
+                return;
+            }
+            if(velocity.z <= moveSpeed)
+            {
+                charController.Move(zMoveVector*Time.deltaTime*moveSpeed);
+
+            }
+            if(velocity.x <= moveSpeed)
+            {
+                charController.Move(xMoveVector*Time.deltaTime*moveSpeed);
+            }
         }
-        if(velocity.x <= moveSpeed)
-        {
-            charController.Move(xMoveVector*Time.deltaTime*moveSpeed);
-        }
+
 
     }
 
@@ -114,25 +126,33 @@ public class PlayerMovement : MonoBehaviour
 
     public void Dash(float x, float z)
     {
-        if(dashTimer <= 0)
+
+        if(dashCooldownTimer <= 0)
         {
             Vector3 dashVector = new Vector3(x, 0, z);
 
-            dashVector = transform.TransformDirection(dashVector);
+            dashVector = GetMoveDirection();
         
             velocity = dashVector.normalized*dashPower;
-            dashTimer = dashCooldown;
+            dashCooldownTimer = dashCooldown;
+            dashTimer = dashTime;
+            velocity.y = 0;
         }
 
     }
 
     void DashCoolDown()
     {
-        if (dashTimer > 0)
+        if (dashCooldownTimer > 0)
+        {
+            dashCooldownTimer -= Time.deltaTime;
+        }
+        if(dashTimer > 0)
         {
             dashTimer -= Time.deltaTime;
         }
     }
+
 
 #endregion
 
@@ -189,9 +209,13 @@ public class PlayerMovement : MonoBehaviour
 
     public void ApplyForces()
     {
-        Gravity();
-        Friction();
-        Drag();
+        if(dashTimer <= 0)
+        {
+            Gravity();
+            Friction();
+            Drag();
+        }
+
         MoveChangeForce();
         charController.Move(velocity*Time.deltaTime);
     }
@@ -257,16 +281,48 @@ public class PlayerMovement : MonoBehaviour
         return Physics.Raycast(groundCheck.position, Vector3.down, 0.3f);
     }
 
-    private void TestThrowGrenade()
+    // private void TestThrowGrenade()
+    // {
+    //     if(Input.GetMouseButtonDown(1))
+    //     {
+    //         RaycastHit hit; 
+    //         if(Physics.Raycast(GetComponentInChildren<Camera>().gameObject.transform.position, GetComponentInChildren<Camera>().gameObject.transform.forward, out hit, 100f, ~(1 <<LayerMask.NameToLayer("Player"))))
+    //         {
+    //             Debug.DrawLine(GetComponentInChildren<Camera>().gameObject.transform.position, hit.point, Color.yellow, 2f);
+    //             Instantiate(grenadePrefab, hit.point, Quaternion.identity);
+    //         }          
+    //     }
+    // }
+
+    private void PlayAudio(string sound)
     {
-        if(Input.GetMouseButtonDown(1))
+        if(AudioManager.instance)
         {
-            RaycastHit hit; 
-            if(Physics.Raycast(GetComponentInChildren<Camera>().gameObject.transform.position, GetComponentInChildren<Camera>().gameObject.transform.forward, out hit, 100f, ~(1 <<LayerMask.NameToLayer("Player"))))
+            AudioManager.instance.PlaySound(audioSource, sound);
+        }
+    }
+
+    private void HandleFootsteps()
+    {
+        if(charController.isGrounded && moveVector.magnitude != 0)
+        {
+            if(!audioSource.enabled)
             {
-                Debug.DrawLine(GetComponentInChildren<Camera>().gameObject.transform.position, hit.point, Color.yellow, 2f);
-                Instantiate(grenadePrefab, hit.point, Quaternion.identity);
-            }          
+                audioSource.enabled = true;
+            }
+            
+            if(audioSource.isPlaying)
+            {
+                return;
+            }
+            float x = Random.Range(1f,1.5f);
+            
+            audioSource.pitch = x;
+            PlayAudio("Footstep_1");
+        }
+        else if(audioSource.enabled)
+        {
+            audioSource.enabled = false;
         }
     }
 }
