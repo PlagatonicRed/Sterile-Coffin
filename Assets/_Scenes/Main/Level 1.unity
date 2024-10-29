@@ -1012,8 +1012,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Who would have thought aliens were real, let alone the runs you happened
-    to run into were running a giant experiment...
+  m_text: You feel cold and the air around you is standing still. You can feel the
+    concrete underneath your feet and you can smell a foul stench coming from in
+    front of you.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -121324,9 +121325,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: You found a gun and have been trying to help the prisoners on the ship,
-    but the experiments seem to have caused them to lose their mind, attacking anything
-    in sight...
+  m_text: In your right hand is a gun of some sort. You don't know where you got
+    it from but you have a gut feeling that you will need to use it soon.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -126948,7 +126948,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -350}
+  m_AnchoredPosition: {x: 0, y: -264}
   m_SizeDelta: {x: 1500, y: 200}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1182885206
@@ -126971,8 +126971,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: You noticed the human quarters and ran straight to it, hoping someone there
-    would be able to help...
+  m_text: You can see a light in front of you, almost enticing you to step forward.
+    With nowhere else to go, you hold the gun in your hand tight and you start heading
+    towards your potential escape...
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
