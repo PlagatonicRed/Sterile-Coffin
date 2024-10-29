@@ -27,7 +27,11 @@ public class UIView : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        introText.SetActive(true);
+        if(introText)
+        {
+            introText.SetActive(true);
+
+        }
         mainMenu.SetActive(false);
         inGameUI.SetActive(false);
         Cursor.lockState = CursorLockMode.Locked;
