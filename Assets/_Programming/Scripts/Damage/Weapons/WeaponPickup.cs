@@ -12,6 +12,7 @@ public class WeaponPickup : MonoBehaviour
         if(other.gameObject.CompareTag("Player"))
         {
             WeaponSwap.instance.AddWeapon(weapon);
+            Destroy(gameObject);
         }
     }
 }
