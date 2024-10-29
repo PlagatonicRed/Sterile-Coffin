@@ -34,6 +34,7 @@ public static class GameManager
         if(scene.name != data.levelName)
         {
             SceneManager.LoadScene(data.levelName);
+            AudioManager.instance.PlayMusic("Level_1");
         }
     }
 }

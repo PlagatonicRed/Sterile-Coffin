@@ -37,9 +37,12 @@ public class UIView : MonoBehaviour
         {
             inGameUI.SetActive(true);
         }
-        if(LoadContinueSave.instance && LoadContinueSave.instance.loadSave)
+        if (TryGetComponent<LoadContinueSave>(out LoadContinueSave check))
         {
-            inGameUI.SetActive(true);
+            if(check.loadSave)
+            {
+                inGameUI.SetActive(true);
+            }
 
         }
         mainMenu.SetActive(false);

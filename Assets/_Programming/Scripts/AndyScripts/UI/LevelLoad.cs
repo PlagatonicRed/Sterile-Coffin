@@ -15,6 +15,14 @@ public class LevelLoad : MonoBehaviour
     public void LoadLevelByName()
     {
         SceneManager.LoadScene(levelName);
+        if(levelName == "MainMenu")
+        {
+            AudioManager.instance.PlayMusic("Menu_Music");
+        }
+        else
+        {
+            AudioManager.instance.PlayMusic("Level_1");
+        }
     }
 
     // Start is called before the first frame update

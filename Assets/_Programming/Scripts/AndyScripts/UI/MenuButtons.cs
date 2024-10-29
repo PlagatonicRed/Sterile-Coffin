@@ -26,11 +26,6 @@ public class MenuButtons : MonoBehaviour
     {
         button = GetComponent<Button>();
         openScreen.SetActive(false);
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
         button.onClick.AddListener(()=> openNewScreen());
         if(Time.timeScale == 0)
         {

@@ -42,9 +42,13 @@ public class IntroTextScript : MonoBehaviour
 
     void Awake()
     {
-        if (LoadContinueSave.instance && LoadContinueSave.instance.loadSave)
+        if (TryGetComponent<LoadContinueSave>(out LoadContinueSave check))
         {
-            Destroy(gameObject);
+            if(check.loadSave)
+            {
+                Destroy(gameObject);
+
+            }
         }
     }
 

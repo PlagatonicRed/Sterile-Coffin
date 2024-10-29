@@ -51,6 +51,8 @@ MonoBehaviour:
     sound: {fileID: 8300000, guid: 41c0a366b2a934ae5a2fc30fc1b85a53, type: 3}
   - soundName: Encounter_1
     sound: {fileID: 8300000, guid: fc3c74c79cc464ae89df5210a9888611, type: 3}
+  - soundName: Menu_Music
+    sound: {fileID: 8300000, guid: 33706d6810bb846bcbe705f95cf566aa, type: 3}
   sfxList:
   - soundName: Gunshot_1
     sound: {fileID: 8300000, guid: e86e25df46bce4735ba3cc07e188b0b6, type: 3}
@@ -170,7 +172,7 @@ AudioSource:
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
