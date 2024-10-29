@@ -23,6 +23,8 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private WeaponSwap weaponSwap;
 
+    private CameraLean cameraLean;
+
     private void Awake()
     {
         if(!playerMovement )
@@ -35,6 +37,11 @@ public class PlayerController : MonoBehaviour
             weaponSwap = FindAnyObjectByType<WeaponSwap>();
         }
 
+        if(!cameraLean)
+        {
+            cameraLean = FindAnyObjectByType<CameraLean>();
+        }
+
         Cursor.lockState = CursorLockMode.Locked;
         playerInput = GetComponent<PlayerInput>();
         jumpAction = playerInput.actions["Jump"];
@@ -43,6 +50,8 @@ public class PlayerController : MonoBehaviour
         SwapWeaponAction = playerInput.actions["SwapWeapons"];
         CycleWeaponAction = playerInput.actions["CycleWeapons"];
         FireAction = playerInput.actions["Fire"];
+
+    
     }
 
     private void OnEnable()
@@ -82,7 +91,17 @@ public class PlayerController : MonoBehaviour
     
     private void WASD()
     {
-        playerMovement.WASDMovement(moveAction.ReadValue<Vector2>().x, moveAction.ReadValue<Vector2>().y);
+        float moveX = moveAction.ReadValue<Vector2>().x;
+
+        playerMovement.WASDMovement(moveX, moveAction.ReadValue<Vector2>().y);
+        if(!Mathf.Approximately(moveX, 0))
+        {
+            cameraLean.LeanCamera(-playerMovement.GetMoveDirection().normalized.x);
+        }
+        else 
+        {
+            cameraLean.LeanCamera(0);
+        }
     }
 
     private void Dash()

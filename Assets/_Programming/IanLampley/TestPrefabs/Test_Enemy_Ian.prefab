@@ -151,7 +151,7 @@ MonoBehaviour:
   passiveness: 0
   updateTime: 1.46
   animator: {fileID: 3755219713144088468}
-  attackCooldown: 0
+  attackCooldown: 0.15
 --- !u!114 &2857287528032852143
 MonoBehaviour:
   m_ObjectHideFlags: 0

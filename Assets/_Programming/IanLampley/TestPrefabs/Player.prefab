@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 3836371695610694065}
   - component: {fileID: 2598570252261848240}
   - component: {fileID: 3508205613087215951}
+  - component: {fileID: 5779135119660285638}
   m_Layer: 7
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -170,6 +171,20 @@ MonoBehaviour:
   m_DefaultActionMap: Camera
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
+--- !u!114 &5779135119660285638
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2839305202490140634}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdc55aaf37fc5ab42b440088ef5cfd59, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  leanAngle: 3
+  leanSpeed: 5
 --- !u!1 &3171509086429533425
 GameObject:
   m_ObjectHideFlags: 0
@@ -221,6 +236,7 @@ GameObject:
   - component: {fileID: 439760895468100739}
   - component: {fileID: 1889740886200459440}
   - component: {fileID: 5452281027361249414}
+  - component: {fileID: 3237551970596803276}
   m_Layer: 7
   m_Name: Player Body
   m_TagString: Player
@@ -457,15 +473,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   gravityMult: 3
   mass: 1
-  frictionConst: 0.8
+  frictionConst: 5
   dragCoefficient: 0.3
   moveSpeed: 20
-  jumpHeight: 10
+  jumpHeight: 15
   dashPower: 60
-  dashCooldown: 1
+  dashTime: 0.075
+  dashCooldown: 1.5
   grenadePrefab: {fileID: 8919535472722253965, guid: 892f55013ee8c534abe940a5cff04bb8, type: 3}
   charController: {fileID: 618828064641453990}
   groundCheck: {fileID: 4566403991578643633}
+  audioSource: {fileID: 0}
 --- !u!114 &439760895468100739
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -482,6 +500,7 @@ MonoBehaviour:
   - {fileID: 7484839479417476316}
   - {fileID: 7194969453882200688}
   equippedWeapon: {fileID: 7194969453882200688}
+  instance: {fileID: 0}
 --- !u!114 &1889740886200459440
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -494,7 +513,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 72a18327d9fec834f9438075527acdcd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  health: {fileID: 5452281027361249414}
+  health: {fileID: 3237551970596803276}
 --- !u!114 &5452281027361249414
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -509,6 +528,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   maxHealth: 10
   regenRate: 0
+  regenWait: 3
+  healthBar: {fileID: 0}
+  entityRef: {fileID: 0}
+--- !u!114 &3237551970596803276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3989361537295469976}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f876494473e6dad4594d259d0f77f4ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxHealth: 10
+  regenRate: 2
   regenWait: 3
   healthBar: {fileID: 0}
   entityRef: {fileID: 0}
@@ -779,9 +815,13 @@ MonoBehaviour:
   UISprite: {fileID: 0}
   UIRef: {fileID: 0}
   audioSource: {fileID: 0}
+  hitEffect: {fileID: 0}
   fireLocationTransform: {fileID: 2956391455868188651}
   range: 1000
   fireRate: 10
+  cooldownRate: 0
+  cooldownCooldownRate: 0
+  heatupRate: 0
 --- !u!4 &5395039710009763112 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
@@ -901,9 +941,13 @@ MonoBehaviour:
   UISprite: {fileID: 0}
   UIRef: {fileID: 0}
   audioSource: {fileID: 0}
+  hitEffect: {fileID: 0}
   fireLocationTransform: {fileID: 2956391455868188651}
   range: 1000
   fireRate: 10
+  cooldownRate: 0
+  cooldownCooldownRate: 0
+  heatupRate: 0
 --- !u!4 &8313268588392946510 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
@@ -1032,9 +1076,13 @@ MonoBehaviour:
   UISprite: {fileID: 0}
   UIRef: {fileID: 0}
   audioSource: {fileID: 0}
+  hitEffect: {fileID: 0}
   fireLocationTransform: {fileID: 2956391455868188651}
   range: 1000
   fireRate: 10
+  cooldownRate: 0
+  cooldownCooldownRate: 0
+  heatupRate: 0
 --- !u!4 &7666000627878892146 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}

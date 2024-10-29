@@ -1012,8 +1012,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Who would have thought aliens were real, let alone the runs you happened
-    to run into were running a giant experiment...
+  m_text: You feel cold and the air around you is standing still. You can feel the
+    concrete underneath your feet and you can smell a foul stench coming from in
+    front of you.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2968,6 +2969,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3989361537295469976, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
   m_PrefabInstance: {fileID: 326022206}
   m_PrefabAsset: {fileID: 0}
+<<<<<<< HEAD
 --- !u!114 &47335764
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2985,6 +2987,8 @@ MonoBehaviour:
   regenWait: 3
   healthBar: {fileID: 0}
   entityRef: {fileID: 0}
+=======
+>>>>>>> 96e39d45a6853f5d8b430a67aef5ddbcc6f1bf00
 --- !u!1 &59857514
 GameObject:
   m_ObjectHideFlags: 0
@@ -19033,58 +19037,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1018987835653686580, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1018987835653686580, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1889740886200459440, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: health
+    - target: {fileID: 3237551970596803276, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: healthBar
       value: 
-      objectReference: {fileID: 47335764}
-    - target: {fileID: 3403958994468893547, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.788
-      objectReference: {fileID: 0}
-    - target: {fileID: 3403958994468893547, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.429
-      objectReference: {fileID: 0}
-    - target: {fileID: 3403958994468893547, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 1.07
-      objectReference: {fileID: 0}
-    - target: {fileID: 3508205613087215951, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_ActionEvents.Array.size
-      value: 7
-      objectReference: {fileID: 0}
-    - target: {fileID: 3508205613087215951, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_ActionEvents.Array.data[5].m_ActionId
-      value: 2de09ee7-6d1e-46bf-a2cd-3e7f8b8074dd
-      objectReference: {fileID: 0}
-    - target: {fileID: 3508205613087215951, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_ActionEvents.Array.data[6].m_ActionId
-      value: 84e26b16-50a9-4525-a08a-33bc3fa4152f
-      objectReference: {fileID: 0}
-    - target: {fileID: 3508205613087215951, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_ActionEvents.Array.data[5].m_ActionName
-      value: Ground/SwapWeapons[/Keyboard/1,/Keyboard/2,/Keyboard/3,/Keyboard/4]
-      objectReference: {fileID: 0}
-    - target: {fileID: 3508205613087215951, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_ActionEvents.Array.data[6].m_ActionName
-      value: Ground/CycleWeapons[/Keyboard/q,/Keyboard/e]
-      objectReference: {fileID: 0}
-    - target: {fileID: 4572955133118220292, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: m_ReceiveShadows
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6223380901371847753, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: dashPower
-      value: 60
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 893747750}
     - target: {fileID: 6666938589854003656, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1
@@ -19129,34 +19085,11 @@ PrefabInstance:
       propertyPath: UIRef
       value: 
       objectReference: {fileID: 1584300389}
-    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: UISprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 18723e08daf389049885c984741e7129, type: 3}
-    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: fireRate
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: hitEffect
-      value: 
-      objectReference: {fileID: 80723645913549575, guid: a031300daf1b74b41abe756fc8dfcb0d, type: 3}
-    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: heatupRate
-      value: 0.118
-      objectReference: {fileID: 0}
-    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: cooldownRate
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      propertyPath: cooldownCooldownRate
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 8465116409990736774, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+<<<<<<< HEAD
     - target: {fileID: 9177945688508190204, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_ClearFlags
       value: 1
@@ -19175,12 +19108,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 5452281027361249414, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+=======
+    m_RemovedComponents: []
+>>>>>>> 96e39d45a6853f5d8b430a67aef5ddbcc6f1bf00
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3989361537295469976, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 47335764}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
 --- !u!43 &331084762
 Mesh:
@@ -94740,6 +94673,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2757880781843430238, guid: cdddd9cf99358714ea2ab9ae5b166e6e, type: 3}
+      propertyPath: sfxList.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757880781843430238, guid: cdddd9cf99358714ea2ab9ae5b166e6e, type: 3}
+      propertyPath: musicList.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757880781843430238, guid: cdddd9cf99358714ea2ab9ae5b166e6e, type: 3}
+      propertyPath: sfxList.Array.data[1].sound
+      value: 
+      objectReference: {fileID: 8300000, guid: 525bc7f6147744965beb3f88d387ec63, type: 3}
+    - target: {fileID: 2757880781843430238, guid: cdddd9cf99358714ea2ab9ae5b166e6e, type: 3}
+      propertyPath: sfxList.Array.data[2].sound
+      value: 
+      objectReference: {fileID: 8300000, guid: a3198a929102749fcab17f867195087d, type: 3}
+    - target: {fileID: 2757880781843430238, guid: cdddd9cf99358714ea2ab9ae5b166e6e, type: 3}
+      propertyPath: sfxList.Array.data[1].soundName
+      value: Footstep_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2757880781843430238, guid: cdddd9cf99358714ea2ab9ae5b166e6e, type: 3}
+      propertyPath: sfxList.Array.data[2].soundName
+      value: Footstep_1
+      objectReference: {fileID: 0}
     - target: {fileID: 6973312451417458739, guid: cdddd9cf99358714ea2ab9ae5b166e6e, type: 3}
       propertyPath: m_Name
       value: AudioManager
@@ -121607,9 +121564,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: You found a gun and have been trying to help the prisoners on the ship,
-    but the experiments seem to have caused them to lose their mind, attacking anything
-    in sight...
+  m_text: In your right hand is a gun of some sort. You don't know where you got
+    it from but you have a gut feeling that you will need to use it soon.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -127236,7 +127192,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -350}
+  m_AnchoredPosition: {x: 0, y: -264}
   m_SizeDelta: {x: 1500, y: 200}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1182885206
@@ -127259,8 +127215,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: You noticed the human quarters and ran straight to it, hoping someone there
-    would be able to help...
+  m_text: You can see a light in front of you, almost enticing you to step forward.
+    With nowhere else to go, you hold the gun in your hand tight and you start heading
+    towards your potential escape...
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

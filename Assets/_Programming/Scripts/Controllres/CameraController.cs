@@ -42,7 +42,8 @@ public class CameraController : MonoBehaviour
 
         playerTransform.rotation = Quaternion.Euler(0, yRot, 0);
 
-        transform.rotation = Quaternion.Euler(xRot,yRot,0);
+        
+        transform.rotation = Quaternion.Euler(xRot,yRot,transform.rotation.eulerAngles.z);
 
     }
 
