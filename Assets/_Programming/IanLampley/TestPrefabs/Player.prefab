@@ -235,7 +235,6 @@ GameObject:
   - component: {fileID: 6223380901371847753}
   - component: {fileID: 439760895468100739}
   - component: {fileID: 1889740886200459440}
-  - component: {fileID: 589900802000554601}
   - component: {fileID: 200022039123537625}
   m_Layer: 7
   m_Name: Player Body
@@ -512,23 +511,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   health: {fileID: 200022039123537625}
---- !u!114 &589900802000554601
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3989361537295469976}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f876494473e6dad4594d259d0f77f4ff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  maxHealth: 10
-  regenRate: 2
-  regenWait: 3
-  healthBar: {fileID: 0}
-  entityRef: {fileID: 0}
 --- !u!114 &200022039123537625
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -750,6 +732,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5940460451169931486, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
       propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8091788622201433754, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
+      propertyPath: heatMult
       value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
