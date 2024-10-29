@@ -4,7 +4,6 @@
 * 
 * Inherits from Entity
 */
-using UnityEngine;
 
 
 public class Player : Entity
