@@ -29,7 +29,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Glossiness: 0.142
+    - _Glossiness: 0
     - _Metallic: 0
     m_Colors:
     - _Color: {r: 0.631, g: 0.631, b: 0.631, a: 1}
