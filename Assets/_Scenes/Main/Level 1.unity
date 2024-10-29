@@ -166124,6 +166124,70 @@ PrefabInstance:
       propertyPath: fill
       value: 
       objectReference: {fileID: 682571273}
+    - target: {fileID: 6913631160773565031, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: fillGradient.ctime0
+      value: 68
+      objectReference: {fileID: 0}
+    - target: {fileID: 6913631160773565031, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: fillGradient.ctime1
+      value: 21641
+      objectReference: {fileID: 0}
+    - target: {fileID: 6913631160773565031, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: fillGradient.ctime2
+      value: 43283
+      objectReference: {fileID: 0}
+    - target: {fileID: 6913631160773565031, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: fillGradient.ctime3
+      value: 65535
+      objectReference: {fileID: 0}
+    - target: {fileID: 6913631160773565031, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: fillGradient.key0.b
+      value: 0.32941177
+      objectReference: {fileID: 0}
+    - target: {fileID: 6913631160773565031, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: fillGradient.key0.g
+      value: 0.011764706
+      objectReference: {fileID: 0}
+    - target: {fileID: 6913631160773565031, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: fillGradient.key0.r
+      value: 0.3764706
+      objectReference: {fileID: 0}
+    - target: {fileID: 6913631160773565031, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: fillGradient.key1.b
+      value: 0.42971534
+      objectReference: {fileID: 0}
+    - target: {fileID: 6913631160773565031, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: fillGradient.key1.g
+      value: 0.026032386
+      objectReference: {fileID: 0}
+    - target: {fileID: 6913631160773565031, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: fillGradient.key1.r
+      value: 0.6132076
+      objectReference: {fileID: 0}
+    - target: {fileID: 6913631160773565031, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: fillGradient.key2.b
+      value: 0.8679245
+      objectReference: {fileID: 0}
+    - target: {fileID: 6913631160773565031, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: fillGradient.key2.r
+      value: 0.81946164
+      objectReference: {fileID: 0}
+    - target: {fileID: 6913631160773565031, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: fillGradient.key3.b
+      value: 0.95330983
+      objectReference: {fileID: 0}
+    - target: {fileID: 6913631160773565031, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: fillGradient.key3.g
+      value: 0.6556604
+      objectReference: {fileID: 0}
+    - target: {fileID: 6913631160773565031, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: fillGradient.key3.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6913631160773565031, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: fillGradient.m_NumColorKeys
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 8101677116473452052, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
       propertyPath: player
       value: 

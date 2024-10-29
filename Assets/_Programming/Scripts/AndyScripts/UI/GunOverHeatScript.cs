@@ -12,6 +12,9 @@ public class GunOverHeatScript : MonoBehaviour
     private Weapon currentGun;
 
     [SerializeField]
+    private UIShake overHeatScript;
+
+    [SerializeField]
     protected Image fill;
 
     [SerializeField]
@@ -35,6 +38,7 @@ public class GunOverHeatScript : MonoBehaviour
         {
             SetBarColor();
             slider.value = Mathf.Lerp(slider.value, (currentGun as Gun).getHeat(), Time.deltaTime * barFillSpeed);
+            overHeatScript.SetShakeValue(slider.value);
         }
     }
 

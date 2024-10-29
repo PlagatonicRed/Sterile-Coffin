@@ -18955,6 +18955,26 @@ PrefabInstance:
       propertyPath: UIRef
       value: 
       objectReference: {fileID: 1584300389}
+    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: fireRate
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: heatMult
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: heatupRate
+      value: 0.054
+      objectReference: {fileID: 0}
+    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: cooldownRate
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7194969453882200688, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: cooldownCooldownRate
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8465116409990736774, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_Name
       value: Player
@@ -152642,6 +152662,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: UIManager
       objectReference: {fileID: 0}
+    - target: {fileID: 5536806174447518076, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
+      propertyPath: shakeMultiplier
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 5782083899917046071, guid: 43b523b4e4fd64d42b4d436d62a9496c, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -159758,10 +159782,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2cbf36b7578b95548a38dca5e8a687d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 47335741}
-  blackHolePic: {fileID: 21300000, guid: 0f58cb5f0e78f644bb9b3a23ada381d0, type: 3}
-  hitScanPic: {fileID: 21300000, guid: fdede44900ae4c145901ef10c4f4c5af, type: 3}
-  projectilePic: {fileID: 21300000, guid: 46db18d703bf1d145a5a92abb1f9b174, type: 3}
+  image: {fileID: 0}
 --- !u!43 &1585319315
 Mesh:
   m_ObjectHideFlags: 0

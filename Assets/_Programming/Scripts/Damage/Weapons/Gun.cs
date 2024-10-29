@@ -22,6 +22,9 @@ public abstract class Gun : Weapon
     [SerializeField, Tooltip("How long before gun starts cooling down")]
     protected float cooldownCooldownRate;
 
+    [SerializeField]
+    private float heatMult = 1;
+
     [SerializeField, Range(0f, 1f), Tooltip("The percentage of heat buildup per shot represented as a normalized value from 0 to 1 (example: 0.5 would mean that 2 shots will fully oveerheat the gun)")]
     protected float heatupRate;
 
@@ -72,7 +75,7 @@ public abstract class Gun : Weapon
         {
             cooldownTimer = cooldownCooldownRate;
             IncreaseHeat();
-            fireRateTimer = currentHeat/fireRate;
+            fireRateTimer = currentHeat*heatMult/fireRate;
             if(AudioManager.instance)
             {
                 AudioManager.instance.PlaySound(audioSource, "Gunshot_1");

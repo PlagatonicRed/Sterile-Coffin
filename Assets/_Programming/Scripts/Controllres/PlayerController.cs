@@ -96,7 +96,7 @@ public class PlayerController : MonoBehaviour
         playerMovement.WASDMovement(moveX, moveAction.ReadValue<Vector2>().y);
         if(!Mathf.Approximately(moveX, 0))
         {
-            cameraLean.LeanCamera(-playerMovement.GetMoveDirection().normalized.x);
+            cameraLean.LeanCamera(-transform.InverseTransformDirection(playerMovement.GetMoveDirection()).normalized.x);
         }
         else 
         {
