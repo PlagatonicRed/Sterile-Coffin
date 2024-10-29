@@ -36,4 +36,16 @@ public static class SaveSystem
             return null;
         }
     }
+
+    public static bool SaveExists()
+    {
+        string path = Application.persistentDataPath + "/player.ebic";
+
+        if(File.Exists(path))
+        {
+            return true;
+        }
+
+        return false;   
+    }
 }
