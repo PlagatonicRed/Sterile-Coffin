@@ -11,7 +11,7 @@ public class WeaponSwapUI : MonoBehaviour
 
     [Header("Images for each gun")]
 
-    public Sprite defaultPic;
+    public Sprite blackHolePic;
 
     public Sprite hitScanPic;
 
@@ -43,9 +43,13 @@ public class WeaponSwapUI : MonoBehaviour
             {
                 GetComponent<Image>().sprite = projectilePic;
             }
+            else if (equippedWeapon == player.GetComponent<WeaponSwap>().weapons[2])
+            {
+                GetComponent<Image>().sprite = blackHolePic;
+            }
             else
             {
-                GetComponent<Image>().sprite = defaultPic;
+                GetComponent<Image>().sprite = hitScanPic;
             }
         }
     }
