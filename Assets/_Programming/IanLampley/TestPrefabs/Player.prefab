@@ -235,9 +235,8 @@ GameObject:
   - component: {fileID: 6223380901371847753}
   - component: {fileID: 439760895468100739}
   - component: {fileID: 1889740886200459440}
-  - component: {fileID: 5452281027361249414}
-  - component: {fileID: 3237551970596803276}
   - component: {fileID: 589900802000554601}
+  - component: {fileID: 200022039123537625}
   m_Layer: 7
   m_Name: Player Body
   m_TagString: Player
@@ -512,41 +511,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 72a18327d9fec834f9438075527acdcd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  health: {fileID: 589900802000554601}
---- !u!114 &5452281027361249414
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3989361537295469976}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f876494473e6dad4594d259d0f77f4ff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  maxHealth: 10
-  regenRate: 0
-  regenWait: 3
-  healthBar: {fileID: 0}
-  entityRef: {fileID: 0}
---- !u!114 &3237551970596803276
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3989361537295469976}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f876494473e6dad4594d259d0f77f4ff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  maxHealth: 10
-  regenRate: 2
-  regenWait: 3
-  healthBar: {fileID: 0}
-  entityRef: {fileID: 0}
+  health: {fileID: 200022039123537625}
 --- !u!114 &589900802000554601
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -562,6 +527,23 @@ MonoBehaviour:
   maxHealth: 10
   regenRate: 2
   regenWait: 3
+  healthBar: {fileID: 0}
+  entityRef: {fileID: 0}
+--- !u!114 &200022039123537625
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3989361537295469976}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f876494473e6dad4594d259d0f77f4ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxHealth: 10
+  regenRate: 8
+  regenWait: 2
   healthBar: {fileID: 0}
   entityRef: {fileID: 0}
 --- !u!1 &8465116409990736774
@@ -670,7 +652,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8133243338660841124, guid: 26b4bd9c17eec394fab6f6d593d19375, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -694,6 +676,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: 1201218181195974628, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 5c7636c4d5b4a4c44931173d4f2cca2d, type: 2}
     - target: {fileID: 1584528514106053044, guid: 34ca753bc18318d49b6be744289dedf1, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.21494357
@@ -904,6 +890,10 @@ PrefabInstance:
     - target: {fileID: 1584528514106053044, guid: 5ddfbf5f1e859c244a742ec0d42c8caa, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3044603185189740087, guid: 5ddfbf5f1e859c244a742ec0d42c8caa, type: 3}
+      propertyPath: damage
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5940460451169931486, guid: 5ddfbf5f1e859c244a742ec0d42c8caa, type: 3}
       propertyPath: m_Name
