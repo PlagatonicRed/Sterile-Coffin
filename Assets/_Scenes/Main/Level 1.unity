@@ -51353,7 +51353,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: -36.305, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -9.009554, y: 5.915519}
+  m_AnchoredPosition: {x: -9.009554, y: 6.695431}
   m_SizeDelta: {x: 20, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &544463731
@@ -51385,8 +51385,11 @@ MonoBehaviour:
     Shift - Dash
 
 
-    1, 2, 3, 4 to
-    Switch Weapons
+    P To Pause
+
+
+    1,
+    2, 3, 4 to Switch Weapons
 
     (When You Collect Them)'
   m_isRightToLeft: 0
