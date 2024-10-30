@@ -41,7 +41,6 @@ public class Projectile : MonoBehaviour
 
     private void OnCollisionEnter(Collision other) 
     {
-        //TODO Quick fix for projectile hitting player
         if(!other.collider.CompareTag("Player"))
         {
             EntityCheck(other);

@@ -17,9 +17,10 @@ GameObject:
   - component: {fileID: 2857287528032852143}
   - component: {fileID: 1289493974544199652}
   - component: {fileID: 1395772490281131320}
-  - component: {fileID: 2500591989530451614}
   - component: {fileID: 37392018700895027}
+  - component: {fileID: 319983982385259716}
   - component: {fileID: 3755219713144088468}
+  - component: {fileID: 3136579504179835931}
   m_Layer: 0
   m_Name: Test_Enemy_Ian
   m_TagString: Enemy
@@ -204,33 +205,6 @@ MonoBehaviour:
   regenWait: 3
   healthBar: {fileID: 0}
   entityRef: {fileID: 0}
---- !u!54 &2500591989530451614
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1479855798469314772}
-  serializedVersion: 4
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!135 &37392018700895027
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -250,8 +224,29 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 1.94
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Radius: 1.15
+  m_Center: {x: -0.19, y: 0.23, z: -0.78}
+--- !u!135 &319983982385259716
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1479855798469314772}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.52
+  m_Center: {x: -0.21, y: -0.08, z: 2.29}
 --- !u!95 &3755219713144088468
 Animator:
   serializedVersion: 5
@@ -262,7 +257,7 @@ Animator:
   m_GameObject: {fileID: 1479855798469314772}
   m_Enabled: 1
   m_Avatar: {fileID: 9000000, guid: efa0280030c32364796f252e962b4b89, type: 3}
-  m_Controller: {fileID: 9100000, guid: 104b4acfa491d904b8dc1bc976ee186b, type: 2}
+  m_Controller: {fileID: 9100000, guid: e03643ea3291b964397e2fca4215d70a, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -273,6 +268,29 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!136 &3136579504179835931
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1479855798469314772}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.68681127
+  m_Height: 3.464685
+  m_Direction: 2
+  m_Center: {x: -0.22283792, y: 0.06, z: 0.0558846}
 --- !u!1 &4560337865671670853
 GameObject:
   m_ObjectHideFlags: 0
@@ -385,11 +403,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2691711565980992558, guid: ba11ed631ec5a954d9630153e40a61a6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.2498999
+      value: 1.3
       objectReference: {fileID: 0}
     - target: {fileID: 2691711565980992558, guid: ba11ed631ec5a954d9630153e40a61a6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: -0.91
       objectReference: {fileID: 0}
     - target: {fileID: 2691711565980992558, guid: ba11ed631ec5a954d9630153e40a61a6, type: 3}
       propertyPath: m_LocalRotation.w
@@ -451,11 +469,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: efa0280030c32364796f252e962b4b89, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.19129
+      value: -0.19
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: efa0280030c32364796f252e962b4b89, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.35140002
+      value: -1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: efa0280030c32364796f252e962b4b89, type: 3}
       propertyPath: m_LocalPosition.z

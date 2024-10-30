@@ -330,9 +330,12 @@ public class PlayerMovement : MonoBehaviour
             audioSource.pitch = x;
             PlayAudio("Footstep_1");
         }
-        else if(audioSource.clip.name == "FootSteps1")
+
+        else if(audioSource.clip && audioSource.clip.name == "FootSteps1")
         {
             audioSource.enabled = false;
         }
+
+
     }
 }

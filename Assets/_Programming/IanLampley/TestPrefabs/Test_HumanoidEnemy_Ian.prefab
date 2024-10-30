@@ -11,14 +11,13 @@ GameObject:
   - component: {fileID: 989400700672710018}
   - component: {fileID: 2325997137680474278}
   - component: {fileID: 7034198283457156389}
-  - component: {fileID: 8190875202225625882}
   - component: {fileID: 9100172289679078890}
   - component: {fileID: 4504933660934299530}
   - component: {fileID: 5234850662739776490}
   - component: {fileID: 2857287528032852143}
   - component: {fileID: 1289493974544199652}
-  - component: {fileID: 3313469984717011101}
   - component: {fileID: 4439114490002938397}
+  - component: {fileID: 8190875202225625882}
   - component: {fileID: 1011835055985074342}
   m_Layer: 0
   m_Name: Test_HumanoidEnemy_Ian
@@ -96,29 +95,6 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!136 &8190875202225625882
-CapsuleCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1479855798469314772}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.66
-  m_Height: 3.8021007
-  m_Direction: 1
-  m_Center: {x: 0, y: 0.40105033, z: -0.14999998}
 --- !u!195 &9100172289679078890
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -211,33 +187,6 @@ MonoBehaviour:
   bodyLength: 1.5
   width: 3
   height: 2
---- !u!54 &3313469984717011101
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1479855798469314772}
-  serializedVersion: 4
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!95 &4439114490002938397
 Animator:
   serializedVersion: 5
@@ -259,6 +208,29 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!136 &8190875202225625882
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1479855798469314772}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.3234486
+  m_Height: 2.5501158
+  m_Direction: 1
+  m_Center: {x: -0.008967578, y: 0.25479257, z: 0.03453213}
 --- !u!114 &1011835055985074342
 MonoBehaviour:
   m_ObjectHideFlags: 0

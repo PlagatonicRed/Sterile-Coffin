@@ -17,9 +17,9 @@ GameObject:
   - component: {fileID: 2857287528032852143}
   - component: {fileID: 9074464657011644821}
   - component: {fileID: 1131566092789918937}
-  - component: {fileID: 3313469984717011101}
   - component: {fileID: 2007203504114681016}
   - component: {fileID: 7884192274281513605}
+  - component: {fileID: 6618842542945471517}
   m_Layer: 0
   m_Name: Test_ranged_enemy_Iann
   m_TagString: Enemy
@@ -206,33 +206,6 @@ MonoBehaviour:
   regenWait: 3
   healthBar: {fileID: 0}
   entityRef: {fileID: 0}
---- !u!54 &3313469984717011101
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1479855798469314772}
-  serializedVersion: 4
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!95 &2007203504114681016
 Animator:
   serializedVersion: 5
@@ -242,7 +215,7 @@ Animator:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1479855798469314772}
   m_Enabled: 1
-  m_Avatar: {fileID: 0}
+  m_Avatar: {fileID: 9000000, guid: c1b371d3c798535478db34722639af2e, type: 3}
   m_Controller: {fileID: 9100000, guid: f1c285bccbc0fd049a35934080604273, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
@@ -273,8 +246,29 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 1.03
-  m_Center: {x: 0, y: -0.15, z: 0}
+  m_Radius: 0.8937197
+  m_Center: {x: 0, y: 0.03, z: 0}
+--- !u!65 &6618842542945471517
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1479855798469314772}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.6859856, y: 0.4715984, z: 1.7570362}
+  m_Center: {x: 0.04251957, y: -0.7642008, z: -0.00921154}
 --- !u!1 &4851052711596236036
 GameObject:
   m_ObjectHideFlags: 0
@@ -570,7 +564,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c1b371d3c798535478db34722639af2e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.95
+      value: -1.998
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c1b371d3c798535478db34722639af2e, type: 3}
       propertyPath: m_LocalPosition.z
