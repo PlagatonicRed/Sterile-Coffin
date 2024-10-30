@@ -149,7 +149,7 @@ MonoBehaviour:
   Attacks:
   - {fileID: 9074464657011644821}
   movement: {fileID: 0}
-  attackRange: 3
+  attackRange: 30
   agressiveness: 7
   passiveness: 0
   updateTime: 1
@@ -181,7 +181,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7d97b6444bed2c40bf6ad8b3c91e3f9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  damage: 0
+  damage: 1
   range: 10
   duration: 1
   attackDelay: 0.1
