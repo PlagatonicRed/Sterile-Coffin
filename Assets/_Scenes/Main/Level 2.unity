@@ -153791,6 +153791,10 @@ PrefabInstance:
       value: Encounter Barrier
       objectReference: {fileID: 0}
     - target: {fileID: 254357443458262582, guid: 4606f70c40cc39c41add5552fa5a6754, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 254357443458262582, guid: 4606f70c40cc39c41add5552fa5a6754, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
