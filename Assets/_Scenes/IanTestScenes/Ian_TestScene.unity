@@ -603,6 +603,17 @@ Transform:
   - {fileID: 563249218}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &341542197 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7380938302186227974, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+  m_PrefabInstance: {fileID: 3023134888865379989}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd9496911c87aa8458cc7303f9b3952d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &346583844
 GameObject:
   m_ObjectHideFlags: 0
@@ -1985,6 +1996,22 @@ PrefabInstance:
       propertyPath: maxHealth
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 439760895468100739, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: weapons.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 439760895468100739, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: weapons.Array.data[1]
+      value: 
+      objectReference: {fileID: 341542197}
+    - target: {fileID: 2188194709373896687, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4747538609648692276, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6666938589854003656, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.4995656
@@ -2024,6 +2051,26 @@ PrefabInstance:
     - target: {fileID: 6666938589854003656, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380938302186227974, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: fireRate
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380938302186227974, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: heatMult
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380938302186227974, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: heatupRate
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380938302186227974, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: cooldownRate
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7380938302186227974, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: cooldownCooldownRate
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8465116409990736774, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_Name

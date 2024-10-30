@@ -22,6 +22,11 @@ public class ArcGun : BeamGun
 
     }
 
+    private void Update()
+    {
+        base.Update(); // Calls the inherited Gun.Update() for timer and cooldown updates
+    }
+    
     public void FireBeam(Vector3 start, Vector3 end, Enemy enemy)
     {
         lineRenderer.SetPosition(0, start);
@@ -47,6 +52,14 @@ public class ArcGun : BeamGun
 
     protected override bool Fire()
     {
+
+        if(fireRateTimer > 0)
+        {
+            return false;
+        }
+
+
+
         Vector3 direction = GetFireDirection();
 
         Enemy enemyHit = null;

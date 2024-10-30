@@ -39,8 +39,9 @@ public abstract class Gun : Weapon
         return currentHeat;
     }
 
-    private void Update()
+    protected void Update()
     {
+        Debug.Log("Fired");
         if(cooldownTimer > 0)
         {
             cooldownTimer -= Time.deltaTime;
@@ -71,6 +72,7 @@ public abstract class Gun : Weapon
 
     public override void Use()
     {
+        Debug.Log(currentHeat);
         if(Fire())
         {
             cooldownTimer = cooldownCooldownRate;
@@ -81,8 +83,6 @@ public abstract class Gun : Weapon
                 AudioManager.instance.PlaySound(audioSource, "Gunshot_1");
             }
         }
-
-
     }
 
     public override void StopUse()
