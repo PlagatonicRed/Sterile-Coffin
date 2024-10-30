@@ -41,6 +41,7 @@ public class Wave : MonoBehaviour
 
     private void Update()
     {
+        Debug.Log(currentWaveEnemies);
     }
 
     public void SpawnWave(Transform parent)

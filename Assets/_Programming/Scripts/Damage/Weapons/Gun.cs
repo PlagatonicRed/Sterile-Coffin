@@ -72,7 +72,6 @@ public abstract class Gun : Weapon
 
     public override void Use()
     {
-        Debug.Log(currentHeat);
         if(Fire())
         {
             cooldownTimer = cooldownCooldownRate;
