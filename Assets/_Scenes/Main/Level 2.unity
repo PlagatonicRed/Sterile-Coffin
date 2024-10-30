@@ -149323,6 +149323,11 @@ Mesh:
     offset: 0
     size: 0
     path: 
+--- !u!4 &1394173057 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1925159995419583260, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+  m_PrefabInstance: {fileID: 1416925921}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1399883595
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -150261,6 +150266,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7380938302186227974, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
+      propertyPath: fireLocationTransform
+      value: 
+      objectReference: {fileID: 1394173057}
     - target: {fileID: 8465116409990736774, guid: fb1ad11560ee4e040b0547f46546bb2d, type: 3}
       propertyPath: m_Name
       value: Player
