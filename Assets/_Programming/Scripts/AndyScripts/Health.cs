@@ -48,6 +48,11 @@ public class Health : MonoBehaviour
 
         UpdateUI();
 
+        Animator animator = GetComponentInChildren<Animator>();
+        if(animator)
+        {
+            animator.SetBool("Hit", true);
+        }
         DeathCheck();
     }
 
