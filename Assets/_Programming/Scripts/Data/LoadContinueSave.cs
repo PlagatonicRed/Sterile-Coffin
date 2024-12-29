@@ -27,7 +27,13 @@ public class LoadContinueSave : MonoBehaviour
     public void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
         GameManager.LoadPlayer(FindObjectOfType<Player>());
+        Debug.Log(FindObjectOfType<Player>().transform.position);
         SceneManager.sceneLoaded -= OnSceneLoaded;
+        //Destroy(gameObject);
+    }
+
+    public void Destroy()
+    {
         Destroy(gameObject);
     }
 }

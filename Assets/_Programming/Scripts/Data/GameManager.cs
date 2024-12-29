@@ -20,6 +20,7 @@ public static class GameManager
         player.transform.position = new Vector3(data.respawnLocation[0], data.respawnLocation[1], data.respawnLocation[2]);
         player.transform.rotation = new Quaternion(data.respawnRotation[0],data.respawnRotation[1],data.respawnRotation[2],data.respawnRotation[3]);
 
+        Debug.Log(player.transform.position);
         player.health.RefillHealth();
         player.GetComponent<CharacterController>().enabled = true;
         

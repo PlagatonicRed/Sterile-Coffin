@@ -41,6 +41,7 @@ public class UIView : MonoBehaviour
         {
             if(check.loadSave)
             {
+                Debug.Log("Coninuted");
                 inGameUI.SetActive(true);
             }
 
